@@ -1,3 +1,0 @@
-[     874ms] [LOG] ripple[DAGm-YOFkTg:W2Ml5waq5fjQgG4qA(1778174486507-0,0)]: subscribing to channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
-[     923ms] [INFO] ripple[DAGm-YOFkTg:W2Ml5waq5fjQgG4qA(1778174486507-0,0)]: unsubscribing from channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
-[    1022ms] [INFO] websocket_client: 1778174487205 connecting... @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
