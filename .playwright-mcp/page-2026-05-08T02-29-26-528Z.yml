@@ -1,0 +1,27 @@
+- generic [ref=e1]:
+  - link "跳至內容" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e9]:
+    - banner:
+      - button "模型選取器" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: ChatGPT
+          - img [ref=e14]
+      - button "開啟暫存對話" [ref=e21] [cursor=pointer]:
+        - img [ref=e22]
+    - main [ref=e24]:
+      - generic [ref=e25]:
+        - heading "你今天在想什麼？" [level=1] [ref=e33]:
+          - generic [ref=e34]: 你今天在想什麼？
+        - generic [ref=e40]:
+          - generic [ref=e44]:
+            - button "新增檔案等更多功能" [ref=e47] [cursor=pointer]:
+              - img
+            - textbox "與 ChatGPT 對話" [active] [ref=e50]:
+              - /placeholder: 想問什麼都可以
+            - button "傳送提示詞" [disabled] [ref=e54]:
+              - img [ref=e55]
+          - button [ref=e57]
+          - button [ref=e58]
+  - alert [ref=e63]
+  - status [ref=e64]

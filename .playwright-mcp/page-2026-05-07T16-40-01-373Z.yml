@@ -1,0 +1,151 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e7]:
+    - paragraph [ref=e9]:
+      - link "跳至導覽列" [ref=e10] [cursor=pointer]:
+        - /url: "#_r_1_"
+        - generic [ref=e11]: 跳至導覽列
+    - paragraph [ref=e13]:
+      - link "跳至主內容" [ref=e14] [cursor=pointer]:
+        - /url: "#_r_0_"
+        - generic [ref=e15]: 跳至主內容
+    - paragraph [ref=e17]:
+      - link "跳至標題" [ref=e18] [cursor=pointer]:
+        - /url: "#_r_2_"
+        - generic [ref=e19]: 跳至標題
+    - generic [ref=e20]:
+      - generic [ref=e22]:
+        - navigation "主選單" [ref=e24]:
+          - generic [ref=e25]:
+            - button "切換側邊導覽" [ref=e29] [cursor=pointer]:
+              - generic [ref=e32]:
+                - generic:
+                  - img
+            - generic [ref=e33]:
+              - button "建立設計" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]:
+                  - generic:
+                    - img
+              - paragraph [ref=e40]:
+                - generic [ref=e41]: 建立
+            - generic [ref=e42]:
+              - link "首頁" [ref=e47] [cursor=pointer]:
+                - /url: /?pl=1
+                - generic [ref=e49]:
+                  - generic [ref=e50]:
+                    - generic:
+                      - img
+                  - paragraph [ref=e51]: 首頁
+              - link "專案" [ref=e57] [cursor=pointer]:
+                - /url: /projects
+                - generic [ref=e59]:
+                  - generic [ref=e60]:
+                    - generic:
+                      - img
+                  - paragraph [ref=e61]: 專案
+              - link "範本" [ref=e67] [cursor=pointer]:
+                - /url: /templates/
+                - generic [ref=e69]:
+                  - generic [ref=e70]:
+                    - generic:
+                      - img
+                  - paragraph [ref=e71]: 範本
+              - link "品牌" [ref=e77] [cursor=pointer]:
+                - /url: /brand
+                - generic [ref=e79]:
+                  - generic [ref=e80]:
+                    - generic:
+                      - img
+                    - generic [ref=e84]:
+                      - generic:
+                        - img
+                  - paragraph [ref=e85]: 品牌
+              - link "Canva AI" [ref=e91] [cursor=pointer]:
+                - /url: /ai
+                - generic [ref=e93]:
+                  - generic [ref=e94]:
+                    - generic:
+                      - img
+                  - paragraph [ref=e95]: Canva AI
+              - button "顯示更多" [ref=e101] [cursor=pointer]:
+                - generic [ref=e103]:
+                  - generic [ref=e104]:
+                    - generic:
+                      - img
+                  - paragraph [ref=e108]: 顯示更多
+          - generic [ref=e109]:
+            - button "4 則未讀通知" [ref=e114] [cursor=pointer]:
+              - generic [ref=e117]:
+                - generic:
+                  - img
+                - generic [ref=e119]: "4"
+            - button "更多帳號和團隊選項" [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]:
+                - img [ref=e127]:
+                  - generic [ref=e129]: X
+                - generic [ref=e130]: 更多帳號和團隊選項
+        - generic [ref=e132]:
+          - link "Canva 首頁" [ref=e138] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e139]: Canva 首頁
+          - generic [ref=e148]:
+            - generic [ref=e149]: 正在載入導覽列
+            - navigation [ref=e153]:
+              - list [ref=e154]:
+                - navigation [ref=e155]:
+                  - list [ref=e156]
+      - main [ref=e183]:
+        - generic [ref=e185]:
+          - generic [ref=e186]: 主內容
+          - region [ref=e189]:
+            - generic [ref=e191]:
+              - region [ref=e194]
+              - region [ref=e203]:
+                - heading "你的專案" [level=2] [ref=e205]
+          - generic [ref=e206]: 已取消大量選擇
+          - generic [ref=e208]:
+            - generic [ref=e211]:
+              - generic [ref=e217]:
+                - combobox "類型" [ref=e225] [cursor=pointer]:
+                  - generic [ref=e226]: 類型
+                  - generic [ref=e227]:
+                    - generic:
+                      - img
+                - combobox "類別" [ref=e235] [cursor=pointer]:
+                  - generic [ref=e236]: 類別
+                  - generic [ref=e237]:
+                    - generic:
+                      - img
+                - combobox "已修改日期" [ref=e245] [cursor=pointer]:
+                  - generic [ref=e246]: 已修改日期
+                  - generic [ref=e247]:
+                    - generic:
+                      - img
+              - generic [ref=e250]:
+                - generic [ref=e253]:
+                  - combobox "排序方式" [ref=e259] [cursor=pointer]:
+                    - generic [ref=e260]:
+                      - generic:
+                        - img
+                  - button "以清單形式檢視" [ref=e264] [cursor=pointer]:
+                    - generic [ref=e265]:
+                      - generic:
+                        - img
+                - button "新增項目" [ref=e271] [cursor=pointer]:
+                  - generic [ref=e272]:
+                    - generic:
+                      - img
+            - generic [ref=e281]:
+              - generic "combined-projects-loading-placeholder" [ref=e282]
+              - 'button "下一頁清單: combined-projects-loading-placeholder" [ref=e484] [cursor=pointer]':
+                - generic [ref=e485]:
+                  - generic:
+                    - img
+  - generic [ref=e849]: 關閉選單
+  - generic [ref=e850]: 建立
+  - generic [ref=e851]: 通知
+  - generic [ref=e852]: 類型
+  - generic [ref=e853]: 類別
+  - generic [ref=e854]: 已修改日期
+  - generic [ref=e855]: 排序方式
+  - generic [ref=e856]: 以清單形式檢視
+  - generic [ref=e857]: 新增項目

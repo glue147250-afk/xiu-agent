@@ -1,0 +1,92 @@
+- main [ref=e6]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - heading "Canva AI Connector 想存取你的 Canva 帳號" [level=4] [ref=e13]
+      - generic [ref=e15]:
+        - generic:
+          - paragraph [ref=e20]: glue147250@gmail.com
+          - paragraph [ref=e22]:
+            - link "切換帳號" [ref=e23] [cursor=pointer]:
+              - /url: https://www.canva.com/logout?redirect=%2Flogin%2F%3Fredirect%3D%252Fapi%252Foauth%252Fauthorize%253Fclient_id%253DOC-AZb1vOWcedZR%2526redirect_uri%253Dhttps%25253A%25252F%25252Fmcp.canva.com%25252Fcallback%2526response_type%253Dcode%2526scope%253Dprofile%25253Aread%252Bdesign%25253Ameta%25253Aread%252Bdesign%25253Acontent%25253Awrite%252Bdesign%25253Acontent%25253Aread%252Bfolder%25253Aread%252Bfolder%25253Awrite%252Bbrandtemplate%25253Acontent%25253Aread%252Bbrandtemplate%25253Ameta%25253Aread%252Bcomment%25253Awrite%252Bcomment%25253Aread%252Basset%25253Aread%252Basset%25253Awrite%252Bbrandkit%25253Aread%252Bhelp%25253Aanswers%25253Aread%252Bhelp%25253Aanswers%25253Awrite%2526code_challenge%253DkqqOoFV7VL0hCSZNLa412cJfk5JTbTgIybCCBZ5RPtY%2526code_challenge_method%253Ds256%2526state%253DJhreS4LRof6-TNUqwE5UUdmvJPlgPuYBLjiy2NMzWAU
+      - paragraph [ref=e25]: 這將允許 Canva AI Connector：
+      - list [ref=e27]:
+        - listitem [ref=e28]:
+          - generic [ref=e29]:
+            - generic:
+              - img
+          - paragraph [ref=e32]: 查看你的使用者個人檔案和帳號資訊
+        - listitem [ref=e33]:
+          - generic [ref=e34]:
+            - generic:
+              - img
+          - paragraph [ref=e37]: 查看你的設計中繼資料
+        - listitem [ref=e38]:
+          - generic [ref=e39]:
+            - generic:
+              - img
+          - paragraph [ref=e42]: 建立設計
+        - listitem [ref=e43]:
+          - generic [ref=e44]:
+            - generic:
+              - img
+          - paragraph [ref=e47]: 查看你的設計內容
+        - listitem [ref=e48]:
+          - generic [ref=e49]:
+            - generic:
+              - img
+          - paragraph [ref=e52]: 查看你的資料夾
+        - listitem [ref=e53]:
+          - generic [ref=e54]:
+            - generic:
+              - img
+          - paragraph [ref=e57]: 上傳、修改和刪除你的資料夾
+        - listitem [ref=e58]:
+          - generic [ref=e59]:
+            - generic:
+              - img
+          - paragraph [ref=e62]: 查看你團隊的品牌範本內容
+        - listitem [ref=e63]:
+          - generic [ref=e64]:
+            - generic:
+              - img
+          - paragraph [ref=e67]: 查看你團隊的品牌範本中繼資料
+        - listitem [ref=e68]:
+          - generic [ref=e69]:
+            - generic:
+              - img
+          - paragraph [ref=e72]: 對設計發佈評論
+        - listitem [ref=e73]:
+          - generic [ref=e74]:
+            - generic:
+              - img
+          - paragraph [ref=e77]: 查看設計的評論
+        - listitem [ref=e78]:
+          - generic [ref=e79]:
+            - generic:
+              - img
+          - paragraph [ref=e82]: 查看你的資產中繼資料
+        - listitem [ref=e83]:
+          - generic [ref=e84]:
+            - generic:
+              - img
+          - paragraph [ref=e87]: 上傳、修改和刪除你的資產
+        - listitem [ref=e88]:
+          - generic [ref=e89]:
+            - generic:
+              - img
+          - paragraph [ref=e92]: 查看團隊品牌工具組的中繼資料
+        - listitem [ref=e93]:
+          - generic [ref=e94]:
+            - generic:
+              - img
+          - paragraph [ref=e97]: 取得 Canva 設計協助
+      - button "允許" [ref=e99] [cursor=pointer]:
+        - generic [ref=e100]: 允許
+      - button "取消" [ref=e102] [cursor=pointer]:
+        - generic [ref=e103]: 取消
+    - paragraph [ref=e106]:
+      - generic [ref=e107]:
+        - text: 請參閱我們的
+        - link "隱私權政策" [ref=e108] [cursor=pointer]:
+          - /url: https://www.canva.com/policies/privacy-policy/
+        - text: ，瞭解 Canva 會如何處理你的資料。

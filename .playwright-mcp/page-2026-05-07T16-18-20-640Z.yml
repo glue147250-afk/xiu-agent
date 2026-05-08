@@ -1,0 +1,859 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: Loading finished
+  - generic [ref=e6]:
+    - paragraph [ref=e8]:
+      - link "Skip to main content" [ref=e9] [cursor=pointer]:
+        - /url: "#_R_rH1_"
+        - generic [ref=e10]: Skip to main content
+    - banner [ref=e13]:
+      - generic [ref=e17]:
+        - link "Canva home" [ref=e20] [cursor=pointer]:
+          - /url: https://www.canva.com/
+          - generic [ref=e21]: Canva home
+        - navigation [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - button "Design" [ref=e30] [cursor=pointer]:
+                - generic [ref=e31]: Design
+            - listitem [ref=e32]:
+              - button "Product" [ref=e33] [cursor=pointer]:
+                - generic [ref=e34]: Product
+            - listitem [ref=e35]:
+              - button "Plans" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]: Plans
+            - listitem [ref=e38]:
+              - button "Business" [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]: Business
+            - listitem [ref=e41]:
+              - button "Education" [ref=e42] [cursor=pointer]:
+                - generic [ref=e43]: Education
+            - listitem [ref=e44]:
+              - button "Help" [ref=e45] [cursor=pointer]:
+                - generic [ref=e46]: Help
+        - generic [ref=e49]:
+          - button "Sign up" [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: Sign up
+          - button "Log in" [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: Log in
+    - main [ref=e55]:
+      - generic [ref=e59]:
+        - generic [ref=e61]:
+          - link "Help Center" [ref=e63] [cursor=pointer]:
+            - /url: /help/
+            - heading "Help Center" [level=3] [ref=e64]
+          - search [ref=e68]:
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - generic:
+                  - img
+              - combobox "Search the Canva Help Center" [ref=e73]
+            - button "Submit Search" [ref=e75]
+        - separator [ref=e77]
+        - generic [ref=e80]:
+          - navigation "Breadcrumb" [ref=e83]:
+            - list [ref=e84]:
+              - listitem [ref=e85]:
+                - link "Help Center" [ref=e86] [cursor=pointer]:
+                  - /url: /help/
+                - generic:
+                  - img
+              - listitem [ref=e87]:
+                - button "Show hidden breadcrumb item" [ref=e89] [cursor=pointer]:
+                  - paragraph [ref=e91]: ...
+                - generic:
+                  - img
+              - listitem [ref=e92]:
+                - button "Show hidden breadcrumb item" [ref=e94] [cursor=pointer]:
+                  - paragraph [ref=e96]: ...
+                - generic:
+                  - img
+              - listitem [ref=e97]:
+                - button "Show hidden breadcrumb item" [ref=e99] [cursor=pointer]:
+                  - paragraph [ref=e101]: ...
+                - generic:
+                  - img
+              - listitem [ref=e102]:
+                - button "Connect AI assistants to Canva with the AI Connector - Expand breadcrumb" [ref=e104] [cursor=pointer]: Connect AI assistants to Canva with the AI Connector
+          - article [ref=e107]:
+            - heading "Connect AI assistants to Canva with the AI Connector" [level=1] [ref=e108]
+            - navigation [ref=e109]:
+              - paragraph [ref=e111]: In this article
+              - menu [ref=e113]:
+                - menuitem "Connection methods" [ref=e114] [cursor=pointer]:
+                  - generic [ref=e115]:
+                    - generic [ref=e116]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e118]: Connection methods
+                - menuitem "Before you start" [ref=e119] [cursor=pointer]:
+                  - generic [ref=e120]:
+                    - generic [ref=e121]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e123]: Before you start
+                - menuitem "Connect through ChatGPT" [ref=e124] [cursor=pointer]:
+                  - generic [ref=e125]:
+                    - generic [ref=e126]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e128]: Connect through ChatGPT
+                - menuitem "Use Deep Research with Canva" [ref=e129] [cursor=pointer]:
+                  - generic [ref=e130]:
+                    - generic [ref=e131]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e133]: Use Deep Research with Canva
+                - menuitem "Connect through Claude" [ref=e134] [cursor=pointer]:
+                  - generic [ref=e135]:
+                    - generic [ref=e136]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e138]: Connect through Claude
+                - menuitem "Disconnect Canva AI Connector" [ref=e139] [cursor=pointer]:
+                  - generic [ref=e140]:
+                    - generic [ref=e141]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e143]: Disconnect Canva AI Connector
+                - menuitem "Admin controls for teams" [ref=e144] [cursor=pointer]:
+                  - generic [ref=e145]:
+                    - generic [ref=e146]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e148]: Admin controls for teams
+                - menuitem "Troubleshooting" [ref=e149] [cursor=pointer]:
+                  - generic [ref=e150]:
+                    - generic [ref=e151]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e153]: Troubleshooting
+                - menuitem "FAQs" [ref=e154] [cursor=pointer]:
+                  - generic [ref=e155]:
+                    - generic [ref=e156]:
+                      - generic:
+                        - img
+                    - paragraph [ref=e158]: FAQs
+            - separator [ref=e160]
+            - generic [ref=e161]:
+              - paragraph [ref=e162]: You can connect AI assistants like Claude, ChatGPT, and Cursor to Canva. Once connected, your AI assistant can create designs with Canva AI, autofill templates, find existing designs, and export them as PDFs or images.
+              - generic [ref=e164]:
+                - link "Copy link to heading" [ref=e167] [cursor=pointer]:
+                  - /url: "#connection-methods"
+                  - generic [ref=e168]:
+                    - generic:
+                      - img
+                - heading "Connection methods" [level=2] [ref=e169]
+              - paragraph [ref=e170]: "Choose the method that works best for your AI assistant:"
+              - list [ref=e171]:
+                - listitem [ref=e172]: Apps/Connectors - ChatGPT App, Claude Connector
+                - listitem [ref=e173]: Manual Configuration - Claude Desktop, Cursor, Claude Code
+              - generic [ref=e175]:
+                - link "Copy link to heading" [ref=e178] [cursor=pointer]:
+                  - /url: "#before-you-start"
+                  - generic [ref=e179]:
+                    - generic:
+                      - img
+                - heading "Before you start" [level=2] [ref=e180]
+              - paragraph [ref=e181]: "The AI Connector lets AI assistants connect to Canva's API. To use the Canva AI Connector, you'll need:"
+              - list [ref=e182]:
+                - listitem [ref=e183]:
+                  - text: "An AI assistant that supports Model Context Protocol (MCP):"
+                  - list [ref=e184]:
+                    - listitem [ref=e185]: ChatGPT
+                    - listitem [ref=e186]: Claude Desktop
+                    - listitem [ref=e187]: Claude Code
+                - listitem [ref=e188]: A Canva account (any plan)
+            - note [ref=e189]:
+              - generic [ref=e191]:
+                - generic [ref=e192]:
+                  - generic:
+                    - img
+                - paragraph [ref=e195]:
+                  - text: "Note: For detailed setup instructions, check the"
+                  - link "Canva MCP Server documentation" [ref=e196] [cursor=pointer]:
+                    - /url: https://www.canva.dev/docs/connect/canva-mcp-server-setup/
+                  - text: . Each AI tool has specific configuration steps.
+            - generic [ref=e197]:
+              - paragraph [ref=e198]: Once you're set up, return here to confirm the connection and explore usage tips.
+              - generic [ref=e200]:
+                - link "Copy link to heading" [ref=e203] [cursor=pointer]:
+                  - /url: "#connect-through-chatgpt"
+                  - generic [ref=e204]:
+                    - generic:
+                      - img
+                - heading "Connect through ChatGPT" [level=2] [ref=e205]
+            - generic [ref=e208]:
+              - link "Copy link to heading" [ref=e211] [cursor=pointer]:
+                - /url: "#turn-on-canva-in-chatgpt"
+                - generic [ref=e212]:
+                  - generic:
+                    - img
+              - heading "Turn on Canva in ChatGPT" [level=3] [ref=e213]
+            - generic [ref=e215]:
+              - tablist [ref=e217]:
+                - tab "Desktop browser" [selected] [ref=e219] [cursor=pointer]:
+                  - generic [ref=e221]:
+                    - generic [ref=e223]: Desktop browser
+                    - generic [ref=e225]: Desktop browser
+              - tabpanel [ref=e227]:
+                - list [ref=e229]:
+                  - listitem [ref=e230]: Open ChatGPT and select Settings.
+                  - listitem [ref=e231]: Go to Apps & Connectors.
+                  - listitem [ref=e232]: Find Canva and follow the prompts to connect.
+            - generic [ref=e235]:
+              - link "Copy link to heading" [ref=e238] [cursor=pointer]:
+                - /url: "#turn-off-canva-in-chatgpt"
+                - generic [ref=e239]:
+                  - generic:
+                    - img
+              - heading "Turn off Canva in ChatGPT" [level=3] [ref=e240]
+            - generic [ref=e242]:
+              - tablist [ref=e244]:
+                - tab "Desktop browser" [selected] [ref=e246] [cursor=pointer]:
+                  - generic [ref=e248]:
+                    - generic [ref=e250]: Desktop browser
+                    - generic [ref=e252]: Desktop browser
+              - tabpanel [ref=e254]:
+                - list [ref=e256]:
+                  - listitem [ref=e257]: Go to Settings > Apps & Connectors.
+                  - listitem [ref=e258]: Find Canva and select Manage.
+                  - listitem [ref=e259]: Select Disconnect.
+            - generic [ref=e260]:
+              - generic [ref=e262]:
+                - link "Copy link to heading" [ref=e265] [cursor=pointer]:
+                  - /url: "#use-deep-research-with-canva"
+                  - generic [ref=e266]:
+                    - generic:
+                      - img
+                - heading "Use Deep Research with Canva" [level=2] [ref=e267]
+              - paragraph [ref=e268]: You can enable Canva as a data source inside supported AI assistants.
+            - generic [ref=e270]:
+              - tablist [ref=e272]:
+                - tab "Desktop browser" [selected] [ref=e274] [cursor=pointer]:
+                  - generic [ref=e276]:
+                    - generic [ref=e278]: Desktop browser
+                    - generic [ref=e280]: Desktop browser
+              - tabpanel [ref=e282]:
+                - list [ref=e284]:
+                  - listitem [ref=e285]: In a chat, select ➕ Plus.
+                  - listitem [ref=e286]: Enable Canva Deep Research.
+                  - listitem [ref=e287]: Select Sources, then toggle Canva on.
+            - generic [ref=e288]:
+              - generic [ref=e290]:
+                - link "Copy link to heading" [ref=e293] [cursor=pointer]:
+                  - /url: "#connect-through-claude"
+                  - generic [ref=e294]:
+                    - generic:
+                      - img
+                - heading "Connect through Claude" [level=2] [ref=e295]
+              - generic [ref=e297]:
+                - link "Copy link to heading" [ref=e300] [cursor=pointer]:
+                  - /url: "#turn-on-canva-in-claude"
+                  - generic [ref=e301]:
+                    - generic:
+                      - img
+                - heading "Turn on Canva in Claude" [level=3] [ref=e302]
+            - generic [ref=e304]:
+              - tablist [ref=e306]:
+                - tab "Desktop browser" [selected] [ref=e308] [cursor=pointer]:
+                  - generic [ref=e310]:
+                    - generic [ref=e312]: Desktop browser
+                    - generic [ref=e314]: Desktop browser
+                - tab "Mobile app" [ref=e316] [cursor=pointer]:
+                  - generic [ref=e318]:
+                    - generic [ref=e320]: Mobile app
+                    - generic [ref=e322]: Mobile app
+              - tabpanel [ref=e324]:
+                - generic [ref=e325]:
+                  - list [ref=e326]:
+                    - listitem [ref=e327]: Open Claude and go to Settings.
+                    - listitem [ref=e328]: Select Connectors.
+                    - listitem [ref=e329]: Find Canva in the list and select it.
+                    - listitem [ref=e330]: Follow the prompts to connect your Canva account.
+                    - listitem [ref=e331]: In a new chat, select the settings icon.
+                    - listitem [ref=e332]: In the Connectors section, toggle Canva on.
+                  - paragraph [ref=e333]: Turn off Canva in Claude
+                  - paragraph [ref=e334]: "To temporarily disable Canva in a chat:"
+                  - list [ref=e335]:
+                    - listitem [ref=e336]: Start a new chat and select the settings icon.
+                    - listitem [ref=e337]: In the Connectors section, toggle Canva off.
+                  - paragraph [ref=e338]: "To completely disconnect your account:"
+                  - list [ref=e339]:
+                    - listitem [ref=e340]: Go to Settings > Connectors.
+                    - listitem [ref=e341]: Find Canva and select ⋯ (More).
+                    - listitem [ref=e342]: Choose Disconnect and confirm.
+            - generic [ref=e343]:
+              - generic [ref=e345]:
+                - link "Copy link to heading" [ref=e348] [cursor=pointer]:
+                  - /url: "#disconnect-canva-ai-connector"
+                  - generic [ref=e349]:
+                    - generic:
+                      - img
+                - heading "Disconnect Canva AI Connector" [level=2] [ref=e350]
+              - paragraph [ref=e351]: "To remove the connection:"
+            - generic [ref=e353]:
+              - tablist [ref=e355]:
+                - tab "Desktop browser" [selected] [ref=e357] [cursor=pointer]:
+                  - generic [ref=e359]:
+                    - generic [ref=e361]: Desktop browser
+                    - generic [ref=e363]: Desktop browser
+              - tabpanel [ref=e365]:
+                - list [ref=e367]:
+                  - listitem [ref=e368]: Go to Settings, then select Your Profile.
+                  - listitem [ref=e369]: Select Integrations connected to Canva.
+                  - listitem [ref=e370]: Select Disconnect next to Canva AI Connector.
+            - generic [ref=e371]:
+              - generic [ref=e373]:
+                - link "Copy link to heading" [ref=e376] [cursor=pointer]:
+                  - /url: "#admin-controls-for-teams"
+                  - generic [ref=e377]:
+                    - generic:
+                      - img
+                - heading "Admin controls for teams" [level=2] [ref=e378]
+              - paragraph [ref=e379]: If you're using Canva Teams, Nonprofits, Education, or Enterprise, your admin controls AI Connector access.
+              - generic [ref=e381]:
+                - link "Copy link to heading" [ref=e384] [cursor=pointer]:
+                  - /url: "#admin-settings"
+                  - generic [ref=e385]:
+                    - generic:
+                      - img
+                - heading "Admin settings" [level=3] [ref=e386]
+              - list [ref=e387]:
+                - listitem [ref=e388]: Canva AI Connector is classified as a third-party integration
+                - listitem [ref=e389]: Admins can enable/disable it under Controls and Permissions
+                - listitem [ref=e390]: When disabled, team members can't connect AI assistants
+                - listitem [ref=e391]: The server uses the same permissions as the Connect API
+              - generic [ref=e393]:
+                - link "Copy link to heading" [ref=e396] [cursor=pointer]:
+                  - /url: "#manage-team-access"
+                  - generic [ref=e397]:
+                    - generic:
+                      - img
+                - heading "Manage team access" [level=3] [ref=e398]
+            - generic [ref=e400]:
+              - tablist [ref=e402]:
+                - tab "Desktop browser" [selected] [ref=e404] [cursor=pointer]:
+                  - generic [ref=e406]:
+                    - generic [ref=e408]: Desktop browser
+                    - generic [ref=e410]: Desktop browser
+              - tabpanel [ref=e412]:
+                - list [ref=e414]:
+                  - listitem [ref=e415]: Go to your Admin Dashboard.
+                  - listitem [ref=e416]: Go to Controls and Permissions.
+                  - listitem [ref=e417]: Find Third-party integrations.
+                  - listitem [ref=e418]: Toggle Canva AI Connector access on or off.
+            - note [ref=e419]:
+              - generic [ref=e421]:
+                - generic [ref=e422]:
+                  - generic:
+                    - img
+                - paragraph [ref=e425]: "Note: When enabled, the AI Connector can access design metadata, create and edit designs, and use autofill features (if available in your plan). Review your data governance policies before enabling."
+            - generic [ref=e426]:
+              - generic [ref=e428]:
+                - link "Copy link to heading" [ref=e431] [cursor=pointer]:
+                  - /url: "#security-and-data-access"
+                  - generic [ref=e432]:
+                    - generic:
+                      - img
+                - heading "Security and data access" [level=3] [ref=e433]
+              - paragraph [ref=e434]: "When enabled, the Canva AI Connector can:"
+              - list [ref=e435]:
+                - listitem [ref=e436]: Access design metadata and folders
+                - listitem [ref=e437]: Create and edit designs
+                - listitem [ref=e438]: Autofill templates (if included in your plan)
+              - paragraph [ref=e439]: "For Enterprise and Education teams:"
+              - list [ref=e440]:
+                - listitem [ref=e441]: Review your data governance policies before enabling
+                - listitem [ref=e442]: Consult your IT team or compliance lead if unsure
+                - listitem [ref=e443]: Limit access to approved users where needed
+              - generic [ref=e445]:
+                - link "Copy link to heading" [ref=e448] [cursor=pointer]:
+                  - /url: "#connect-api-alignment"
+                  - generic [ref=e449]:
+                    - generic:
+                      - img
+                - heading "Connect API alignment" [level=3] [ref=e450]
+              - paragraph [ref=e451]: The Canva AI Connector uses the same endpoints as the Canva Connect API. Over time, it'll support the full suite of Connect API functionality, including content autofill, design creation, and editing features.
+              - paragraph [ref=e452]: If your organization isn’t comfortable with granting access to all Connect API capabilities, we recommend disabling the AI Connector in your admin Controls and Permissions settings.
+              - generic [ref=e454]:
+                - link "Copy link to heading" [ref=e457] [cursor=pointer]:
+                  - /url: "#troubleshooting"
+                  - generic [ref=e458]:
+                    - generic:
+                      - img
+                - heading "Troubleshooting" [level=2] [ref=e459]
+              - generic [ref=e461]:
+                - link "Copy link to heading" [ref=e464] [cursor=pointer]:
+                  - /url: "#can-t-connect-to-the-ai-connector-"
+                  - generic [ref=e465]:
+                    - generic:
+                      - img
+                - heading "Can’t connect to the AI Connector?" [level=3] [ref=e466]
+              - list [ref=e467]:
+                - listitem [ref=e468]: Ensure your admin has enabled third-party integrations (Enterprise/EDU/Teams)
+                - listitem [ref=e469]: Confirm you're logged into the correct Canva account.
+                - listitem [ref=e470]: Make sure Node.js 22.16+ is installed and functioning.
+              - generic [ref=e472]:
+                - link "Copy link to heading" [ref=e475] [cursor=pointer]:
+                  - /url: "#getting-access-denied-"
+                  - generic [ref=e476]:
+                    - generic:
+                      - img
+                - heading "Getting access denied?" [level=3] [ref=e477]
+              - list [ref=e478]:
+                - listitem [ref=e479]: Contact your admin to enable the Canva AI Connector.
+                - listitem [ref=e480]: Check whether your account has access to the features you're attempting to use (e.g. autofill)
+              - generic [ref=e482]:
+                - link "Copy link to heading" [ref=e485] [cursor=pointer]:
+                  - /url: "#faqs"
+                  - generic [ref=e486]:
+                    - generic:
+                      - img
+                - heading "FAQs" [level=2] [ref=e487]
+              - generic [ref=e489]:
+                - link "Copy link to heading" [ref=e492] [cursor=pointer]:
+                  - /url: "#what-can-i-do-with-ai-connector-"
+                  - generic [ref=e493]:
+                    - generic:
+                      - img
+                - heading "What can I do with AI Connector?" [level=3] [ref=e494]
+              - paragraph [ref=e495]:
+                - text: Your AI assistant can search designs, autofill templates, export files, and more. See
+                - link "Use Canva in your AI assistan" [ref=e496] [cursor=pointer]:
+                  - /url: /help/mcp-canva-usage/
+                - text: t for all available actions and examples.
+              - generic [ref=e498]:
+                - link "Copy link to heading" [ref=e501] [cursor=pointer]:
+                  - /url: "#can-i-use-it-on-multiple-ai-assistants-"
+                  - generic [ref=e502]:
+                    - generic:
+                      - img
+                - heading "Can I use it on multiple AI assistants?" [level=3] [ref=e503]
+              - paragraph [ref=e504]: Yes. You can set up multiple assistants or clients using the same Canva account.
+              - generic [ref=e506]:
+                - link "Copy link to heading" [ref=e509] [cursor=pointer]:
+                  - /url: "#is-this-the-same-as-the-developer-mcp-server-"
+                  - generic [ref=e510]:
+                    - generic:
+                      - img
+                - heading "Is this the same as the Developer MCP Server?" [level=3] [ref=e511]
+              - paragraph [ref=e512]:
+                - text: No. This connector is designed for everyday creative use, not developer tools. Want to dive deeper? Check out the
+                - link "Canva Developer MCP Server technical guide" [ref=e513] [cursor=pointer]:
+                  - /url: https://www.canva.dev/docs/connect/mcp-server/
+                - text: for an AI-assisted developer experience when creating Canva apps and integrations.
+            - generic [ref=e518]:
+              - heading "How would you rate the help you received from this article?" [level=4] [ref=e519]
+              - radiogroup "How would you rate the help you received from this article?" [ref=e520]:
+                - generic [ref=e521]:
+                  - radio "Good" [ref=e522] [cursor=pointer]:
+                    - generic [ref=e524]:
+                      - img [ref=e529]
+                      - generic [ref=e537]: Good
+                  - radio "Not so good" [ref=e538] [cursor=pointer]:
+                    - generic [ref=e540]:
+                      - img [ref=e545]
+                      - generic [ref=e553]: Not so good
+            - generic [ref=e555]:
+              - heading "People also viewed" [level=4] [ref=e556]
+              - generic [ref=e558]:
+                - link [ref=e559] [cursor=pointer]:
+                  - /url: /help/new-canva-ai/
+                  - generic [ref=e560]:
+                    - paragraph [ref=e561]: What’s new in Canva AI 2.0
+                    - paragraph [ref=e564]: "Canva AI 2.0 lets you create and edit in Canva by chatting with AI. It can see your design and make edits, like updating elements, changing styles, or refining your layout, and keeping your designs on brand, all from a simple prompt. Canva AI 2.0 can do all these: Design something Describe what you want, like a presentation, social post, or report. Canva AI 2.0 creates a full design in the editor. Keep refining by chatting with Canva AI. It can update elements, fonts and even your entire design look. Canva AI updates your design based on your feedback. Learn more: Use Canva AI to refine designs through conversation Create on-brand designs Create designs that match your Brand Kit and Brand Templates. Select ➕ plus on the Canva AI 2.0 homepage, choose your Brand Kit and Brand Template, and Canva AI does the rest Learn more: Generate on-brand designs with Brand Templates and Brand Kits Write, refine, or summarize a doc Generate, refine, and summarize docs through conversation. Whether you're starting from scratch or polishing a draft, Canva AI 2.0 handles it. Learn more: Use Canva AI to generate, refine, and summarize docs Create or refine a presentation Build and refine presentations using Canva AI. Describe what you need and let Canva AI 2.0 structure your slides from a prompt or template. Learn more: Create and refine presentations with Canva AI and Page tools Research a topic and create content Canva AI can search the web for the latest information on your topic. This helps you quickly create detailed presentations, social posts, reports, and print materials. Save your preferences Memory Library builds a personalized profile of your preferences, like style, colors, and tone to ensure every output is tailored to you. Learn more: Use Memory Library to personalize Canva AI Automate recurring tasks Schedule Canva AI to create or update designs on a repeating schedule. Choose daily, weekly, monthly, or custom timing. Learn more: Use Scheduled Tasks Work with data and spreadsheets Use Canva AI to manage tasks and work with data directly in Sheets. Learn more: Use Canva AI to generate Sheets Write and edit code Use Code 2.0 to write and edit interactive code within your designs. Learn more: Create interactive designs with Canva Code Connect to your other tools Use Connectors to link Canva AI to your other tools and platforms. Learn more: Connect third-party apps to Canva AI Learn more about Canva AI 2.0."
+                - link [ref=e565] [cursor=pointer]:
+                  - /url: /help/connect-apps-canva-ai/
+                  - generic [ref=e566]:
+                    - paragraph [ref=e567]: Connect third-party apps to Canva AI
+                    - paragraph [ref=e570]: "Connect third-party apps like Slack, Gmail, Zoom, or Notion to give Canva AI more context to generate designs, content, and insights that are more relevant to you. Once connected, you can use information from your apps in your prompts without leaving Canva. Looking to import files to Canva AI instead? See Import files from cloud storage apps to Canva AI . You can connect your apps to Canva AI from your homepage or while editing a design. From the homepage From your homepage, go to Canva AI. Select the Plus icon, then choose Connect apps . Choose from the list of available apps. If you haven't linked your account, select Connect and follow the prompts to authorize Canva to access your content. Toggle on the app to activate it. Enter a prompt, then select the Submit button. From the editor Open a design, then select the Templates, Elements, or Canva AI tab. Select the Plus icon, then choose Connect apps . Choose from the list of available apps. If you haven't linked your account yet, select Connect and follow the prompts to authorize Canva to access your content. Toggle on the app to activate it. Enter a prompt, then select the Submit button. Tip: You can have up to 5 apps active at a time . If you've reached the limit, toggle off an existing app to activate a new one. Toggling off an app doesn’t disconnect it. It just stops Canva AI from using it as context. Disconnect apps from Canva AI You can disconnect an app from your Settings or by following these steps: Select the Plus icon, then choose Connect apps . Select Manage apps . Choose the app you want to disconnect, then select Disconnect . The app will be disconnected everywhere in Canva. Check supported apps These apps can be connected to Canva AI to use as context in your prompts: Atlassian Financial Datasets Gmail Google Calendar Google Drive Linear Microsoft 365 Notion Outlook Slack Zoom Troubleshooting My app won't connect You may be signed into the wrong account or the authorization process did not complete. Try connecting the app again using the correct account. If it still fails, disconnect the app, refresh the page, and reconnect it. Canva AI is not using a connected app The app may not be toggled on or referenced in your prompt. Go to Connect apps, make sure the app is toggled on, then enter a prompt that clearly references the app."
+                - link [ref=e571] [cursor=pointer]:
+                  - /url: /help/using-magic-design/
+                  - generic [ref=e572]:
+                    - paragraph [ref=e573]: Generate unique designs instantly with AI
+                    - paragraph [ref=e576]: "Use Canva AI to create personalized designs quickly. Whether you need a social media post, presentation, or video, you can generate designs that match your style and needs. Tips : Learn more about how this feature counts toward your AI usage. Learn how to write better prompts to maximize your AI allowance . Access Canva AI You can access Canva AI from the homepage or inside the editor by selecting Canva AI on the side navigation on desktop, or on the bottom menu on mobile. From the Canva homepage, select Canva AI on the side navigation. Select Design from the options. Enter a prompt describing what you want to create, or upload media to inspire your design. Select the arrow or press Enter to generate your design. Tap Canva AI on the bottom navigation. Select Design from the options. Enter a prompt describing what you want to create, or upload media to inspire your design. Tap the arrow to generate your design. Use Web Research in Canva AI to find the latest information on your topic. You will see up to eight templates in the results. Select Brand Hub to incorporate your brand’s styles. If you’re using Canva AI from the homepage, you may preview a result by clicking the (more icon) that appears. Then, select Preview this template . Click Customize this template to get to the editor. What kind of designs can I create with Canva AI? You can create presentations, posters, cards, flyers, invitations (square), business cards, postcards, documents, and social media designs (Instagram posts, stories, Facebook posts, Facebook covers, Pinterest pins, YouTube thumbnails, YouTube banners, and X/Twitter posts). You can also use Canva AI for Video to create social media videos, such as Instagram Reels or TikTok videos. You can create videos that are 1920×1080 px (horizontal), 1080×1920 px (vertical), or 1080×1080 px (square). Can I control who in my team has access to Canva AI features? If you’re an owner or admin, you can choose who can access Canva AI in your team. Learn how to change your teams’ access to Magic Features. If you’re a team member and can’t access a Canva AI feature, it’s possible that access is restricted to you. Contact your team’s owner or admin, or your class teacher, to request access. Depending on the language set in Canva, some Team members may not have access to Canva AI even if it’s enabled. My images or videos are not uploading If your images or videos are not uploading, make sure your files are supported and within Canva’s upload size limit. See Upload formats and requirements for details. Related articles Get started with Canva AI Create a presentation with Canva AI Create a video clip in Canva AI Create interactive designs with Canva Code"
+                - link [ref=e577] [cursor=pointer]:
+                  - /url: /help/edit-designs-with-ask-canva/
+                  - generic [ref=e578]:
+                    - paragraph [ref=e579]: Use Ask Canva for AI-powered design edits
+                    - paragraph [ref=e582]: "Ask Canva lets you get AI-powered assistance directly within your design. By selecting Ask Canva in the editor toolbar, you can request targeted design edits, generate images, rewrite text, and receive design advice. Ask Canva only uses your monthly AI allowance when your request uses a p remium AI feature . Learn more about AI access in Canva , and track your balance anytime with the AI usage tracker. Select an element or a page in your design that you want to edit. From the editor toolbar, select Ask Canva . You’ll be redirected to the Canva AI panel. Write down what you’d like the AI to do. For example, “rewrite this paragraph concisely”, “make this element look more realistic”, “generate a new graphic”. Your requested edits will automatically apply to your design. If you selected a page, you can also choose from the contextual prompt suggestions: Redesign this page Add background Change style Select an element or a page in your design that you want to edit. From the editor toolbar, select Canva AI . Write down what you’d like the AI to do. For example, “rewrite this paragraph concisely”, “make this element look more realistic”, “generate a new graphic”. Your requested edits will automatically apply to your design. If you selected a page, you can also choose from the contextual prompt suggestions.: Redesign this page Add background Change style FAQs Why can’t I mention @Canva in the comments anymore? We've updated how you access our AI assistant. Instead of clicking on an element and commenting on it, you can click Ask Canva to open Canva AI 2.0 in the side panel and instruct your design requests."
+        - paragraph [ref=e584]:
+          - link "Skip to end of footer" [ref=e585] [cursor=pointer]:
+            - /url: "#_R_3derH1_"
+            - generic [ref=e586]: Skip to end of footer
+        - generic [ref=e589]:
+          - generic [ref=e596]:
+            - generic [ref=e599]:
+              - heading "Download Canva for free" [level=2] [ref=e601]
+              - generic [ref=e603]:
+                - generic:
+                  - link "Windows" [ref=e605] [cursor=pointer]:
+                    - /url: https://www.canva.com/download/windows/
+                    - generic [ref=e606]: Windows
+                  - link "Mac" [ref=e608] [cursor=pointer]:
+                    - /url: https://www.canva.com/download/mac/
+                    - generic [ref=e609]: Mac
+            - navigation [ref=e612]:
+              - list [ref=e614]:
+                - listitem [ref=e615]:
+                  - heading "Product" [level=2] [ref=e617]:
+                    - generic [ref=e618]: Product
+                  - list "Product" [ref=e619]:
+                    - listitem [ref=e620]:
+                      - link "Latest launches" [ref=e621] [cursor=pointer]:
+                        - /url: https://www.canva.com/launches/
+                        - generic [ref=e622]: Latest launches
+                    - listitem [ref=e623]:
+                      - link "Visual Suite" [ref=e624] [cursor=pointer]:
+                        - /url: https://www.canva.com/visual-suite/
+                        - generic [ref=e625]: Visual Suite
+                    - listitem [ref=e626]:
+                      - link "Magic Studio" [ref=e627] [cursor=pointer]:
+                        - /url: https://www.canva.com/magic/
+                        - generic [ref=e628]: Magic Studio
+                    - listitem [ref=e629]:
+                      - link "Brand management" [ref=e630] [cursor=pointer]:
+                        - /url: https://www.canva.com/business/features/brand/
+                        - generic [ref=e631]: Brand management
+                    - listitem [ref=e632]:
+                      - link "Social media" [ref=e633] [cursor=pointer]:
+                        - /url: https://www.canva.com/social-media/
+                        - generic [ref=e634]: Social media
+                    - listitem [ref=e635]:
+                      - link "Features" [ref=e636] [cursor=pointer]:
+                        - /url: https://www.canva.com/features/
+                        - generic [ref=e637]: Features
+                    - listitem [ref=e638]:
+                      - link "Print" [ref=e639] [cursor=pointer]:
+                        - /url: https://www.canva.com/print/
+                        - generic [ref=e640]: Print
+                    - listitem [ref=e641]:
+                      - link "Apps Marketplace" [ref=e642] [cursor=pointer]:
+                        - /url: https://www.canva.com/apps/
+                        - generic [ref=e643]: Apps Marketplace
+                    - listitem [ref=e644]:
+                      - link "Affinity" [ref=e645] [cursor=pointer]:
+                        - /url: https://www.affinity.studio/
+                        - generic [ref=e646]:
+                          - text: Affinity
+                          - generic [ref=e649]:
+                            - generic:
+                              - img
+                - listitem [ref=e650]:
+                  - heading "Plans" [level=2] [ref=e652]:
+                    - generic [ref=e653]: Plans
+                  - list "Plans" [ref=e654]:
+                    - listitem [ref=e655]:
+                      - link "Pricing" [ref=e656] [cursor=pointer]:
+                        - /url: https://www.canva.com/pricing/
+                        - generic [ref=e657]: Pricing
+                    - listitem [ref=e658]:
+                      - link "Pro" [ref=e659] [cursor=pointer]:
+                        - /url: https://www.canva.com/pro/
+                        - generic [ref=e660]: Pro
+                    - listitem [ref=e661]:
+                      - link "Business" [ref=e662] [cursor=pointer]:
+                        - /url: https://www.canva.com/canva-business/
+                        - generic [ref=e663]: Business
+                    - listitem [ref=e664]:
+                      - link "Enterprise" [ref=e665] [cursor=pointer]:
+                        - /url: https://www.canva.com/enterprise/
+                        - generic [ref=e666]: Enterprise
+                    - listitem [ref=e667]:
+                      - link "Education" [ref=e668] [cursor=pointer]:
+                        - /url: https://www.canva.com/education/
+                        - generic [ref=e669]: Education
+                    - listitem [ref=e670]:
+                      - link "Higher education" [ref=e671] [cursor=pointer]:
+                        - /url: https://www.canva.com/for-campus/
+                        - generic [ref=e672]: Higher education
+                    - listitem [ref=e673]:
+                      - link "Nonprofits" [ref=e674] [cursor=pointer]:
+                        - /url: https://www.canva.com/canva-for-nonprofits/
+                        - generic [ref=e675]: Nonprofits
+                    - listitem [ref=e676]:
+                      - link "Contact Sales" [ref=e677] [cursor=pointer]:
+                        - /url: https://www.canva.com/contact-sales/
+                        - generic [ref=e678]: Contact Sales
+                - listitem [ref=e679]:
+                  - heading "About" [level=2] [ref=e681]:
+                    - generic [ref=e682]: About
+                  - list "About" [ref=e683]:
+                    - listitem [ref=e684]:
+                      - link "About Canva" [ref=e685] [cursor=pointer]:
+                        - /url: https://www.canva.com/about/
+                        - generic [ref=e686]: About Canva
+                    - listitem [ref=e687]:
+                      - link "Newsroom" [ref=e688] [cursor=pointer]:
+                        - /url: https://www.canva.com/newsroom/news/
+                        - generic [ref=e689]: Newsroom
+                    - listitem [ref=e690]:
+                      - link "Events" [ref=e691] [cursor=pointer]:
+                        - /url: https://www.canva.com/events/
+                        - generic [ref=e692]: Events
+                    - listitem [ref=e693]:
+                      - link "Canva Originals" [ref=e694] [cursor=pointer]:
+                        - /url: https://www.canva.com/originals/
+                        - generic [ref=e695]: Canva Originals
+                    - listitem [ref=e696]:
+                      - link "Careers" [ref=e697] [cursor=pointer]:
+                        - /url: https://www.lifeatcanva.com/en
+                        - generic [ref=e698]:
+                          - text: Careers
+                          - generic [ref=e701]:
+                            - generic:
+                              - img
+                    - listitem [ref=e702]:
+                      - link "Social impact" [ref=e703] [cursor=pointer]:
+                        - /url: https://www.canva.com/step-two/
+                        - generic [ref=e704]: Social impact
+                    - listitem [ref=e705]:
+                      - link "Sustainability" [ref=e706] [cursor=pointer]:
+                        - /url: https://www.canva.com/sustainability/
+                        - generic [ref=e707]: Sustainability
+                    - listitem [ref=e708]:
+                      - link "Case studies" [ref=e709] [cursor=pointer]:
+                        - /url: https://www.canva.com/case-studies/
+                        - generic [ref=e710]: Case studies
+                - listitem [ref=e711]:
+                  - heading "Community" [level=2] [ref=e713]:
+                    - generic [ref=e714]: Community
+                  - list "Community" [ref=e715]:
+                    - listitem [ref=e716]:
+                      - link "Canva Communities" [ref=e717] [cursor=pointer]:
+                        - /url: https://www.canva.com/community/
+                        - generic [ref=e718]: Canva Communities
+                    - listitem [ref=e719]:
+                      - link "Creators" [ref=e720] [cursor=pointer]:
+                        - /url: https://www.canva.com/creators/
+                        - generic [ref=e721]: Creators
+                    - listitem [ref=e722]:
+                      - link "Affiliates" [ref=e723] [cursor=pointer]:
+                        - /url: https://www.canva.com/help/canva-affiliate-marketing-program/
+                        - generic [ref=e724]: Affiliates
+                    - listitem [ref=e725]:
+                      - link "Canva Represents Fund" [ref=e726] [cursor=pointer]:
+                        - /url: https://www.canva.com/canva-represents/
+                        - generic [ref=e727]: Canva Represents Fund
+                    - listitem [ref=e728]:
+                      - link "Content partners" [ref=e729] [cursor=pointer]:
+                        - /url: https://www.canva.com/partners/content/
+                        - generic [ref=e730]: Content partners
+                    - listitem [ref=e731]:
+                      - link "Business partner directory" [ref=e732] [cursor=pointer]:
+                        - /url: https://partners.canva.com/directory/
+                        - generic [ref=e733]: Business partner directory
+                    - listitem [ref=e734]:
+                      - link "Canva Developers" [ref=e735] [cursor=pointer]:
+                        - /url: https://www.canva.com/developers/
+                        - generic [ref=e736]:
+                          - text: Canva Developers
+                          - generic [ref=e739]:
+                            - generic:
+                              - img
+                - listitem [ref=e740]:
+                  - heading "Inspiration" [level=2] [ref=e742]:
+                    - generic [ref=e743]: Inspiration
+                  - list "Inspiration" [ref=e744]:
+                    - listitem [ref=e745]:
+                      - link "Design Trends" [ref=e746] [cursor=pointer]:
+                        - /url: https://www.canva.com/design-trends/
+                        - generic [ref=e747]: Design Trends
+                    - listitem [ref=e748]:
+                      - link "AI creativity podcast" [ref=e749] [cursor=pointer]:
+                        - /url: https://promptedpodcast.com/
+                        - generic [ref=e750]:
+                          - text: AI creativity podcast
+                          - generic [ref=e753]:
+                            - generic:
+                              - img
+                    - listitem [ref=e754]:
+                      - link "Learn blog" [ref=e755] [cursor=pointer]:
+                        - /url: https://www.canva.com/learn/
+                        - generic [ref=e756]: Learn blog
+                    - listitem [ref=e757]:
+                      - link "Templates Marketplace" [ref=e758] [cursor=pointer]:
+                        - /url: https://www.canva.com/templates/
+                        - generic [ref=e759]: Templates Marketplace
+                    - listitem [ref=e760]:
+                      - link "Font pairing" [ref=e761] [cursor=pointer]:
+                        - /url: https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/
+                        - generic [ref=e762]: Font pairing
+                    - listitem [ref=e763]:
+                      - link "Color wheel" [ref=e764] [cursor=pointer]:
+                        - /url: https://www.canva.com/colors/color-wheel/
+                        - generic [ref=e765]: Color wheel
+                    - listitem [ref=e766]:
+                      - link "Colors" [ref=e767] [cursor=pointer]:
+                        - /url: https://www.canva.com/colors/
+                        - generic [ref=e768]: Colors
+                    - listitem [ref=e769]:
+                      - link "Color palette generator" [ref=e770] [cursor=pointer]:
+                        - /url: https://www.canva.com/colors/color-palette-generator/
+                        - generic [ref=e771]: Color palette generator
+                - listitem [ref=e772]:
+                  - heading "Help" [level=2] [ref=e774]:
+                    - generic [ref=e775]: Help
+                  - list "Help" [ref=e776]:
+                    - listitem [ref=e777]:
+                      - link "Help Center" [ref=e778] [cursor=pointer]:
+                        - /url: https://www.canva.com/help/
+                        - generic [ref=e779]: Help Center
+                    - listitem [ref=e780]:
+                      - link "Security" [ref=e781] [cursor=pointer]:
+                        - /url: https://www.canva.com/security/
+                        - generic [ref=e782]: Security
+                    - listitem [ref=e783]:
+                      - link "Trust Center" [ref=e784] [cursor=pointer]:
+                        - /url: https://www.canva.com/trust/
+                        - generic [ref=e785]: Trust Center
+                    - listitem [ref=e786]:
+                      - link "Canva Safe AI" [ref=e787] [cursor=pointer]:
+                        - /url: https://www.canva.com/safe-ai-canva-shield/
+                        - generic [ref=e788]: Canva Safe AI
+                    - listitem [ref=e789]:
+                      - link "Accessibility" [ref=e790] [cursor=pointer]:
+                        - /url: https://www.canva.com/accessibility/
+                        - generic [ref=e791]: Accessibility
+                    - listitem [ref=e792]:
+                      - link "Enterprise services" [ref=e793] [cursor=pointer]:
+                        - /url: https://www.canva.com/enterprise/professional-services/
+                        - generic [ref=e794]: Enterprise services
+                    - listitem [ref=e795]:
+                      - link "Design School" [ref=e796] [cursor=pointer]:
+                        - /url: https://www.canva.com/design-school/
+                        - generic [ref=e797]:
+                          - text: Design School
+                          - generic [ref=e800]:
+                            - generic:
+                              - img
+                    - listitem [ref=e801]:
+                      - link "Sitemap" [ref=e802] [cursor=pointer]:
+                        - /url: https://www.canva.com/sitemap/
+                        - generic [ref=e803]: Sitemap
+                - listitem [ref=e804]:
+                  - heading "Tools" [level=2] [ref=e806]:
+                    - generic [ref=e807]: Tools
+                  - list "Tools" [ref=e808]:
+                    - listitem [ref=e809]:
+                      - link "QR code generator" [ref=e810] [cursor=pointer]:
+                        - /url: https://www.canva.com/qr-code-generator/
+                        - generic [ref=e811]: QR code generator
+                    - listitem [ref=e812]:
+                      - link "AI logo generator" [ref=e813] [cursor=pointer]:
+                        - /url: https://www.canva.com/ai-logo-generator/
+                        - generic [ref=e814]: AI logo generator
+                    - listitem [ref=e815]:
+                      - link "Signature generator" [ref=e816] [cursor=pointer]:
+                        - /url: https://www.canva.com/signature-generator/
+                        - generic [ref=e817]: Signature generator
+                    - listitem [ref=e818]:
+                      - link "Business name generator" [ref=e819] [cursor=pointer]:
+                        - /url: https://www.canva.com/business-name-generator/
+                        - generic [ref=e820]: Business name generator
+                    - listitem [ref=e821]:
+                      - link "PDF converter" [ref=e822] [cursor=pointer]:
+                        - /url: https://www.canva.com/features/pdf-converter/
+                        - generic [ref=e823]: PDF converter
+                    - listitem [ref=e824]:
+                      - link "PDF to JPG converter" [ref=e825] [cursor=pointer]:
+                        - /url: https://www.canva.com/features/pdf-to-jpg-converter/
+                        - generic [ref=e826]: PDF to JPG converter
+                    - listitem [ref=e827]:
+                      - link "JPG to PDF converter" [ref=e828] [cursor=pointer]:
+                        - /url: https://www.canva.com/features/jpg-to-pdf-converter/
+                        - generic [ref=e829]: JPG to PDF converter
+                    - listitem [ref=e830]:
+                      - link "Graph maker" [ref=e831] [cursor=pointer]:
+                        - /url: https://www.canva.com/graphs/
+                        - generic [ref=e832]: Graph maker
+          - generic [ref=e834]:
+            - generic:
+              - generic [ref=e837]:
+                - generic:
+                  - button "English (US)" [ref=e843] [cursor=pointer]:
+                    - generic [ref=e844]:
+                      - generic:
+                        - img
+                    - generic [ref=e846]: English (US)
+                  - generic [ref=e848]:
+                    - generic:
+                      - link "LinkedIn" [ref=e850] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/canva
+                        - generic [ref=e851]:
+                          - generic:
+                            - img
+                        - generic [ref=e852]: (opens in a new tab or window)
+                      - link "Instagram" [ref=e854] [cursor=pointer]:
+                        - /url: https://www.instagram.com/canva/
+                        - generic [ref=e855]:
+                          - generic:
+                            - img
+                        - generic [ref=e856]: (opens in a new tab or window)
+                      - link "Facebook" [ref=e858] [cursor=pointer]:
+                        - /url: https://www.facebook.com/canva
+                        - generic [ref=e859]:
+                          - generic:
+                            - img
+                        - generic [ref=e860]: (opens in a new tab or window)
+                      - link "TikTok" [ref=e862] [cursor=pointer]:
+                        - /url: https://www.tiktok.com/@canva
+                        - generic [ref=e863]:
+                          - generic:
+                            - img
+                        - generic [ref=e864]: (opens in a new tab or window)
+                      - link "Pinterest" [ref=e866] [cursor=pointer]:
+                        - /url: https://au.pinterest.com/canva/
+                        - generic [ref=e867]:
+                          - generic:
+                            - img
+                        - generic [ref=e868]: (opens in a new tab or window)
+                      - link "X" [ref=e870] [cursor=pointer]:
+                        - /url: https://x.com/canva
+                        - generic [ref=e871]:
+                          - generic:
+                            - img
+                        - generic [ref=e872]: (opens in a new tab or window)
+                      - link "YouTube" [ref=e874] [cursor=pointer]:
+                        - /url: https://www.youtube.com/@canva
+                        - generic [ref=e875]:
+                          - generic:
+                            - img
+                        - generic [ref=e876]: (opens in a new tab or window)
+              - generic [ref=e878]:
+                - generic:
+                  - generic [ref=e881]:
+                    - generic:
+                      - link "Privacy" [ref=e883] [cursor=pointer]:
+                        - /url: https://www.canva.com/policies/privacy-policy/
+                        - generic [ref=e885]: Privacy
+                      - link "Terms" [ref=e887] [cursor=pointer]:
+                        - /url: https://www.canva.com/policies/terms-of-use/
+                        - generic [ref=e889]: Terms
+                  - paragraph [ref=e892]: © 2026 All Rights Reserved
+        - paragraph [ref=e894]:
+          - link "Skip to start of footer" [ref=e895] [cursor=pointer]:
+            - /url: "#_R_3der_"
+            - generic [ref=e896]: Skip to start of footer
+  - generic [ref=e897]: Suggestions will appear below the field as you type
+  - generic [ref=e898]: Copy link to heading
+  - generic [ref=e899]: Copy link to heading
+  - generic [ref=e900]: Copy link to heading
+  - generic [ref=e901]: Copy link to heading
+  - generic [ref=e902]: Copy link to heading
+  - generic [ref=e903]: Copy link to heading
+  - generic [ref=e904]: Copy link to heading
+  - generic [ref=e905]: Copy link to heading
+  - generic [ref=e906]: Copy link to heading
+  - generic [ref=e907]: Copy link to heading
+  - generic [ref=e908]: Copy link to heading
+  - generic [ref=e909]: Copy link to heading
+  - generic [ref=e910]: Copy link to heading
+  - generic [ref=e911]: Copy link to heading
+  - generic [ref=e912]: Copy link to heading
+  - generic [ref=e913]: Copy link to heading
+  - generic [ref=e914]: Copy link to heading
+  - generic [ref=e915]: Copy link to heading
+  - generic [ref=e916]: Copy link to heading
+  - generic [ref=e917]: Copy link to heading
+  - generic [ref=e918]: Copy link to heading

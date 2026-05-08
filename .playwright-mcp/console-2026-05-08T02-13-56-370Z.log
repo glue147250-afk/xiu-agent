@@ -1,0 +1,2 @@
+[   50392ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://system.rcitepc.ntnu.edu.tw/Login.aspx:0
+[   51019ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://system.rcitepc.ntnu.edu.tw/favicon.ico:0

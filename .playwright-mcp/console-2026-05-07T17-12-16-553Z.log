@@ -1,0 +1,10 @@
+[    1356ms] [LOG] ripple[DAGlKkHaW9U:WpLtygXf2b3qfpXiA(1778173937283-0,0)]: subscribing to channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    1420ms] [INFO] ripple[DAGlKkHaW9U:WpLtygXf2b3qfpXiA(1778173937283-0,0)]: unsubscribing from channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    1422ms] [INFO] websocket_client: 1778173937975 connecting... @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    2599ms] [INFO] websocket_client: connected @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    2599ms] [LOG] ripple[DAGlKkHaW9U:WpLtygXf2b3qfpXiA(1778173937283-0,0)]: subscribing to channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    2599ms] [INFO] websocket_client: status CONNECTED @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    2882ms] [INFO] websocket_client: request id 9f81d9498df64a68 @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    8065ms] [LOG] %cCanva 採用了 TypeScript、React、MobX、RxJS、PostCSS 和 webpack 技術，更注入了滿滿的愛與熱忱。 text-shadow: #a0f9fa 0 0 2px; font-family: monospace; font-size: 1.4em; @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    8065ms] [LOG] %c想與我們共事嗎？請查看 https://www.canva.com/careers/ text-shadow: #a0f9fa 0 0 2px; font-family: monospace; font-size: 1.4em; @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    8065ms] [LOG] %c想和我們一起工作嗎？請在 https://www.canva.com/developers/ 查看我們的 API 和 SDK text-shadow: #a0f9fa 0 0 2px; font-family: monospace; font-size: 1.4em; @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0

@@ -1,0 +1,50 @@
+- generic [ref=e12]:
+  - generic [ref=e13]:
+    - img [ref=e14]
+    - list [ref=e16]:
+      - listitem:
+        - generic [ref=e17]: B2214518
+      - listitem:
+        - link "基本資料" [ref=e18] [cursor=pointer]:
+          - /url: StudentProfile.aspx
+      - listitem:
+        - link "進行測驗" [ref=e19] [cursor=pointer]:
+          - /url: StudentTest.aspx
+      - listitem:
+        - link "測驗結果" [ref=e20] [cursor=pointer]:
+          - /url: StudentResult.aspx
+      - listitem:
+        - link "問卷填寫" [ref=e21] [cursor=pointer]:
+          - /url: Surveys.aspx
+      - listitem:
+        - link "登出" [ref=e22] [cursor=pointer]:
+          - /url: Logout.aspx
+  - generic [ref=e26]:
+    - heading "進行測驗" [level=2] [ref=e27]
+    - table [ref=e29]:
+      - rowgroup [ref=e30]:
+        - row "測驗編號 測驗類型 測驗介紹 訂購者 測驗開始" [ref=e31]:
+          - columnheader "測驗編號" [ref=e32]
+          - columnheader "測驗類型" [ref=e33]
+          - columnheader "測驗介紹" [ref=e34]
+          - columnheader "訂購者" [ref=e35]
+          - columnheader "測驗開始" [ref=e36]
+        - row "12353 大學生基本素養測驗(正式版) 本測驗的目的在於了解您的基本素養。 本測驗共分為十大素養，分別為創新領導、問題解決、終身學習、溝通合作、公民社會、美感素養、科學思辨、資訊素養、生涯發展、人文素養，測驗時間約為一小時，請耐心作答。 教學資源中心_陳芝瑜 測驗開始" [ref=e37]:
+          - cell "12353" [ref=e38]
+          - cell "大學生基本素養測驗(正式版)" [ref=e39]
+          - cell "本測驗的目的在於了解您的基本素養。 本測驗共分為十大素養，分別為創新領導、問題解決、終身學習、溝通合作、公民社會、美感素養、科學思辨、資訊素養、生涯發展、人文素養，測驗時間約為一小時，請耐心作答。" [ref=e40]:
+            - text: 本測驗的目的在於了解您的基本素養。
+            - text: 本測驗共分為十大素養，分別為創新領導、問題解決、終身學習、溝通合作、公民社會、美感素養、科學思辨、資訊素養、生涯發展、人文素養，測驗時間約為一小時，請耐心作答。
+          - cell "教學資源中心_陳芝瑜" [ref=e41]
+          - cell "測驗開始" [ref=e42]:
+            - button "測驗開始" [active] [ref=e43] [cursor=pointer]
+  - generic [ref=e59]:
+    - paragraph [ref=e60]:
+      - text: "連絡人: 宋易安、丁姿云、周佳鋒、蘇少祖 電話: (02)77499413、(02)77499416、(02)77495389、(02)77498574"
+      - link "E-Mail:ntnu506@gmail.com" [ref=e61] [cursor=pointer]:
+        - /url: mailto:ntnu506@gmail.com
+    - paragraph [ref=e62]:
+      - text: 瀏覽器建議使用Google Chrome
+      - text: 測驗平台暫支援android平板電腦(建議下載Google Chrome APP)使用，或使用桌上型／筆記型電腦進行測驗。
+      - text: 不支援apple IOS系列裝置的任何操作。
+    - paragraph [ref=e63]: Copyright © National Taiwan Normal University All rights reserved

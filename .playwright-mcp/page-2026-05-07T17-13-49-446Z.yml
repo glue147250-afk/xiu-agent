@@ -1,0 +1,227 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - heading "Canva 編輯器" [active] [level=1] [ref=e7]
+    - generic [ref=e9]: 變更將自動儲存
+    - generic [ref=e10]:
+      - paragraph [ref=e12]:
+        - link "跳至導覽列" [ref=e13] [cursor=pointer]:
+          - /url: "#_r_0_2"
+          - generic [ref=e14]: 跳至導覽列
+      - paragraph [ref=e16]:
+        - link "跳至主內容" [ref=e17] [cursor=pointer]:
+          - /url: "#_r_0_3"
+          - generic [ref=e18]: 跳至主內容
+      - generic [ref=e19]:
+        - banner [ref=e20]:
+          - menubar "主要" [ref=e22]:
+            - group "文件控制" [ref=e24]:
+              - menuitem "首頁" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]:
+                  - generic:
+                    - img
+              - menuitem "檔案" [ref=e31] [cursor=pointer]:
+                - generic [ref=e32]: 檔案
+              - menuitem "調整尺寸" [ref=e35] [cursor=pointer]:
+                - generic [ref=e37]: 調整尺寸
+              - menuitem "已儲存所有變更" [ref=e43] [cursor=pointer]:
+                - generic [ref=e44]:
+                  - generic:
+                    - img
+            - group "分享及發佈" [ref=e45]:
+              - generic [ref=e48]:
+                - textbox "設計名稱" [ref=e49]: 幫助參與學校的花蓮救災團
+                - generic: 幫助參與學校的花蓮救災團
+              - generic [ref=e51]:
+                - button "xiu" [ref=e53] [cursor=pointer]:
+                  - img [ref=e54]:
+                    - generic [ref=e56]: X
+                - button "分享" [ref=e59] [cursor=pointer]:
+                  - generic [ref=e60]:
+                    - generic:
+                      - img
+              - menuitem "檢視所有評論" [ref=e62] [cursor=pointer]:
+                - generic [ref=e63]:
+                  - generic:
+                    - img
+        - generic [ref=e65]:
+          - complementary "側邊面板" [ref=e66]:
+            - heading "側邊面板" [level=2] [ref=e68]
+            - tablist "側邊面板" [ref=e76]:
+              - tab "範本" [ref=e77] [cursor=pointer]:
+                - generic "範本" [ref=e78]:
+                  - generic [ref=e80]:
+                    - generic:
+                      - img
+                  - generic [ref=e81]: 範本
+              - tab "元素" [ref=e82] [cursor=pointer]:
+                - generic "元素" [ref=e83]:
+                  - generic [ref=e85]:
+                    - generic:
+                      - img
+                  - generic [ref=e86]: 元素
+              - tab "文字" [ref=e87] [cursor=pointer]:
+                - generic "文字" [ref=e88]:
+                  - generic [ref=e90]:
+                    - generic:
+                      - img
+                  - generic [ref=e91]: 文字
+              - tab "品牌" [ref=e92] [cursor=pointer]:
+                - generic "品牌" [ref=e93]:
+                  - generic [ref=e95]:
+                    - generic:
+                      - img
+                  - generic [ref=e96]: 品牌
+              - tab "上傳" [ref=e97] [cursor=pointer]:
+                - generic "上傳" [ref=e98]:
+                  - generic [ref=e100]:
+                    - generic:
+                      - img
+                  - generic [ref=e101]: 上傳
+              - tab "工具" [ref=e102] [cursor=pointer]:
+                - generic "工具" [ref=e103]:
+                  - generic [ref=e105]:
+                    - generic:
+                      - img
+                  - generic [ref=e106]: 工具
+              - tab "專案" [ref=e107] [cursor=pointer]:
+                - generic "專案" [ref=e108]:
+                  - generic [ref=e110]:
+                    - generic:
+                      - img
+                  - generic [ref=e111]: 專案
+              - tab "應用程式" [ref=e112] [cursor=pointer]:
+                - generic "應用程式" [ref=e113]:
+                  - generic [ref=e115]:
+                    - generic:
+                      - img
+                  - generic [ref=e116]: 應用程式
+          - generic [ref=e117]:
+            - generic:
+              - button "設計區域入口點"
+            - main "畫布" [ref=e118]:
+              - generic [ref=e120]:
+                - generic [ref=e122]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - application
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic [ref=e136]:
+                                              - img
+                                            - paragraph [ref=e143]: 文化大學「超人團」志工
+                                            - paragraph [ref=e150]: 日期：10月13日
+                                            - paragraph [ref=e157]: 地點：花蓮光復鄉
+                                        - application "Canvas 內容":
+                                          - group "第 1 頁":
+                                            - img "元素"
+                                            - img "深灰棕、矩形"
+                                            - img
+                                            - group "日期：10月13日":
+                                              - paragraph: 日期：10月13日
+                                            - group "地點：花蓮光復鄉":
+                                              - paragraph: 地點：花蓮光復鄉
+                                            - group "文化大學「超人團」志工":
+                                              - paragraph: 文化大學「超人團」志工
+                - navigation "頁面" [ref=e158]:
+                  - generic [ref=e164]:
+                    - heading "頁面縮圖" [level=2] [ref=e167]
+                    - paragraph [ref=e169]:
+                      - link "跳至頁面結尾縮圖" [ref=e170] [cursor=pointer]:
+                        - /url: "#page-navigator-end"
+                        - generic [ref=e171]: 跳至頁面結尾縮圖
+                    - generic [ref=e178]:
+                      - generic [ref=e185] [cursor=pointer]:
+                        - button "第 1 頁" [ref=e186]:
+                          - img [ref=e195]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - button "頁面選項":
+                                          - generic:
+                                            - img
+                          - generic:
+                            - generic:
+                              - generic:
+                                - paragraph: "1"
+                                - paragraph: "-"
+                                - textbox "頁面標題" [ref=e200]
+                      - generic [ref=e206]:
+                        - button "新增頁面" [ref=e210] [cursor=pointer]:
+                          - generic [ref=e211]:
+                            - generic:
+                              - img
+                        - button "新增頁面類型" [ref=e216] [cursor=pointer]:
+                          - generic [ref=e217]:
+                            - generic:
+                              - img
+                    - paragraph [ref=e220]:
+                      - link "返回頁面開頭縮圖" [ref=e221] [cursor=pointer]:
+                        - /url: "#page-navigator-start"
+                        - generic [ref=e222]: 返回頁面開頭縮圖
+            - contentinfo [ref=e223]:
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - button "備註" [ref=e229] [cursor=pointer]:
+                    - generic [ref=e230]:
+                      - generic:
+                        - img
+                    - generic [ref=e231]: 備註
+                  - button "顯示計時器" [ref=e235] [cursor=pointer]:
+                    - generic [ref=e236]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                    - generic [ref=e237]: 倒數計時器
+                - generic [ref=e238]:
+                  - slider "縮放" [ref=e253] [cursor=pointer]: "-0.991"
+                  - combobox "縮放選項" [ref=e260] [cursor=pointer]:
+                    - generic [ref=e262]: 37%
+                  - button "頁面" [expanded] [ref=e266] [cursor=pointer]:
+                    - generic [ref=e267]:
+                      - generic:
+                        - img
+                    - generic [ref=e268]: 頁面
+                  - paragraph [ref=e271]: 1/1
+                  - button "網格檢視" [ref=e276] [cursor=pointer]:
+                    - generic [ref=e277]:
+                      - generic:
+                        - img
+                  - button "小幫手" [ref=e281] [cursor=pointer]:
+                    - generic [ref=e282]:
+                      - generic:
+                        - img
+  - generic [ref=e283]: 畫布
+  - generic [ref=e284]: 主要導覽列包含文件層級選項的按鈕。請使用左鍵和右鍵切換按鈕，並按下 Enter 鍵啟動按鈕。如要跳至畫布，請按下「⌘F2」。
+  - generic [ref=e285]: 畫布是你進行設計的區域。如要導覽至頁面，請按下 Enter 鍵。如要導覽至群組或頁面的元素，請再次按下 Enter 鍵。按下 Tab 鍵即可移動至下一頁、群組或元素。如要操作工具列，請使用「⌘F1」鍵。如果已選取元素，可使用方向鍵移動、使用「,」鍵和「.」鍵旋轉並使用方向鍵和「⌘」調整尺寸。所有按鍵皆可使用「⇧」調整，以增加元素移動距離。
+  - generic [ref=e286]: 設計標題包含你的設計名稱。若要編輯設計標題，請按下 Enter 鍵。若要停止編輯設計標題，請按下 Escape 鍵。
+  - generic [ref=e287]: 你可以在側邊面板中套用範本或新增素材。如要跳至設計區域，請按下「⌘F2」。
+  - generic [ref=e288]: 使用向左鍵和向右鍵，選取頁面。使用 Home 鍵和 End 鍵，跳至第一頁或最後一頁。
+  - generic [ref=e289]: 新增頁面
+  - generic [ref=e290]: 新增頁面類型
+  - generic [ref=e291]: 簡報者備註
+  - generic [ref=e292]: 顯示計時器
+  - generic [ref=e293]: 縮放
+  - generic [ref=e294]: 隱藏頁面縮圖
+  - generic [ref=e295]: 網格檢視
+  - generic [ref=e296]: 已儲存所有變更
+  - generic [ref=e297]: 首頁
+  - generic [ref=e298]: 小幫手

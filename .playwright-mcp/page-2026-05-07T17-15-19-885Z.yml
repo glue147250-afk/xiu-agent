@@ -1,0 +1,686 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - heading "Canva 編輯器" [active] [level=1] [ref=e7]
+    - generic [ref=e8]: 已完成載入
+    - generic [ref=e9]: 變更將自動儲存
+    - generic [ref=e10]:
+      - paragraph [ref=e12]:
+        - link "跳至導覽列" [ref=e13] [cursor=pointer]:
+          - /url: "#_r_0_2"
+          - generic [ref=e14]: 跳至導覽列
+      - paragraph [ref=e16]:
+        - link "跳至主內容" [ref=e17] [cursor=pointer]:
+          - /url: "#_r_0_3"
+          - generic [ref=e18]: 跳至主內容
+      - generic [ref=e19]:
+        - banner [ref=e20]:
+          - menubar "主要" [ref=e22]:
+            - group "文件控制" [ref=e24]:
+              - menuitem "首頁" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]:
+                  - generic:
+                    - img
+              - menuitem "檔案" [ref=e31] [cursor=pointer]:
+                - generic [ref=e32]: 檔案
+              - menuitem "調整尺寸" [ref=e35] [cursor=pointer]:
+                - generic [ref=e37]: 調整尺寸
+              - menuitem "編輯" [ref=e40] [cursor=pointer]:
+                - generic [ref=e41]:
+                  - generic:
+                    - img
+                - generic [ref=e43]:
+                  - generic [ref=e44]: 編輯
+                  - generic [ref=e45]:
+                    - generic:
+                      - img
+              - menuitem "已儲存所有變更" [ref=e51] [cursor=pointer]:
+                - generic [ref=e52]:
+                  - generic:
+                    - img
+            - group "分享及發佈" [ref=e53]:
+              - generic [ref=e56]:
+                - textbox "設計名稱" [ref=e57]: 赴陸交換
+                - generic: 赴陸交換
+              - menuitem "開始試用只要 NT$0 元" [ref=e59] [cursor=pointer]:
+                - generic [ref=e60]:
+                  - generic:
+                    - img
+                - generic [ref=e61]: 開始試用只要 NT$0 元
+              - generic [ref=e63]:
+                - button "xiu" [ref=e65] [cursor=pointer]:
+                  - img [ref=e66]:
+                    - generic [ref=e68]: X
+                - button "分享" [ref=e71] [cursor=pointer]:
+                  - generic [ref=e72]:
+                    - generic:
+                      - img
+              - menuitem "分析資料" [ref=e76] [cursor=pointer]:
+                - generic [ref=e77]:
+                  - generic:
+                    - img
+              - menuitem "檢視所有評論" [ref=e79] [cursor=pointer]:
+                - generic [ref=e80]:
+                  - generic:
+                    - img
+              - menuitem "分享" [ref=e85] [cursor=pointer]:
+                - generic [ref=e86]: 分享
+        - generic [ref=e88]:
+          - complementary "側邊面板" [ref=e89]:
+            - heading "側邊面板" [level=2] [ref=e91]
+            - tablist "側邊面板" [ref=e99]:
+              - tab "範本" [ref=e100] [cursor=pointer]:
+                - generic "範本" [ref=e101]:
+                  - generic [ref=e103]:
+                    - generic:
+                      - img
+                  - generic [ref=e104]: 範本
+              - tab "元素" [ref=e105] [cursor=pointer]:
+                - generic "元素" [ref=e106]:
+                  - generic [ref=e108]:
+                    - generic:
+                      - img
+                  - generic [ref=e109]: 元素
+              - tab "文字" [ref=e110] [cursor=pointer]:
+                - generic "文字" [ref=e111]:
+                  - generic [ref=e113]:
+                    - generic:
+                      - img
+                  - generic [ref=e114]: 文字
+              - tab "品牌" [ref=e115] [cursor=pointer]:
+                - generic "品牌" [ref=e116]:
+                  - generic [ref=e118]:
+                    - generic:
+                      - img
+                    - generic [ref=e122]:
+                      - generic:
+                        - img
+                  - generic [ref=e123]: 品牌
+              - tab "上傳" [ref=e124] [cursor=pointer]:
+                - generic "上傳" [ref=e126]:
+                  - generic [ref=e127]:
+                    - generic:
+                      - img
+                  - generic "上傳" [ref=e129]:
+                    - generic [ref=e131]:
+                      - generic:
+                        - img
+                    - generic [ref=e132]: 上傳
+              - tab "工具" [ref=e133] [cursor=pointer]:
+                - generic "工具" [ref=e134]:
+                  - generic [ref=e136]:
+                    - generic:
+                      - img
+                  - generic [ref=e137]: 工具
+              - tab "專案" [ref=e138] [cursor=pointer]:
+                - generic "專案" [ref=e140]:
+                  - generic [ref=e141]:
+                    - generic:
+                      - img
+                  - generic "專案" [ref=e143]:
+                    - generic [ref=e145]:
+                      - generic:
+                        - img
+                    - generic [ref=e146]: 專案
+              - tab "應用程式" [ref=e147] [cursor=pointer]:
+                - generic "應用程式" [ref=e148]:
+                  - generic [ref=e150]:
+                    - generic:
+                      - img
+                  - generic [ref=e151]: 應用程式
+              - separator [ref=e153]
+              - tab "魔法媒體工具" [ref=e154] [cursor=pointer]:
+                - generic "魔法媒體工具" [ref=e155]:
+                  - generic [ref=e157]:
+                    - generic:
+                      - img
+                  - generic [ref=e158]: 魔法媒體工具
+              - tab "照片" [ref=e159] [cursor=pointer]:
+                - generic "照片" [ref=e160]:
+                  - generic [ref=e162]:
+                    - generic:
+                      - img
+                  - generic [ref=e163]: 照片
+              - tab "影片" [ref=e164] [cursor=pointer]:
+                - generic "影片" [ref=e165]:
+                  - generic [ref=e167]:
+                    - generic:
+                      - img
+                  - generic [ref=e168]: 影片
+              - tab "圖表" [ref=e169] [cursor=pointer]:
+                - generic "圖表" [ref=e170]:
+                  - generic [ref=e172]:
+                    - generic:
+                      - img
+                  - generic [ref=e173]: 圖表
+              - tab "QR code" [ref=e174] [cursor=pointer]:
+                - generic "QR code" [ref=e175]:
+                  - generic [ref=e179]: QR code
+              - tab "Dynamic QR Codes" [ref=e180] [cursor=pointer]:
+                - generic "Dynamic QR Codes" [ref=e181]:
+                  - generic [ref=e185]: Dynamic QR Codes
+              - tab "Gen QR" [ref=e186] [cursor=pointer]:
+                - generic "Gen QR" [ref=e187]:
+                  - generic [ref=e191]: Gen QR
+          - generic [ref=e192]:
+            - generic:
+              - button "設計區域入口點"
+            - main "畫布" [ref=e193]:
+              - generic [ref=e197]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - application
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e199]:
+                                    - generic [ref=e200]: 第 1 頁 -
+                                    - generic [ref=e201]:
+                                      - textbox "頁面標題" [ref=e202]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [disabled] [ref=e205]:
+                                    - img [ref=e208]
+                                  - button "往下移動" [ref=e212] [cursor=pointer]:
+                                    - img [ref=e215]
+                                  - button "隱藏 1 頁" [ref=e219] [cursor=pointer]:
+                                    - img [ref=e222]
+                                  - button "鎖定頁面" [ref=e226] [cursor=pointer]:
+                                    - img [ref=e229]
+                                  - button "複製頁面" [ref=e235] [cursor=pointer]:
+                                    - img [ref=e238]
+                                  - button "刪除頁面" [ref=e243] [cursor=pointer]:
+                                    - img [ref=e246]
+                                  - button "新增頁面" [ref=e250] [cursor=pointer]:
+                                    - img [ref=e253]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic [ref=e261]:
+                                            - img
+                                          - generic [ref=e267]:
+                                            - img
+                                          - generic [ref=e273]:
+                                            - img
+                                          - generic [ref=e276]:
+                                            - paragraph [ref=e280]: 目錄
+                                            - paragraph [ref=e286]: 目錄
+                                          - generic [ref=e292]:
+                                            - img
+                                          - generic [ref=e298]:
+                                            - img
+                                          - paragraph [ref=e305]: 自我介紹與人格特質
+                                          - paragraph [ref=e312]: 各項活動相關經驗
+                                          - paragraph [ref=e319]: 赴陸交換之中文簡歷
+                                          - paragraph [ref=e326]: 行銷系一年級
+                                          - paragraph [ref=e333]: 交換動機
+                                          - generic [ref=e339]:
+                                            - img
+                                          - paragraph [ref=e346]: 公共事務參與
+                                          - generic [ref=e352]:
+                                            - img
+                                          - paragraph [ref=e359]: 國際交流經驗
+                                          - generic [ref=e365]:
+                                            - img
+                                          - paragraph [ref=e372]: 交換動機
+                                          - generic [ref=e378]:
+                                            - img
+                                          - paragraph [ref=e385]: 交換期間讀書計畫
+                                      - application "Canvas 內容":
+                                        - group "第 1 頁":
+                                          - group "行銷系一年級":
+                                            - paragraph: 行銷系一年級
+                                          - group "赴陸交換之中文簡歷":
+                                            - paragraph: 赴陸交換之中文簡歷
+                                          - img "元素"
+                                          - img "元素"
+                                          - group "目錄":
+                                            - paragraph: 目錄
+                                          - img "元素"
+                                          - group "自我介紹與人格特質":
+                                            - paragraph: 自我介紹與人格特質
+                                          - img "元素"
+                                          - group "各項活動相關經驗":
+                                            - paragraph: 各項活動相關經驗
+                                          - img "元素"
+                                          - group "公共事務參與":
+                                            - paragraph: 公共事務參與
+                                          - group "國際交流經驗":
+                                            - paragraph: 國際交流經驗
+                                          - img "元素"
+                                          - img "元素"
+                                          - group "交換動機":
+                                            - paragraph: 交換動機
+                                          - group "交換動機":
+                                            - paragraph: 交換動機
+                                          - img "元素"
+                                          - group "交換期間讀書計畫":
+                                            - paragraph: 交換期間讀書計畫
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e386]:
+                                    - generic [ref=e387]: 第 2 頁 -
+                                    - generic [ref=e388]:
+                                      - textbox "頁面標題" [ref=e389]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e392] [cursor=pointer]:
+                                    - img [ref=e395]
+                                  - button "往下移動" [ref=e399] [cursor=pointer]:
+                                    - img [ref=e402]
+                                  - button "隱藏 1 頁" [ref=e406] [cursor=pointer]:
+                                    - img [ref=e409]
+                                  - button "鎖定頁面" [ref=e413] [cursor=pointer]:
+                                    - img [ref=e416]
+                                  - button "複製頁面" [ref=e422] [cursor=pointer]:
+                                    - img [ref=e425]
+                                  - button "刪除頁面" [ref=e430] [cursor=pointer]:
+                                    - img [ref=e433]
+                                  - button "新增頁面" [ref=e437] [cursor=pointer]:
+                                    - img [ref=e440]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic [ref=e448]:
+                                            - img
+                                          - generic [ref=e454]:
+                                            - img
+                                          - generic [ref=e460]:
+                                            - img
+                                          - generic [ref=e470]:
+                                            - img
+                                          - generic [ref=e476]:
+                                            - img
+                                          - paragraph [ref=e483]: 學習力
+                                          - paragraph [ref=e490]: 團隊力
+                                          - generic [ref=e496]:
+                                            - img
+                                          - generic [ref=e502]:
+                                            - img
+                                          - generic [ref=e508]:
+                                            - img
+                                          - paragraph [ref=e515]: 溝通力
+                                          - paragraph [ref=e522]: 親和力
+                                          - generic [ref=e528]:
+                                            - img
+                                          - generic [ref=e534]:
+                                            - img
+                                          - generic [ref=e540]:
+                                            - img
+                                          - generic [ref=e546]:
+                                            - img
+                                          - paragraph [ref=e553]: 人格特質
+                                          - paragraph [ref=e560]: 姓名:徐永修
+                                          - paragraph [ref=e567]: 畢業高中:私立竹林高中
+                                          - paragraph [ref=e574]: 興趣:籃球、唱歌、排球、吉他
+                                          - paragraph [ref=e581]: 高中幹部:社團文宣、康樂股長
+                                          - paragraph [ref=e588]: 簡述：我出生在一個充滿「異國風情」的家庭，爸爸是台灣人，而媽媽是緬甸人，由於自小就從緬甸飛來台灣，發現了原來世界那麼的大，讓我從小就對去其他國家抱有幻想，家人也很希望我能出國多體驗，從小就培養我的國際觀。
+                                          - paragraph [ref=e595]: 我從高中到大學，透過不斷參與活動培養自己的幾個能力，像是溝通、學習、團隊合作等能力，由於我從小就會換位思考，站在他人角度着想，所以朋友們也認為我擁有親和力的特質。
+                                      - application "Canvas 內容":
+                                        - group "第 2 頁":
+                                          - img "元素"
+                                          - img "元素"
+                                          - group "姓名:徐永修":
+                                            - paragraph: 姓名:徐永修
+                                          - group "畢業高中:私立竹林高中":
+                                            - paragraph: 畢業高中:私立竹林高中
+                                          - group "高中幹部:社團文宣、康樂股長":
+                                            - paragraph: 高中幹部:社團文宣、康樂股長
+                                          - group "興趣:籃球、唱歌、排球、吉他":
+                                            - paragraph: 興趣:籃球、唱歌、排球、吉他
+                                          - group "簡述：我出生在一個充滿「異國風情」的家庭，爸爸是台灣人，而媽媽是緬甸人，由於自小就從緬甸飛來台灣，發現了原來世界那麼的大，讓我從小就對去其他國家抱有幻想，家人也很希望我能出國多體驗，從小就培養我...":
+                                            - paragraph: 簡述：我出生在一個充滿「異國風情」的家庭，爸爸是台灣人，而媽媽是緬甸人，由於自小就從緬甸飛來台灣，發現了原來世界那麼的大，讓我從小就對去其他國家抱有幻想，家人也很希望我能出國多體驗，從小就培養我的國際觀。
+                                          - group "我從高中到大學，透過不斷參與活動培養自己的幾個能力，像是溝通、學習、團隊合作等能力，由於我從小就會換位思考，站在他人角度着想，所以朋友們也認為我擁有親和力的特質。":
+                                            - paragraph: 我從高中到大學，透過不斷參與活動培養自己的幾個能力，像是溝通、學習、團隊合作等能力，由於我從小就會換位思考，站在他人角度着想，所以朋友們也認為我擁有親和力的特質。
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "元素"
+                                          - group "親和力":
+                                            - paragraph:
+                                              - strong: 親和力
+                                          - group "溝通力":
+                                            - paragraph:
+                                              - strong: 溝通力
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "元素"
+                                          - group "學習力":
+                                            - paragraph:
+                                              - strong: 學習力
+                                          - img "元素"
+                                          - group "團隊力":
+                                            - paragraph:
+                                              - strong: 團隊力
+                                          - img "天藍、矩形"
+                                          - img
+                                          - group "人格特質":
+                                            - paragraph:
+                                              - strong: 人格特質
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e596]:
+                                    - generic [ref=e597]: 第 3 頁 -
+                                    - generic [ref=e598]:
+                                      - textbox "頁面標題" [ref=e599]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e602] [cursor=pointer]:
+                                    - img [ref=e605]
+                                  - button "往下移動" [ref=e609] [cursor=pointer]:
+                                    - img [ref=e612]
+                                  - button "隱藏 1 頁" [ref=e616] [cursor=pointer]:
+                                    - img [ref=e619]
+                                  - button "鎖定頁面" [ref=e623] [cursor=pointer]:
+                                    - img [ref=e626]
+                                  - button "複製頁面" [ref=e632] [cursor=pointer]:
+                                    - img [ref=e635]
+                                  - button "刪除頁面" [ref=e640] [cursor=pointer]:
+                                    - img [ref=e643]
+                                  - button "新增頁面" [ref=e647] [cursor=pointer]:
+                                    - img [ref=e650]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic [ref=e658]:
+                                            - img
+                                          - generic [ref=e664]:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - paragraph [ref=e679]: 各項活動相關經驗
+                                          - paragraph [ref=e686]: 體育競賽
+                                          - paragraph [ref=e697]: 上到高中我也陸續嘗試體育以外的活動，跳脫自己的舒適圈，像是高二時參加學校的『在地導覽員培訓計畫』，主要是培養我們成為導覽員，去導覽我們高中旁邊的街道，『南洋觀光美食街』（充滿各種異國文化），在培訓的過程中提升了自己的口語表達能力，培訓與導覽的過程中也與不同國家的人交流，結束後還有被主辦方找去參加podcast，分享對於異國文化的看法，我也展現出對於異國文化的開放及積極學習的態度。在這過程中學習到的表達能力與交流能力能讓我在出國交換中更容易的融入當地文化，與當地人建立良好的關係。
+                                          - paragraph [ref=e704]: 從國中開始我就喜歡參加不同的活動，提升經驗自我成長，像國中時喜歡打籃球，於是不斷精進自身籃球實力，籃球也讓我瞭解了團隊合作的重要性，國中時我參與過校內三打三的比賽拿到了名次，在我自身企圖心的驅使下，國三我加入了學校的籃球隊，在球隊我持續提升我的強項投籃，精益求精將自己的能力提升到最好，後面也有參加學校的投籃賽，拿到了第二。我認為我的團隊合作力能使我在交換中與同儕有更好的化學反應，而我的企圖心則會讓我在中國交換的過程中更積極的突破自己，學習及成長。
+                                          - paragraph [ref=e711]: 導覽員培訓
+                                      - application "Canvas 內容":
+                                        - group "第 3 頁":
+                                          - img "元素"
+                                          - img "粉彩天藍、凸面箭頭圖案"
+                                          - img
+                                          - group "各項活動相關經驗":
+                                            - paragraph: 各項活動相關經驗
+                                          - img "細"
+                                          - img "天藍、矩形"
+                                          - img
+                                          - group "體育競賽":
+                                            - paragraph: 體育競賽
+                                          - group "從國中開始我就喜歡參加不同的活動，提升經驗自我成長，像國中時喜歡打籃球，於是不斷精進自身籃球實力，籃球也讓我瞭解了團隊合作的重要性，國中時我參與過校內三打三的比賽拿到了名次，在我自身企圖心的驅使...":
+                                            - paragraph: 從國中開始我就喜歡參加不同的活動，提升經驗自我成長，像國中時喜歡打籃球，於是不斷精進自身籃球實力，籃球也讓我瞭解了團隊合作的重要性，國中時我參與過校內三打三的比賽拿到了名次，在我自身企圖心的驅使下，國三我加入了學校的籃球隊，在球隊我持續提升我的強項投籃，精益求精將自己的能力提升到最好，後面也有參加學校的投籃賽，拿到了第二。我認為我的團隊合作力能使我在交換中與同儕有更好的化學反應，而我的企圖心則會讓我在中國交換的過程中更積極的突破自己，學習及成長。
+                                          - img "天藍、矩形"
+                                          - img
+                                          - group "導覽員培訓":
+                                            - paragraph: 導覽員培訓
+                                          - group "上到高中我也陸續嘗試體育以外的活動，跳脫自己的舒適圈，像是高二時參加學校的『在地導覽員培訓計畫』，主要是培養我們成為導覽員，去導覽我們高中旁邊的街道，『南洋觀光美食街』（充滿各種異國文化），在培...":
+                                            - paragraph: 上到高中我也陸續嘗試體育以外的活動，跳脫自己的舒適圈，像是高二時參加學校的『在地導覽員培訓計畫』，主要是培養我們成為導覽員，去導覽我們高中旁邊的街道，『南洋觀光美食街』（充滿各種異國文化），在培訓的過程中提升了自己的口語表達能力，培訓與導覽的過程中也與不同國家的人交流，結束後還有被主辦方找去參加podcast，分享對於異國文化的看法，我也展現出對於異國文化的開放及積極學習的態度。在這過程中學習到的表達能力與交流能力能讓我在出國交換中更容易的融入當地文化，與當地人建立良好的關係。
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e712]:
+                                    - generic [ref=e713]: 第 4 頁 -
+                                    - generic [ref=e714]:
+                                      - textbox "頁面標題" [ref=e715]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e718] [cursor=pointer]:
+                                    - img [ref=e721]
+                                  - button "往下移動" [ref=e725] [cursor=pointer]:
+                                    - img [ref=e728]
+                                  - button "隱藏 1 頁" [ref=e732] [cursor=pointer]:
+                                    - img [ref=e735]
+                                  - button "鎖定頁面" [ref=e739] [cursor=pointer]:
+                                    - img [ref=e742]
+                                  - button "複製頁面" [ref=e748] [cursor=pointer]:
+                                    - img [ref=e751]
+                                  - button "刪除頁面" [ref=e756] [cursor=pointer]:
+                                    - img [ref=e759]
+                                  - button "新增頁面" [ref=e763] [cursor=pointer]:
+                                    - img [ref=e766]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic:
+                                            - generic:
+                                              - img
+                                          - generic [ref=e777]:
+                                            - img
+                                          - generic [ref=e783]:
+                                            - img
+                                          - generic [ref=e789]:
+                                            - img
+                                          - generic [ref=e795]:
+                                            - img
+                                          - generic [ref=e801]:
+                                            - img
+                                          - paragraph [ref=e808]: podcast小組
+                                          - generic [ref=e814]:
+                                            - img
+                                          - generic [ref=e820]:
+                                            - img
+                                          - paragraph [ref=e827]: podcast內容
+                                          - generic [ref=e833]:
+                                            - img
+                                          - generic [ref=e839]:
+                                            - img
+                                          - paragraph [ref=e846]: 三對三籃球團隊賽
+                                          - paragraph [ref=e853]: 定點投籃賽
+                                      - application "Canvas 內容":
+                                        - group "第 4 頁":
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - group "三對三籃球團隊賽":
+                                            - paragraph: 三對三籃球團隊賽
+                                          - img "細"
+                                          - group "定點投籃賽":
+                                            - paragraph: 定點投籃賽
+                                          - img "細"
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "細"
+                                          - img "細"
+                                          - img "元素"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - img "元素"
+                                          - img "元素"
+                                          - img "細"
+                                          - img "細"
+                                          - img "細"
+                                          - group "podcast小組":
+                                            - paragraph: podcast小組
+                                          - group "podcast內容":
+                                            - paragraph: podcast內容
+                          - generic [ref=e854]:
+                            - button "新增頁面" [ref=e855] [cursor=pointer]:
+                              - generic [ref=e856]:
+                                - generic:
+                                  - img
+                                - heading "新增頁面" [level=5] [ref=e858]
+                            - button "新增頁面類型" [ref=e861] [cursor=pointer]:
+                              - generic:
+                                - img
+            - contentinfo [ref=e864]:
+              - generic [ref=e865]:
+                - generic [ref=e866]:
+                  - button "備註" [ref=e870] [cursor=pointer]:
+                    - generic [ref=e871]:
+                      - generic:
+                        - img
+                    - generic [ref=e872]: 備註
+                  - button "顯示計時器" [ref=e876] [cursor=pointer]:
+                    - generic [ref=e877]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                    - generic [ref=e878]: 倒數計時器
+                - generic [ref=e879]:
+                  - slider "縮放" [ref=e894] [cursor=pointer]: "-1.05"
+                  - combobox "縮放選項" [ref=e901] [cursor=pointer]:
+                    - generic [ref=e903]: 35%
+                  - button "頁面" [ref=e907] [cursor=pointer]:
+                    - generic [ref=e908]:
+                      - generic:
+                        - img
+                    - generic [ref=e909]: 頁面
+                  - button "2/15" [ref=e913] [cursor=pointer]:
+                    - generic [ref=e914]: 2/15
+                  - button "網格檢視" [ref=e919] [cursor=pointer]:
+                    - generic [ref=e920]:
+                      - generic:
+                        - img
+                  - button "以全螢幕顯示" [ref=e924] [cursor=pointer]:
+                    - generic [ref=e925]:
+                      - generic:
+                        - img
+                  - button "小幫手" [ref=e930] [cursor=pointer]:
+                    - generic [ref=e931]:
+                      - generic:
+                        - img
+  - generic [ref=e934]: 畫布
+  - generic [ref=e935]: 主要導覽列包含文件層級選項的按鈕。請使用左鍵和右鍵切換按鈕，並按下 Enter 鍵啟動按鈕。如要跳至畫布，請按下「⌘F2」。
+  - generic [ref=e936]: 設計標題包含你的設計名稱。若要編輯設計標題，請按下 Enter 鍵。若要停止編輯設計標題，請按下 Escape 鍵。
+  - generic [ref=e937]: 畫布是你進行設計的區域。如要導覽至頁面，請按下 Enter 鍵。如要導覽至群組或頁面的元素，請再次按下 Enter 鍵。按下 Tab 鍵即可移動至下一頁、群組或元素。如要操作工具列，請使用「⌘F1」鍵。如果已選取元素，可使用方向鍵移動、使用「,」鍵和「.」鍵旋轉並使用方向鍵和「⌘」調整尺寸。所有按鍵皆可使用「⇧」調整，以增加元素移動距離。
+  - generic [ref=e938]: 往上移動
+  - generic [ref=e939]: 往下移動
+  - generic [ref=e940]: 鎖定頁面
+  - generic [ref=e941]: 複製頁面
+  - generic [ref=e942]: 刪除頁面
+  - generic [ref=e943]: 新增頁面
+  - generic [ref=e944]: 往上移動
+  - generic [ref=e945]: 往下移動
+  - generic [ref=e946]: 鎖定頁面
+  - generic [ref=e947]: 複製頁面
+  - generic [ref=e948]: 刪除頁面
+  - generic [ref=e949]: 新增頁面
+  - generic [ref=e950]: 往上移動
+  - generic [ref=e951]: 往下移動
+  - generic [ref=e952]: 鎖定頁面
+  - generic [ref=e953]: 複製頁面
+  - generic [ref=e954]: 刪除頁面
+  - generic [ref=e955]: 新增頁面
+  - generic [ref=e956]: 往上移動
+  - generic [ref=e957]: 往下移動
+  - generic [ref=e958]: 鎖定頁面
+  - generic [ref=e959]: 複製頁面
+  - generic [ref=e960]: 刪除頁面
+  - generic [ref=e961]: 新增頁面
+  - generic [ref=e962]: 備註
+  - generic [ref=e963]: 縮放
+  - generic [ref=e964]: 顯示計時器
+  - generic [ref=e965]: 你可以在側邊面板中套用範本或新增素材。如要跳至設計區域，請按下「⌘F2」。
+  - generic [ref=e966]: 隱藏 1 頁
+  - generic [ref=e967]: 隱藏 1 頁
+  - generic [ref=e968]: 隱藏 1 頁
+  - generic [ref=e969]: 隱藏 1 頁
+  - generic [ref=e970]: 顯示頁面縮圖
+  - generic [ref=e971]: 前往頁面
+  - generic [ref=e972]: 網格檢視
+  - generic [ref=e973]: 已儲存所有變更
+  - generic [ref=e974]: 首頁
+  - generic [ref=e975]: 以全螢幕顯示
+  - generic [ref=e976]: 小幫手
+  - generic [ref=e977]: 分析資料
+  - generic [ref=e978]: 分享
+  - generic [ref=e979]: 此按鈕會開啟包含所有選項的選單，以分享和列印你的設計。

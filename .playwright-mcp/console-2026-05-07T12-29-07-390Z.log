@@ -1,0 +1,2 @@
+[   25255ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://chatgpt.com/backend-api/aip/connectors/connector_5f3c8c41a1e54ad7a76272c89e2554fa?include_logo=false&include_actions=false:0
+[   25256ms] [WARNING] {level: warn, message: Failed to fetch project source connector status, connectorType: google_drive, connectorIds: Array(1)} @ https://chatgpt.com/cdn/assets/4813494d-itflo4n62p89s9wx.js:1

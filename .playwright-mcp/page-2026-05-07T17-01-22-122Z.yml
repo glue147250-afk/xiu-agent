@@ -1,0 +1,555 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - heading "Canva 編輯器" [active] [level=1] [ref=e7]
+    - generic [ref=e8]: 已完成載入
+    - generic [ref=e9]: 變更將自動儲存
+    - generic [ref=e10]:
+      - paragraph [ref=e12]:
+        - link "跳至導覽列" [ref=e13] [cursor=pointer]:
+          - /url: "#_r_0_2"
+          - generic [ref=e14]: 跳至導覽列
+      - paragraph [ref=e16]:
+        - link "跳至主內容" [ref=e17] [cursor=pointer]:
+          - /url: "#_r_0_3"
+          - generic [ref=e18]: 跳至主內容
+      - generic [ref=e19]:
+        - banner [ref=e20]:
+          - menubar "主要" [ref=e22]:
+            - group "文件控制" [ref=e24]:
+              - menuitem "首頁" [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]:
+                  - generic:
+                    - img
+              - menuitem "檔案" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]: 檔案
+              - menuitem "調整尺寸" [ref=e31] [cursor=pointer]:
+                - generic [ref=e33]: 調整尺寸
+              - menuitem "編輯" [ref=e149] [cursor=pointer]:
+                - generic [ref=e150]:
+                  - generic:
+                    - img
+                - generic [ref=e152]:
+                  - generic [ref=e153]: 編輯
+                  - generic [ref=e154]:
+                    - generic:
+                      - img
+              - menuitem "復原" [ref=e627] [cursor=pointer]:
+                - generic [ref=e628]:
+                  - generic:
+                    - img
+              - menuitem "重做" [disabled] [ref=e631]:
+                - generic [ref=e632]:
+                  - generic:
+                    - img
+              - menuitem "已儲存所有變更" [ref=e160] [cursor=pointer]:
+                - generic [ref=e161]:
+                  - generic:
+                    - img
+            - group "分享及發佈" [ref=e34]:
+              - generic [ref=e37]:
+                - textbox "設計名稱" [ref=e38]: 行銷 | 危機管理：Threads 輿論事件分析
+                - generic: 行銷 | 危機管理：Threads 輿論事件分析
+              - menuitem "開始試用只要 NT$0 元" [ref=e597] [cursor=pointer]:
+                - generic [ref=e598]:
+                  - generic:
+                    - img
+                - generic [ref=e599]: 開始試用只要 NT$0 元
+              - generic [ref=e168]:
+                - button "xiu" [ref=e170] [cursor=pointer]:
+                  - img [ref=e171]:
+                    - generic [ref=e173]: X
+                - button "分享" [ref=e176] [cursor=pointer]:
+                  - generic [ref=e177]:
+                    - generic:
+                      - img
+              - menuitem "分析資料" [ref=e603] [cursor=pointer]:
+                - generic [ref=e604]:
+                  - generic:
+                    - img
+              - menuitem "檢視所有評論" [ref=e179] [cursor=pointer]:
+                - generic [ref=e180]:
+                  - generic:
+                    - img
+              - menuitem "分享" [ref=e185] [cursor=pointer]:
+                - generic [ref=e186]: 分享
+        - generic [ref=e40]:
+          - complementary "側邊面板" [ref=e41]:
+            - heading "側邊面板" [level=2] [ref=e43]
+            - tablist "側邊面板" [ref=e193]:
+              - tab "範本" [ref=e194] [cursor=pointer]:
+                - generic "範本" [ref=e195]:
+                  - generic [ref=e197]:
+                    - generic:
+                      - img
+                  - generic [ref=e198]: 範本
+              - tab "元素" [ref=e199] [cursor=pointer]:
+                - generic "元素" [ref=e200]:
+                  - generic [ref=e202]:
+                    - generic:
+                      - img
+                  - generic [ref=e203]: 元素
+              - tab "文字" [ref=e204] [cursor=pointer]:
+                - generic "文字" [ref=e205]:
+                  - generic [ref=e207]:
+                    - generic:
+                      - img
+                  - generic [ref=e208]: 文字
+              - tab "品牌" [ref=e209] [cursor=pointer]:
+                - generic "品牌" [ref=e210]:
+                  - generic [ref=e212]:
+                    - generic:
+                      - img
+                    - generic [ref=e216]:
+                      - generic:
+                        - img
+                  - generic [ref=e217]: 品牌
+              - tab "上傳" [ref=e218] [cursor=pointer]:
+                - generic "上傳" [ref=e220]:
+                  - generic [ref=e221]:
+                    - generic:
+                      - img
+                  - generic "上傳" [ref=e223]:
+                    - generic [ref=e225]:
+                      - generic:
+                        - img
+                    - generic [ref=e226]: 上傳
+              - tab "工具" [ref=e227] [cursor=pointer]:
+                - generic "工具" [ref=e228]:
+                  - generic [ref=e230]:
+                    - generic:
+                      - img
+                  - generic [ref=e231]: 工具
+              - tab "專案" [ref=e232] [cursor=pointer]:
+                - generic "專案" [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic:
+                      - img
+                  - generic "專案" [ref=e237]:
+                    - generic [ref=e239]:
+                      - generic:
+                        - img
+                    - generic [ref=e240]: 專案
+              - tab "應用程式" [ref=e241] [cursor=pointer]:
+                - generic "應用程式" [ref=e242]:
+                  - generic [ref=e244]:
+                    - generic:
+                      - img
+                  - generic [ref=e245]: 應用程式
+              - separator [ref=e247]
+              - tab "魔法媒體工具" [ref=e248] [cursor=pointer]:
+                - generic "魔法媒體工具" [ref=e249]:
+                  - generic [ref=e251]:
+                    - generic:
+                      - img
+                  - generic [ref=e252]: 魔法媒體工具
+              - tab "照片" [ref=e253] [cursor=pointer]:
+                - generic "照片" [ref=e254]:
+                  - generic [ref=e256]:
+                    - generic:
+                      - img
+                  - generic [ref=e257]: 照片
+              - tab "影片" [ref=e258] [cursor=pointer]:
+                - generic "影片" [ref=e259]:
+                  - generic [ref=e261]:
+                    - generic:
+                      - img
+                  - generic [ref=e262]: 影片
+              - tab "圖表" [ref=e263] [cursor=pointer]:
+                - generic "圖表" [ref=e264]:
+                  - generic [ref=e266]:
+                    - generic:
+                      - img
+                  - generic [ref=e267]: 圖表
+              - tab "QR code" [ref=e605] [cursor=pointer]:
+                - generic "QR code" [ref=e606]:
+                  - generic [ref=e610]: QR code
+              - tab "Dynamic QR Codes" [ref=e611] [cursor=pointer]:
+                - generic "Dynamic QR Codes" [ref=e612]:
+                  - generic [ref=e616]: Dynamic QR Codes
+              - tab "Gen QR" [ref=e617] [cursor=pointer]:
+                - generic "Gen QR" [ref=e618]:
+                  - generic [ref=e622]: Gen QR
+          - generic [ref=e46]:
+            - generic:
+              - button "設計區域入口點"
+            - main "畫布" [ref=e47]:
+              - generic [ref=e49]:
+                - generic [ref=e51]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - application
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic [ref=e61]:
+                                              - img
+                                            - generic [ref=e67]:
+                                              - img
+                                            - generic [ref=e73]:
+                                              - img
+                                            - generic [ref=e79]:
+                                              - img
+                                            - generic [ref=e85]:
+                                              - img
+                                            - generic [ref=e88]:
+                                              - paragraph [ref=e92]: MKT
+                                              - paragraph [ref=e98]: MKT
+                                            - generic [ref=e104]:
+                                              - img
+                                            - generic [ref=e107]:
+                                              - paragraph [ref=e111]: 嘉南羊乳炎上事件
+                                              - paragraph [ref=e117]: 嘉南羊乳炎上事件
+                                            - generic [ref=e120]:
+                                              - paragraph [ref=e124]: 是行銷公司的馬虎還是操作上的失誤?
+                                              - paragraph [ref=e130]: 是行銷公司的馬虎還是操作上的失誤?
+                                        - application "Canvas 內容":
+                                          - group "第 1 頁":
+                                            - img "元素"
+                                            - img "元素"
+                                            - group "MKT":
+                                              - paragraph: MKT
+                                            - group "嘉南羊乳炎上事件":
+                                              - paragraph: 嘉南羊乳炎上事件
+                                            - img "元素"
+                                            - img "元素"
+                                            - img "元素"
+                                            - group "是行銷公司的馬虎還是操作上的失誤?":
+                                              - paragraph: 是行銷公司的馬虎還是操作上的失誤?
+                                            - img "元素"
+                - navigation "頁面" [ref=e289]:
+                  - generic [ref=e295]:
+                    - heading "頁面縮圖" [level=2] [ref=e299]
+                    - paragraph [ref=e301]:
+                      - link "跳至頁面結尾縮圖" [ref=e302] [cursor=pointer]:
+                        - /url: "#page-navigator-end"
+                        - generic [ref=e303]: 跳至頁面結尾縮圖
+                    - generic [ref=e310]:
+                      - generic [ref=e312]:
+                        - generic [ref=e317] [cursor=pointer]:
+                          - button "第 1 頁" [ref=e318]:
+                            - img [ref=e327]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "1"
+                                  - paragraph: "-"
+                                  - textbox "頁面標題" [ref=e332]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e335] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e336] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e337] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e340]:
+                        - generic [ref=e345] [cursor=pointer]:
+                          - button "第 2 頁" [ref=e346]:
+                            - img [ref=e355]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "2"
+                                  - paragraph: "-"
+                                  - generic:
+                                    - textbox "頁面標題" [disabled]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e361] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e362] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e363] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e366]:
+                        - generic [ref=e371] [cursor=pointer]:
+                          - button "第 3 頁" [ref=e372]:
+                            - img [ref=e381]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "3"
+                                  - paragraph: "-"
+                                  - generic:
+                                    - textbox "頁面標題" [disabled]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e387] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e388] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e389] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e392]:
+                        - generic [ref=e397] [cursor=pointer]:
+                          - button "第 4 頁" [ref=e398]:
+                            - img [ref=e407]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "4"
+                                  - paragraph: "-"
+                                  - generic:
+                                    - textbox "頁面標題" [disabled]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e413] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e414] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e415] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e418]:
+                        - generic [ref=e423] [cursor=pointer]:
+                          - button "第 5 頁" [ref=e424]:
+                            - img [ref=e433]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "5"
+                                  - paragraph: "-"
+                                  - generic:
+                                    - textbox "頁面標題" [disabled]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e439] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e440] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e441] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e444]:
+                        - generic [ref=e449] [cursor=pointer]:
+                          - button "第 6 頁" [ref=e450]:
+                            - img [ref=e459]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - button "頁面選項":
+                                            - generic:
+                                              - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "6"
+                                  - paragraph: "-"
+                                  - generic:
+                                    - textbox "頁面標題" [disabled]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - button "新增" [ref=e465] [cursor=pointer]:
+                                  - generic:
+                                    - img
+                                - generic:
+                                  - menu:
+                                    - menuitem "新增頁面" [ref=e466] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                                    - menuitem "新增轉場" [ref=e467] [cursor=pointer]:
+                                      - generic:
+                                        - img
+                      - generic [ref=e475] [cursor=pointer]:
+                        - button "第 7 頁" [ref=e476]:
+                          - img [ref=e485]
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - button "頁面選項":
+                                          - generic:
+                                            - img
+                          - generic:
+                            - generic:
+                              - generic:
+                                - paragraph: "7"
+                                - paragraph: "-"
+                                - generic:
+                                  - textbox "頁面標題" [disabled]
+                      - generic [ref=e494]:
+                        - button "新增頁面" [ref=e498] [cursor=pointer]:
+                          - generic [ref=e499]:
+                            - generic:
+                              - img
+                        - button "新增頁面類型" [ref=e504] [cursor=pointer]:
+                          - generic [ref=e505]:
+                            - generic:
+                              - img
+                    - paragraph [ref=e508]:
+                      - link "返回頁面開頭縮圖" [ref=e509] [cursor=pointer]:
+                        - /url: "#page-navigator-start"
+                        - generic [ref=e510]: 返回頁面開頭縮圖
+            - contentinfo [ref=e131]:
+              - generic [ref=e511]:
+                - generic [ref=e512]:
+                  - button "備註" [ref=e516] [cursor=pointer]:
+                    - generic [ref=e517]:
+                      - generic:
+                        - img
+                    - generic [ref=e518]: 備註
+                  - button "顯示計時器" [ref=e522] [cursor=pointer]:
+                    - generic [ref=e523]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                    - generic [ref=e524]: 倒數計時器
+                - generic [ref=e525]:
+                  - slider "縮放" [ref=e540] [cursor=pointer]: "-1.566"
+                  - combobox "縮放選項" [ref=e547] [cursor=pointer]:
+                    - generic [ref=e549]: 21%
+                  - button "頁面" [expanded] [ref=e553] [cursor=pointer]:
+                    - generic [ref=e554]:
+                      - generic:
+                        - img
+                    - generic [ref=e555]: 頁面
+                  - button "1/7" [ref=e559] [cursor=pointer]:
+                    - generic [ref=e560]: 1/7
+                  - button "網格檢視" [ref=e565] [cursor=pointer]:
+                    - generic [ref=e566]:
+                      - generic:
+                        - img
+                  - button "以全螢幕顯示" [ref=e570] [cursor=pointer]:
+                    - generic [ref=e571]:
+                      - generic:
+                        - img
+                  - button "小幫手" [ref=e576] [cursor=pointer]:
+                    - generic [ref=e577]:
+                      - generic:
+                        - img
+  - generic [ref=e139]: 畫布
+  - generic [ref=e140]: 主要導覽列包含文件層級選項的按鈕。請使用左鍵和右鍵切換按鈕，並按下 Enter 鍵啟動按鈕。如要跳至畫布，請按下「⌘F2」。
+  - generic [ref=e141]: 畫布是你進行設計的區域。如要導覽至頁面，請按下 Enter 鍵。如要導覽至群組或頁面的元素，請再次按下 Enter 鍵。按下 Tab 鍵即可移動至下一頁、群組或元素。如要操作工具列，請使用「⌘F1」鍵。如果已選取元素，可使用方向鍵移動、使用「,」鍵和「.」鍵旋轉並使用方向鍵和「⌘」調整尺寸。所有按鍵皆可使用「⇧」調整，以增加元素移動距離。
+  - generic [ref=e142]: 設計標題包含你的設計名稱。若要編輯設計標題，請按下 Enter 鍵。若要停止編輯設計標題，請按下 Escape 鍵。
+  - generic [ref=e580]: 你可以在側邊面板中套用範本或新增素材。如要跳至設計區域，請按下「⌘F2」。
+  - generic [ref=e581]: 備註
+  - generic [ref=e582]: 顯示計時器
+  - generic [ref=e583]: 縮放
+  - generic [ref=e584]: 使用向左鍵和向右鍵，選取頁面。使用 Home 鍵和 End 鍵，跳至第一頁或最後一頁。
+  - generic [ref=e585]: 新增頁面
+  - generic [ref=e586]: 新增頁面類型
+  - generic [ref=e587]: 隱藏頁面縮圖
+  - generic [ref=e588]: 前往頁面
+  - generic [ref=e589]: 網格檢視
+  - generic [ref=e590]: 已儲存所有變更
+  - generic [ref=e591]: 首頁
+  - generic [ref=e592]: 以全螢幕顯示
+  - generic [ref=e593]: 小幫手
+  - generic [ref=e594]: 分享
+  - generic [ref=e595]: 此按鈕會開啟包含所有選項的選單，以分享和列印你的設計。
+  - generic [ref=e623]: 分析資料
+  - generic [ref=e624]: 開始試用只要 NT$0 元
+  - generic [ref=e634]: 復原
+  - generic [ref=e635]: 重做

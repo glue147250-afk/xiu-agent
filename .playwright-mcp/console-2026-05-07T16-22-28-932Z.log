@@ -1,0 +1,3 @@
+[    6304ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mcp.canva.com/favicon.ico:0
+[    7232ms] [LOG] Attempting to redirect to: http://localhost:51236/callback?code=oUYg_diaAxf5SW06cd0ils%3AwJ7WSr5qHhMccu0u%3AnowVG416ueMfdENeDAEEhWDsv6zSH1tC&state=5iEUif70KznZ6_lqqIVqS51KtWcFrFrm10H_gocUHg0 @ https://mcp.canva.com/callback/success?redirectTo=http%3A%2F%2Flocalhost%3A51236%2Fcallback%3Fcode%3DoUYg_diaAxf5SW06cd0ils%253AwJ7WSr5qHhMccu0u%253AnowVG416ueMfdENeDAEEhWDsv6zSH1tC%26state%3D5iEUif70KznZ6_lqqIVqS51KtWcFrFrm10H_gocUHg0:43
+[    7312ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:51236/favicon.ico:0

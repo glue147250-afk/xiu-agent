@@ -1,0 +1,151 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - heading "Canva 編輯器" [active] [level=1] [ref=e7]
+    - generic [ref=e10]:
+      - paragraph [ref=e12]:
+        - link "跳至導覽列" [ref=e13] [cursor=pointer]:
+          - /url: "#_r_0_2"
+          - generic [ref=e14]: 跳至導覽列
+      - paragraph [ref=e16]:
+        - link "跳至主內容" [ref=e17] [cursor=pointer]:
+          - /url: "#_r_0_3"
+          - generic [ref=e18]: 跳至主內容
+      - generic [ref=e19]:
+        - banner [ref=e20]:
+          - menubar "主要" [ref=e22]:
+            - group "文件控制" [ref=e24]:
+              - menuitem "首頁" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]:
+                  - generic:
+                    - img
+              - menuitem "檔案" [ref=e31] [cursor=pointer]:
+                - generic [ref=e32]: 檔案
+              - menuitem "調整尺寸" [ref=e35] [cursor=pointer]:
+                - generic [ref=e37]: 調整尺寸
+            - group "分享及發佈" [ref=e38]:
+              - generic [ref=e41]:
+                - textbox "設計名稱" [ref=e42]: 情緒管理
+                - generic: 情緒管理
+              - button "xiu" [ref=e46] [cursor=pointer]:
+                - img [ref=e47]:
+                  - generic [ref=e49]: X
+        - generic [ref=e51]:
+          - complementary "側邊面板" [ref=e52]:
+            - heading "側邊面板" [level=2] [ref=e54]
+            - tablist "側邊面板" [ref=e62]:
+              - tab "範本" [ref=e63] [cursor=pointer]:
+                - generic "範本" [ref=e64]:
+                  - generic [ref=e66]:
+                    - generic:
+                      - img
+                  - generic [ref=e67]: 範本
+              - tab "元素" [ref=e68] [cursor=pointer]:
+                - generic "元素" [ref=e69]:
+                  - generic [ref=e71]:
+                    - generic:
+                      - img
+                  - generic [ref=e72]: 元素
+              - tab "文字" [ref=e73] [cursor=pointer]:
+                - generic "文字" [ref=e74]:
+                  - generic [ref=e76]:
+                    - generic:
+                      - img
+                  - generic [ref=e77]: 文字
+              - tab "品牌" [ref=e78] [cursor=pointer]:
+                - generic "品牌" [ref=e79]:
+                  - generic [ref=e81]:
+                    - generic:
+                      - img
+                  - generic [ref=e82]: 品牌
+              - tab "上傳" [ref=e83] [cursor=pointer]:
+                - generic "上傳" [ref=e84]:
+                  - generic [ref=e86]:
+                    - generic:
+                      - img
+                  - generic [ref=e87]: 上傳
+              - tab "工具" [ref=e88] [cursor=pointer]:
+                - generic "工具" [ref=e89]:
+                  - generic [ref=e91]:
+                    - generic:
+                      - img
+                  - generic [ref=e92]: 工具
+              - tab "專案" [ref=e93] [cursor=pointer]:
+                - generic "專案" [ref=e94]:
+                  - generic [ref=e96]:
+                    - generic:
+                      - img
+                  - generic [ref=e97]: 專案
+              - tab "應用程式" [ref=e98] [cursor=pointer]:
+                - generic "應用程式" [ref=e99]:
+                  - generic [ref=e101]:
+                    - generic:
+                      - img
+                  - generic [ref=e102]: 應用程式
+          - generic [ref=e103]:
+            - generic:
+              - button "設計區域入口點"
+            - main "畫布" [ref=e104]:
+              - generic [ref=e106]:
+                - generic [ref=e108]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - application
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic [ref=e114]:
+                                              - generic [ref=e120]:
+                                                - img
+                                              - generic [ref=e126]:
+                                                - img
+                                            - generic [ref=e135]:
+                                              - img
+                                            - generic [ref=e143]:
+                                              - img
+                                            - paragraph [ref=e150]:
+                                              - generic [ref=e151]: 教室同學，一桌分成 一半男生一半女生。
+                                            - generic [ref=e166]:
+                                              - paragraph [ref=e167]: 中國文化大學
+                                              - paragraph [ref=e168]: 國際志工團
+                                        - application "Canvas 內容":
+                                          - group "第 1 頁":
+                                            - group "群組":
+                                              - generic: 2 個元素、若要開始瀏覽群組內容，請按下 Enter 鍵
+                                              - img "元素"
+                                              - img "元素"
+                                            - group "群組":
+                                              - generic: 3 個元素、若要開始瀏覽群組內容，請按下 Enter 鍵
+                                              - img "粉彩灰橘、矩形"
+                                              - img
+                                              - img "元素"
+                                              - group "中國文化大學 國際志工團":
+                                                - paragraph: 中國文化大學
+                                                - paragraph: 國際志工團
+                                            - img "元素"
+                                            - img "粉彩灰橘、矩形"
+                                            - img
+                                            - img "矩形"
+                                            - img
+                                            - group "教室同學，一桌分成一半男生一半女生。":
+                                              - paragraph: 教室同學，一桌分成一半男生一半女生。
+                                            - img "元素"
+                - navigation "頁面"
+            - contentinfo [ref=e171]
+  - generic [ref=e179]: 畫布
+  - generic [ref=e180]: 主要導覽列包含文件層級選項的按鈕。請使用左鍵和右鍵切換按鈕，並按下 Enter 鍵啟動按鈕。如要跳至畫布，請按下「⌘F2」。
+  - generic [ref=e181]: 畫布是你進行設計的區域。如要導覽至頁面，請按下 Enter 鍵。如要導覽至群組或頁面的元素，請再次按下 Enter 鍵。按下 Tab 鍵即可移動至下一頁、群組或元素。如要操作工具列，請使用「⌘F1」鍵。如果已選取元素，可使用方向鍵移動、使用「,」鍵和「.」鍵旋轉並使用方向鍵和「⌘」調整尺寸。所有按鍵皆可使用「⇧」調整，以增加元素移動距離。
+  - generic [ref=e182]: 設計標題包含你的設計名稱。若要編輯設計標題，請按下 Enter 鍵。若要停止編輯設計標題，請按下 Escape 鍵。
+  - generic [ref=e183]: 你可以在側邊面板中套用範本或新增素材。如要跳至設計區域，請按下「⌘F2」。
+  - generic [ref=e184]: 首頁

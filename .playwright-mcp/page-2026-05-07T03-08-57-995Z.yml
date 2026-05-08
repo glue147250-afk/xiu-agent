@@ -1,0 +1,54 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "關於 Google" [ref=e4] [cursor=pointer]:
+      - /url: https://about.google/?fg=1&utm_source=google-&utm_medium=referral&utm_campaign=hp-header
+    - link "Google 商店" [ref=e5] [cursor=pointer]:
+      - /url: https://store.google.com/?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=zh-TW-
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - link "Gmail" [ref=e10] [cursor=pointer]:
+          - /url: https://mail.google.com/mail/&ogbl
+        - link "搜尋圖片" [ref=e12] [cursor=pointer]:
+          - /url: https://www.google.com/imghp?hl=zh-TW&ogbl
+          - text: 圖片
+      - button "Google 應用程式" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+      - link "登入" [ref=e20] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?hl=zh-TW&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+  - img "Google" [ref=e23]
+  - search [ref=e31]:
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - button "上傳檔案或圖片" [ref=e37] [cursor=pointer]:
+          - img [ref=e39]
+        - combobox "搜尋" [active] [ref=e42]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - button "語音搜尋" [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+            - button "以圖搜尋" [ref=e48] [cursor=pointer]:
+              - img [ref=e49]
+          - link "AI 模式" [ref=e51] [cursor=pointer]:
+            - generic [ref=e53]:
+              - img [ref=e55]
+              - generic [ref=e62]: AI 模式
+      - generic [ref=e64]:
+        - button "Google 搜尋" [ref=e65] [cursor=pointer]
+        - button "好手氣" [ref=e66] [cursor=pointer]
+  - contentinfo [ref=e69]:
+    - generic [ref=e70]: 台灣
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - link "廣告" [ref=e73] [cursor=pointer]:
+          - /url: https://www.google.com/intl/zh-TW_tw/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+        - link "商業" [ref=e74] [cursor=pointer]:
+          - /url: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+        - link "搜尋服務的運作方式" [ref=e75] [cursor=pointer]:
+          - /url: https://google.com/search/howsearchworks/?fg=1
+      - generic [ref=e76]:
+        - link "隱私權" [ref=e77] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy?hl=zh-TW&fg=1
+        - link "服務條款" [ref=e78] [cursor=pointer]:
+          - /url: https://policies.google.com/terms?hl=zh-TW&fg=1
+        - button "設定" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]: 設定

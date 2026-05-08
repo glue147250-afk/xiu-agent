@@ -1,0 +1,7 @@
+[     806ms] [LOG] ripple[DAF0_XOShzs:hTP9O7jJnbiw2vr1A(1778174590644-0,0)]: subscribing to channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[     865ms] [INFO] ripple[DAF0_XOShzs:hTP9O7jJnbiw2vr1A(1778174590644-0,0)]: unsubscribing from channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[     885ms] [INFO] websocket_client: 1778174591091 connecting... @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    1818ms] [INFO] websocket_client: connected @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    1818ms] [LOG] ripple[DAF0_XOShzs:hTP9O7jJnbiw2vr1A(1778174590644-0,0)]: subscribing to channel @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    1819ms] [INFO] websocket_client: status CONNECTED @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0
+[    2053ms] [INFO] websocket_client: request id 9f81e93b1d12842e @ https://static.canva.com/web/de7b6a15ca4634aa.sentry_browser.js:0

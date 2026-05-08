@@ -1,0 +1,73 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - navigation "側邊欄":
+        - generic:
+          - generic:
+            - generic:
+              - button "開啟側邊欄":
+                - img
+        - generic:
+          - generic:
+            - link "新對話":
+              - /url: /
+              - generic:
+                - img
+              - generic: 新對話
+          - generic:
+            - button "搜尋對話":
+              - generic:
+                - img
+              - generic: 搜尋對話
+          - generic:
+            - button "最近對話":
+              - generic:
+                - img
+              - generic: 最近對話
+        - generic:
+          - generic:
+            - button "開啟設定檔功能表"
+      - generic [ref=e8]:
+        - heading "聊天歷程紀錄" [level=2] [ref=e9]
+        - generic [ref=e10]:
+          - navigation "聊天歷程紀錄" [ref=e11]:
+            - generic [ref=e14]:
+              - link "首頁" [ref=e15] [cursor=pointer]:
+                - /url: /
+                - img [ref=e16]
+              - button "關閉側邊欄" [expanded] [ref=e19]:
+                - img [ref=e20]
+            - list [ref=e23]:
+              - listitem [ref=e24]:
+                - link "新對話" [ref=e25] [cursor=pointer]:
+                  - /url: /
+                  - img [ref=e27]
+                  - generic [ref=e30]: 新對話
+              - listitem [ref=e31]:
+                - button "搜尋對話" [ref=e32] [cursor=pointer]:
+                  - img [ref=e34]
+                  - generic [ref=e37]: 搜尋對話
+            - link "Codex" [ref=e38] [cursor=pointer]:
+              - /url: /codex/cloud
+              - generic [ref=e39]:
+                - img [ref=e41]
+                - generic [ref=e44]: Codex
+              - img [ref=e46]
+            - generic [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+              - generic [ref=e54]: 更多
+          - button "永修，開啟設定檔功能表" [ref=e58] [cursor=pointer]:
+            - generic [ref=e61]:
+              - generic [ref=e63]: 永修
+              - generic [ref=e66]: 免費版
+    - generic [ref=e68]:
+      - banner:
+        - button "模型選取器" [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: ChatGPT
+            - img [ref=e73]
+        - button "開啟暫存對話" [ref=e80] [cursor=pointer]:
+          - img [ref=e81]
+      - main [ref=e83]
+  - alert [ref=e86]
+  - status [ref=e87]

@@ -1,0 +1,4 @@
+[     607ms] [ERROR] Failed to fetch @ https://chatgpt.com/cdn/assets/2340486e-hc2qb7fnz1a6ofq7.js:60
+[   31476ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://chatgpt.com/ces/v1/telemetry/intake?ddforward=%2Fapi%2Fv2%2Flogs%3Fddsource%3Dbrowser%26dd-api-key%3Dpub1f79f8ac903a5872ae5f53026d20a77c%26dd-evp-origin-version%3D6.22.0%26dd-evp-origin%3Dbrowser%26dd-request-id%3D20a65973-7279-42e5-9bad-44560ca88cd5:0
+[   52017ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://chatgpt.com/backend-api/aip/connectors/connector_5f3c8c41a1e54ad7a76272c89e2554fa?include_logo=false&include_actions=false:0
+[   52022ms] [WARNING] {level: warn, message: Failed to fetch project source connector status, connectorType: google_drive, connectorIds: Array(1)} @ https://chatgpt.com/cdn/assets/4813494d-itflo4n62p89s9wx.js:1

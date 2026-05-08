@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:chatgpt.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:status.claude.com)",
+      "Skill(schedule)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_hover",
+      "WebSearch",
+      "WebFetch(domain:www.canva.com)",
+      "WebFetch(domain:www.canva.dev)",
+      "WebFetch(domain:mindwiredai.com)",
+      "WebFetch(domain:composio.dev)",
+      "WebFetch(domain:ithelp.ithome.com.tw)",
+      "WebFetch(domain:unwire.hk)",
+      "WebFetch(domain:a2a-mcp.org)",
+      "mcp__Canva__list-folder-items",
+      "mcp__Canva__get-design-content",
+      "mcp__playwright__browser_press_key",
+      "mcp__playwright__browser_tabs"
+    ]
+  }
+}

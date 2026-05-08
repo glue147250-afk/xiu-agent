@@ -1,0 +1,129 @@
+- generic [ref=e1]:
+  - link "跳至內容" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e9]:
+    - banner:
+      - generic:
+        - button "開啟側邊欄" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: 開啟側邊欄
+          - img [ref=e167]
+        - button "模型選取器" [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: ChatGPT
+            - img [ref=e74]
+        - button "免費優惠" [ref=e78] [cursor=pointer]:
+          - img [ref=e79]
+          - text: 免費優惠
+      - generic [ref=e18]:
+        - button [ref=e131] [cursor=pointer]:
+          - img [ref=e132]
+        - button "開啟對話選項" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+    - main [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - heading "你說：" [level=4] [ref=e91]
+            - generic [ref=e93]:
+              - generic [ref=e99]:
+                - checkbox "顯示更多" [ref=e100]
+                - generic [ref=e102]: 以下是一份台灣大學生素養測驗的題目，請幫我回答非自評題，只需給答案代號，不用解釋： 【題組5：翔翔水產養殖替代役】 背景：翔翔是水產養殖系學生，申請外交替代役，被派到南美洲協助水產養殖，語言能力也很重要。 Q1（單選）翔翔學習西班牙語後，發現口說尚待加強，哪個做法最有幫助？ (A) 詢問其他同學的學習方式並比較 (B) 上課時多詢問老師南美洲政經局勢 (C) 每日至少背500個西班牙語單字 (D) 找西班牙語母語者，每天固定溝通半小時 Q2（單選）翔翔發現當地魚苗存活率不高，想瞭解魚群死亡原因，哪個方法訊息最精確？ (A) 訪問當地居民，蒐集各方說法 (B) 查詢文獻資料，研究當地魚種生活型態 (C) 與其他替代役討論 (D) 查閱漁業統計報表中各種魚群數量及死亡率資料 Q3（是非，各答✓或✗）外交替代役競爭激烈，下列哪些做法有助翔翔增加甄選機會？ ① 用英文與外國交換學生練習對話 ② 利用課餘時間練習長跑增加體能 ③ 上替代役討論區與網友討論準備資訊 ④ 詢問曾甄選上替代役的學長準備內容
+                - generic [ref=e103] [cursor=pointer]:
+                  - generic [ref=e104]: 顯示更多
+                  - img [ref=e105]
+              - generic [ref=e107]:
+                - group "你的訊息操作":
+                  - button "複製訊息":
+                    - generic:
+                      - img
+                  - button "編輯訊息":
+                    - generic:
+                      - img
+          - generic [ref=e109]:
+            - heading "ChatGPT 說：" [level=4] [ref=e110]
+            - generic [ref=e112]:
+              - generic [ref=e140]:
+                - paragraph [ref=e141]: Q1：D
+                - paragraph [ref=e142]: Q2：D
+                - paragraph [ref=e143]:
+                  - text: Q3：
+                  - text: ① ✓
+                  - text: ② ✓
+                  - text: ③ ✓
+                  - text: ④ ✓
+              - generic [ref=e144]:
+                - group "回覆操作":
+                  - button "複製回應":
+                    - generic:
+                      - img
+                  - button "分享":
+                    - generic:
+                      - img
+                  - generic:
+                    - button "切換模型":
+                      - generic:
+                        - img
+                  - button "更多動作":
+                    - img
+          - generic [ref=e170]:
+            - heading "你說：" [level=4] [ref=e171]
+            - generic [ref=e173]:
+              - generic [ref=e179]:
+                - checkbox "顯示更多" [ref=e180]
+                - generic [ref=e182]: 【題組6：小美英語補習班】 背景：小美國企系四年級，英文不理想，參加六個月外國老師全英語補習班，課堂上練習英語對談，字彙簡單，但小美常因緊張聽不懂。 Q1（單選）補習班對下列哪項就業能力較「沒有」幫助？ (A) 接觸國外廠商時較容易聽得懂他們說的話 (B) 克服從小不敢開口說英語的恐懼 (C) 減少閱讀英語資料時的陌生感 (D) 有能力和外國人利用英文書信往返 Q2（是非✓/✗）小美想備考多益（閱讀與聽力）750分，哪些計畫有幫助？ ① 每天利用一小時看美國影集，練習聽力 ② 每週一次請外國人擔任家教1小時，練習聽力與口說 ③ 每天從字典中選取15個單字背誦，增進閱讀能力 Q3（是非✓/✗）如果小美希望盡快提升英語能力，下列哪項學習方式較有幫助？ ① 和補習班櫃台人員建立良好關係，避免漏掉重要資訊 ② 和同班同學課後相互分享筆記及重點 ③ 多認識新朋友，找機會和他們用英語聊天
+                - generic [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]: 顯示更多
+                  - img [ref=e185]
+              - generic [ref=e187]:
+                - group "你的訊息操作":
+                  - button "複製訊息":
+                    - generic:
+                      - img
+                  - button "編輯訊息":
+                    - generic:
+                      - img
+          - generic [ref=e189]:
+            - heading "ChatGPT 說：" [level=4] [ref=e190]
+            - generic [ref=e192]:
+              - generic [ref=e196]:
+                - paragraph [ref=e197]: Q1：D
+                - paragraph [ref=e198]:
+                  - text: Q2：
+                  - text: ① ✓
+                  - text: ② ✓
+                  - text: ③ ✓
+                - paragraph [ref=e199]:
+                  - text: Q3：
+                  - text: ① ✗
+                  - text: ② ✓
+                  - text: ③ ✓
+              - group "回覆操作" [ref=e201]:
+                - button "複製回應" [ref=e202] [cursor=pointer]:
+                  - img [ref=e204]
+                - button "分享" [ref=e206] [cursor=pointer]:
+                  - img [ref=e208]
+                - button "切換模型" [ref=e211] [cursor=pointer]:
+                  - img [ref=e213]
+                - button "更多動作" [ref=e215] [cursor=pointer]:
+                  - img [ref=e216]
+        - generic [ref=e35]:
+          - generic:
+            - generic:
+              - button:
+                - img
+          - generic [ref=e40]:
+            - generic [ref=e44]:
+              - button "新增檔案等更多功能" [ref=e47] [cursor=pointer]:
+                - img
+              - textbox "與 ChatGPT 對話" [ref=e81]:
+                - paragraph [ref=e218]: 想問什麼都可以
+              - generic [ref=e52]:
+                - button "開始聽寫" [ref=e83] [cursor=pointer]:
+                  - img
+                - button "開啟語音" [ref=e221] [cursor=pointer]:
+                  - img [ref=e222]
+            - button [ref=e57]
+            - button [ref=e58]
+          - generic [ref=e127]: ChatGPT 可能會出錯。請查核重要資訊，請前往 Cookie 喜好設定參閱詳情。
+  - alert [ref=e63]
+  - status [ref=e64]

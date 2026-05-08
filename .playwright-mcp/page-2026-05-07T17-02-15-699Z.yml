@@ -1,0 +1,185 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - heading "Canva 編輯器" [active] [level=1] [ref=e7]
+    - generic [ref=e10]:
+      - paragraph [ref=e12]:
+        - link "跳至導覽列" [ref=e13] [cursor=pointer]:
+          - /url: "#_r_0_2"
+          - generic [ref=e14]: 跳至導覽列
+      - paragraph [ref=e16]:
+        - link "跳至主內容" [ref=e17] [cursor=pointer]:
+          - /url: "#_r_0_3"
+          - generic [ref=e18]: 跳至主內容
+      - generic [ref=e19]:
+        - banner [ref=e20]:
+          - menubar "主要" [ref=e22]:
+            - group "文件控制" [ref=e24]:
+              - menuitem "檔案" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]: 檔案
+              - menuitem "調整尺寸" [ref=e31] [cursor=pointer]:
+                - generic [ref=e33]: 調整尺寸
+            - group "分享及發佈" [ref=e34]:
+              - generic [ref=e37]:
+                - textbox "設計名稱" [ref=e38]: THE HIDDEN CITY BY THE SEA
+                - generic: THE HIDDEN CITY BY THE SEA
+        - generic [ref=e40]:
+          - complementary "側邊面板" [ref=e41]:
+            - heading "側邊面板" [level=2] [ref=e43]
+          - generic [ref=e46]:
+            - generic:
+              - button "設計區域入口點"
+            - main "畫布" [ref=e47]:
+              - generic [ref=e51]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - application
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e53]:
+                                    - generic [ref=e54]: 第 1 頁 -
+                                    - generic [ref=e55]:
+                                      - textbox "頁面標題" [ref=e56]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [disabled] [ref=e59]:
+                                    - img [ref=e62]
+                                  - button "往下移動" [ref=e66] [cursor=pointer]:
+                                    - img [ref=e69]
+                                  - button "鎖定頁面" [ref=e73] [cursor=pointer]:
+                                    - img [ref=e76]
+                                  - button "複製頁面" [ref=e82] [cursor=pointer]:
+                                    - img [ref=e85]
+                                  - button "刪除頁面" [ref=e90] [cursor=pointer]:
+                                    - img [ref=e93]
+                                  - button "新增頁面" [ref=e97] [cursor=pointer]:
+                                    - img [ref=e100]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic [ref=e111]:
+                                        - img
+                                      - application "Canvas 內容": 正在載入螢幕閱讀器內容
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e112]:
+                                    - generic [ref=e113]: 第 2 頁 -
+                                    - generic [ref=e114]:
+                                      - textbox "頁面標題" [ref=e115]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e118] [cursor=pointer]:
+                                    - img [ref=e121]
+                                  - button "往下移動" [ref=e125] [cursor=pointer]:
+                                    - img [ref=e128]
+                                  - button "鎖定頁面" [ref=e132] [cursor=pointer]:
+                                    - img [ref=e135]
+                                  - button "複製頁面" [ref=e141] [cursor=pointer]:
+                                    - img [ref=e144]
+                                  - button "刪除頁面" [ref=e149] [cursor=pointer]:
+                                    - img [ref=e152]
+                                  - button "新增頁面" [ref=e156] [cursor=pointer]:
+                                    - img [ref=e159]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic [ref=e170]:
+                                        - img
+                                      - application "Canvas 內容": 正在載入螢幕閱讀器內容
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e171]:
+                                    - generic [ref=e172]: 第 3 頁 -
+                                    - generic [ref=e173]:
+                                      - textbox "頁面標題" [ref=e174]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e177] [cursor=pointer]:
+                                    - img [ref=e180]
+                                  - button "往下移動" [ref=e184] [cursor=pointer]:
+                                    - img [ref=e187]
+                                  - button "鎖定頁面" [ref=e191] [cursor=pointer]:
+                                    - img [ref=e194]
+                                  - button "複製頁面" [ref=e200] [cursor=pointer]:
+                                    - img [ref=e203]
+                                  - button "刪除頁面" [ref=e208] [cursor=pointer]:
+                                    - img [ref=e211]
+                                  - button "新增頁面" [ref=e215] [cursor=pointer]:
+                                    - img [ref=e218]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - application "Canvas 內容": 正在載入螢幕閱讀器內容
+                            - generic:
+                              - generic:
+                                - group "頁面控制":
+                                  - generic [ref=e227]:
+                                    - generic [ref=e228]: 第 4 頁 -
+                                    - generic [ref=e229]:
+                                      - textbox "頁面標題" [ref=e230]: 新增頁面標題
+                                      - generic: 新增頁面標題
+                                  - button "往上移動" [ref=e233] [cursor=pointer]:
+                                    - img [ref=e236]
+                                  - button "往下移動" [ref=e240] [cursor=pointer]:
+                                    - img [ref=e243]
+                                  - button "鎖定頁面" [ref=e247] [cursor=pointer]:
+                                    - img [ref=e250]
+                                  - button "複製頁面" [ref=e256] [cursor=pointer]:
+                                    - img [ref=e259]
+                                  - button "刪除頁面" [ref=e264] [cursor=pointer]:
+                                    - img [ref=e267]
+                                  - button "新增頁面" [ref=e271] [cursor=pointer]:
+                                    - img [ref=e274]
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - application "Canvas 內容": 正在載入螢幕閱讀器內容
+                          - generic [ref=e283]:
+                            - button "新增頁面" [ref=e284] [cursor=pointer]:
+                              - generic [ref=e285]:
+                                - generic:
+                                  - img
+                                - heading "新增頁面" [level=5] [ref=e287]
+                            - button "新增頁面類型" [ref=e290] [cursor=pointer]:
+                              - generic:
+                                - img
+            - contentinfo [ref=e293]
+  - generic [ref=e301]: 畫布
+  - generic [ref=e302]: 主要導覽列包含文件層級選項的按鈕。請使用左鍵和右鍵切換按鈕，並按下 Enter 鍵啟動按鈕。如要跳至畫布，請按下「⌘F2」。
+  - generic [ref=e303]: 設計標題包含你的設計名稱。若要編輯設計標題，請按下 Enter 鍵。若要停止編輯設計標題，請按下 Escape 鍵。
+  - generic [ref=e304]: 畫布是你進行設計的區域。如要導覽至頁面，請按下 Enter 鍵。如要導覽至群組或頁面的元素，請再次按下 Enter 鍵。按下 Tab 鍵即可移動至下一頁、群組或元素。如要操作工具列，請使用「⌘F1」鍵。如果已選取元素，可使用方向鍵移動、使用「,」鍵和「.」鍵旋轉並使用方向鍵和「⌘」調整尺寸。所有按鍵皆可使用「⇧」調整，以增加元素移動距離。
+  - generic [ref=e305]: 往上移動
+  - generic [ref=e306]: 往下移動
+  - generic [ref=e307]: 鎖定頁面
+  - generic [ref=e308]: 複製頁面
+  - generic [ref=e309]: 刪除頁面
+  - generic [ref=e310]: 新增頁面
+  - generic [ref=e311]: 往上移動
+  - generic [ref=e312]: 往下移動
+  - generic [ref=e313]: 鎖定頁面
+  - generic [ref=e314]: 複製頁面
+  - generic [ref=e315]: 刪除頁面
+  - generic [ref=e316]: 新增頁面
+  - generic [ref=e317]: 往上移動
+  - generic [ref=e318]: 往下移動
+  - generic [ref=e319]: 鎖定頁面
+  - generic [ref=e320]: 複製頁面
+  - generic [ref=e321]: 刪除頁面
+  - generic [ref=e322]: 新增頁面
+  - generic [ref=e323]: 往上移動
+  - generic [ref=e324]: 往下移動
+  - generic [ref=e325]: 鎖定頁面
+  - generic [ref=e326]: 複製頁面
+  - generic [ref=e327]: 刪除頁面
+  - generic [ref=e328]: 新增頁面

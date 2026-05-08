@@ -1,0 +1,95 @@
+- generic [ref=e1]:
+  - link "跳至內容" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - navigation "側邊欄":
+        - generic:
+          - generic:
+            - generic:
+              - button "開啟側邊欄":
+                - img
+        - generic:
+          - generic:
+            - link "新對話":
+              - /url: /
+              - generic:
+                - img
+              - generic: 新對話
+          - generic:
+            - button "搜尋對話":
+              - generic:
+                - img
+              - generic: 搜尋對話
+          - generic:
+            - button "最近對話":
+              - generic:
+                - img
+              - generic: 最近對話
+        - generic:
+          - generic:
+            - button "開啟設定檔功能表"
+      - generic [ref=e10]:
+        - heading "聊天歷程紀錄" [level=2] [ref=e11]
+        - generic [ref=e12]:
+          - navigation "聊天歷程紀錄" [ref=e13]:
+            - generic [ref=e16]:
+              - link "首頁" [ref=e17] [cursor=pointer]:
+                - /url: /
+                - img [ref=e18]
+              - button "關閉側邊欄" [expanded] [ref=e21]:
+                - img [ref=e22]
+            - list [ref=e25]:
+              - listitem [ref=e26]:
+                - link "新對話 Shift 鍵 指令 O" [ref=e27] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=e28]:
+                    - img [ref=e30]
+                    - generic [ref=e33]: 新對話
+                  - generic [ref=e35]:
+                    - generic "Shift 鍵" [ref=e36]:
+                      - generic [ref=e37]: ⇧
+                    - generic "指令" [ref=e38]:
+                      - generic [ref=e39]: ⌘
+                    - generic [ref=e41]: O
+              - listitem [ref=e42]:
+                - button "搜尋對話" [ref=e43] [cursor=pointer]:
+                  - img [ref=e45]
+                  - generic [ref=e48]: 搜尋對話
+            - link "Codex" [ref=e49] [cursor=pointer]:
+              - /url: /codex/cloud
+              - generic [ref=e50]:
+                - img [ref=e52]
+                - generic [ref=e55]: Codex
+              - img [ref=e57]
+            - generic [ref=e60] [cursor=pointer]:
+              - img [ref=e62]
+              - generic [ref=e65]: 更多
+          - button "永修，開啟設定檔功能表" [ref=e69] [cursor=pointer]:
+            - generic [ref=e72]:
+              - generic [ref=e74]: 永修
+              - generic [ref=e77]: 免費版
+    - generic [ref=e79]:
+      - banner:
+        - button "模型選取器" [ref=e81] [cursor=pointer]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: ChatGPT
+            - img [ref=e84]
+        - button "開啟暫存對話" [ref=e91] [cursor=pointer]:
+          - img [ref=e92]
+      - main [ref=e94]:
+        - generic [ref=e95]:
+          - heading "你今天在想什麼？" [level=1] [ref=e103]:
+            - generic [ref=e104]: 你今天在想什麼？
+          - generic [ref=e110]:
+            - generic [ref=e114]:
+              - button "新增檔案等更多功能" [ref=e117] [cursor=pointer]:
+                - img
+              - textbox "與 ChatGPT 聊天" [active] [ref=e120]:
+                - paragraph [ref=e121]: 想問什麼都可以
+              - button "傳送提示詞" [disabled] [ref=e125]:
+                - img [ref=e126]
+            - button [ref=e128]
+            - button [ref=e129]
+  - alert [ref=e134]
+  - status [ref=e135]

@@ -1,0 +1,200 @@
+- generic:
+  - generic:
+    - link:
+      - /url: "#main"
+      - text: 跳至內容
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - navigation:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - img
+                - generic:
+                  - generic:
+                    - link:
+                      - /url: /
+                      - generic:
+                        - img
+                      - generic: 新對話
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic: 搜尋對話
+                  - generic:
+                    - link:
+                      - /url: /images
+                      - generic:
+                        - img
+                      - generic: 圖像
+                - generic:
+                  - generic:
+                    - button:
+                      - generic:
+                        - generic:
+                          - img
+              - generic:
+                - heading [level=2]: 聊天歷程紀錄
+                - generic:
+                  - navigation:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link:
+                            - /url: /
+                            - img
+                          - generic:
+                            - button [expanded]:
+                              - img
+                    - generic:
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: /
+                            - generic:
+                              - generic:
+                                - img
+                              - generic:
+                                - generic: 新對話
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic: ⇧
+                                - generic:
+                                  - generic: ⌘
+                                - generic:
+                                  - generic: O
+                        - listitem:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img
+                              - generic:
+                                - generic: 搜尋對話
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic: ⌘
+                                - generic:
+                                  - generic: K
+                    - link:
+                      - /url: /images
+                      - generic:
+                        - img
+                      - generic:
+                        - generic: 圖像
+                    - generic:
+                      - link:
+                        - /url: https://openai.com/chatgpt/pricing/
+                        - generic:
+                          - generic:
+                            - img
+                          - text: 查看方案和定價
+                        - generic:
+                          - img
+                      - generic:
+                        - generic:
+                          - img
+                        - text: 設定
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                          - generic:
+                            - generic: 說明
+                        - generic:
+                          - img
+                    - generic:
+                      - generic:
+                        - paragraph: 取得為你度身設計的回應
+                        - paragraph: 登入即可取得以儲存的聊天為基礎的回答，還可以創作圖像並上傳檔案。
+                      - button [ref=e173] [cursor=pointer]:
+                        - generic [ref=e76]: 登入
+          - generic:
+            - generic:
+              - banner:
+                - button [ref=e174] [cursor=pointer]:
+                  - generic [ref=e81]:
+                    - generic [ref=e82]: ChatGPT
+                    - img [ref=e83]
+                - generic [ref=e89]:
+                  - button [ref=e175] [cursor=pointer]:
+                    - generic [ref=e92]: 登入
+                  - button [ref=e176] [cursor=pointer]:
+                    - generic [ref=e94]: 免費註冊
+              - main:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - heading [level=1]:
+                                  - generic: 你今天在想什麼？
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic [ref=e115]:
+                                - button [ref=e177] [cursor=pointer]:
+                                  - img
+                                - textbox [ref=e178]:
+                                  - paragraph [ref=e172]: 想問什麼都可以
+                                - generic [ref=e123]:
+                                  - button [ref=e179] [cursor=pointer]:
+                                    - img
+                                  - button [ref=e180] [cursor=pointer]:
+                                    - img [ref=e130]
+                                    - generic [ref=e132]: 語音
+                              - button
+                              - button
+                    - generic [ref=e143]:
+                      - text: 傳送訊息至人工智慧聊天機器人 ChatGPT，即表示你同意我們的
+                      - link [ref=e181] [cursor=pointer]:
+                        - /url: https://openai.com/terms
+                        - text: 條款
+                      - text: ，並已閱讀我們的
+                      - link [ref=e182] [cursor=pointer]:
+                        - /url: https://openai.com/privacy
+                        - text: 《隱私權政策》
+                      - text: 。 請參見 Cookie 喜好設定。
+  - alert
+  - status
+  - dialog [ref=e185]:
+    - banner [ref=e186]:
+      - generic:
+        - generic:
+          - heading [level=2]
+      - button "關閉" [ref=e188] [cursor=pointer]:
+        - img
+    - generic [ref=e191]:
+      - heading "登入或註冊" [level=2] [ref=e192]
+      - paragraph [ref=e194]: 你將獲得更聰明的回應，並且可以上傳檔案和圖像等內容。
+      - form [ref=e195]:
+        - generic [ref=e196]:
+          - button "使用 Google 帳號繼續" [ref=e197] [cursor=pointer]:
+            - generic [ref=e198]:
+              - img [ref=e201]
+              - text: 使用 Google 帳號繼續
+          - button "使用 Apple 帳號繼續" [ref=e203] [cursor=pointer]:
+            - generic [ref=e204]:
+              - img [ref=e207]
+              - text: 使用 Apple 帳號繼續
+          - button "使用手機號碼登入" [ref=e209] [cursor=pointer]:
+            - generic [ref=e210]:
+              - img [ref=e213]
+              - text: 使用手機號碼登入
+        - generic [ref=e217]: 或
+        - textbox "電子郵件地址" [active] [ref=e224]
+        - button "繼續" [ref=e225] [cursor=pointer]:
+          - generic [ref=e226]: 繼續

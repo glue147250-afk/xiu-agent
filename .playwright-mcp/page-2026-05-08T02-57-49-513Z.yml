@@ -1,0 +1,1132 @@
+- generic [ref=e2]:
+  - paragraph [ref=e4]:
+    - generic [ref=e5]: 各位同學好，為進一步了解學校課程對於提升同學在【大學生基本素養與核心能力測驗】的表現是否有幫助，煩請同學填寫以下問卷，以進行進一步的分析與探討。
+  - table [ref=e6]:
+    - rowgroup [ref=e7]:
+      - row "受測者學號： 受測者姓名：" [ref=e8]:
+        - cell "受測者學號：" [ref=e9]:
+          - table [ref=e10]:
+            - rowgroup [ref=e11]:
+              - row "受測者學號：" [ref=e12]:
+                - cell "受測者學號：" [ref=e13]:
+                  - paragraph [ref=e14]:
+                    - generic [ref=e15]: 受測者學號：
+                - cell [ref=e16]:
+                  - textbox [ref=e17]
+        - cell [ref=e18]
+        - cell "受測者姓名：" [ref=e19]:
+          - table [ref=e20]:
+            - rowgroup [ref=e21]:
+              - row "受測者姓名：" [ref=e22]:
+                - cell "受測者姓名：" [ref=e23]:
+                  - paragraph [ref=e24]:
+                    - generic [ref=e25]: 受測者姓名：
+                - cell [ref=e26]:
+                  - textbox [ref=e27]
+  - table [ref=e28]:
+    - rowgroup [ref=e29]:
+      - row "編號 內容" [ref=e30]:
+        - columnheader "編號" [ref=e31]
+        - columnheader "內容" [ref=e32]
+      - row "1 您在高中(職)、大學時擔任過下列職務嗎? (可複選) 班代表 班級幹部 社團社長 社團幹部 學生會會長 學生會幹部 畢聯會主席 畢聯會幹部 其他 (請說明)" [ref=e33]:
+        - cell "1" [ref=e34]:
+          - paragraph [ref=e35]:
+            - generic [ref=e36]: "1"
+        - cell "您在高中(職)、大學時擔任過下列職務嗎? (可複選) 班代表 班級幹部 社團社長 社團幹部 學生會會長 學生會幹部 畢聯會主席 畢聯會幹部 其他 (請說明)" [ref=e37]:
+          - paragraph [ref=e38]:
+            - generic [ref=e39]: 您在高中(職)、大學時擔任過下列職務嗎? (可複選)
+          - paragraph [ref=e40]:
+            - generic [ref=e42]:
+              - checkbox [ref=e43] [cursor=pointer]
+              - text: 班代表
+              - checkbox [ref=e44] [cursor=pointer]
+              - text: 班級幹部
+              - checkbox [ref=e45] [cursor=pointer]
+              - text: 社團社長
+              - checkbox [ref=e46] [cursor=pointer]
+              - text: 社團幹部
+              - checkbox [ref=e47] [cursor=pointer]
+              - text: 學生會會長
+              - checkbox [ref=e48] [cursor=pointer]
+              - text: 學生會幹部
+              - checkbox [ref=e49] [cursor=pointer]
+              - text: 畢聯會主席
+              - checkbox [ref=e50] [cursor=pointer]
+              - text: 畢聯會幹部
+              - checkbox [ref=e51] [cursor=pointer]
+              - text: 其他
+              - textbox [ref=e52] [cursor=pointer]
+              - text: (請說明)
+      - row "2 2-1 您父親的教育程度 國小 國中 高中職 專科 大學 研究所以上 2-2 您母親的教育程度 國小 國中 高中職 專科 大學 研究所以上" [ref=e53]:
+        - cell "2" [ref=e54]:
+          - paragraph [ref=e55]:
+            - generic [ref=e56]: "2"
+        - cell "2-1 您父親的教育程度 國小 國中 高中職 專科 大學 研究所以上 2-2 您母親的教育程度 國小 國中 高中職 專科 大學 研究所以上" [ref=e57]:
+          - table [ref=e58]:
+            - rowgroup [ref=e59]:
+              - row "2-1 您父親的教育程度 國小 國中 高中職 專科 大學 研究所以上 2-2 您母親的教育程度 國小 國中 高中職 專科 大學 研究所以上" [ref=e60]:
+                - cell "2-1 您父親的教育程度 國小 國中 高中職 專科 大學 研究所以上" [ref=e61]:
+                  - paragraph [ref=e62]:
+                    - generic [ref=e63]: 2-1 您父親的教育程度
+                  - paragraph [ref=e64]:
+                    - generic [ref=e66]:
+                      - radio [ref=e67] [cursor=pointer]
+                      - text: 國小
+                      - radio [ref=e68] [cursor=pointer]
+                      - text: 國中
+                      - radio [ref=e69] [cursor=pointer]
+                      - text: 高中職
+                      - radio [ref=e70] [cursor=pointer]
+                      - text: 專科
+                      - radio [ref=e71] [cursor=pointer]
+                      - text: 大學
+                      - radio [ref=e72] [cursor=pointer]
+                      - text: 研究所以上
+                - cell "2-2 您母親的教育程度 國小 國中 高中職 專科 大學 研究所以上" [ref=e73]:
+                  - paragraph [ref=e74]:
+                    - generic [ref=e75]: 2-2 您母親的教育程度
+                  - paragraph [ref=e76]:
+                    - generic [ref=e78]:
+                      - radio [ref=e79] [cursor=pointer]
+                      - text: 國小
+                      - radio [ref=e80] [cursor=pointer]
+                      - text: 國中
+                      - radio [ref=e81] [cursor=pointer]
+                      - text: 高中職
+                      - radio [ref=e82] [cursor=pointer]
+                      - text: 專科
+                      - radio [ref=e83] [cursor=pointer]
+                      - text: 大學
+                      - radio [ref=e84] [cursor=pointer]
+                      - text: 研究所以上
+      - row "3 [本題大一新生不作答]就讀大學期間，你常參與下列社團活動嗎? 3-1 藝術性社團活動(如音樂性社團、美術性社團) 3-2 資訊性社團活動(如遊戲設計社、電腦研習社) 3-3 職涯性社團活動 3-4 科學性社團活動(如自然生態研習社、機械研究社) 3-5 服務性社團活動(如童軍社、慈幼社) 3-6 體育性社團活動(如球隊、劍道隊) 3-7 自治性社團活動(如系學會、學生會) 3-8 校外的社團活動(如政治團體、救國團) 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e85]:
+        - cell "3" [ref=e86]:
+          - paragraph [ref=e87]:
+            - generic [ref=e88]: "3"
+        - cell "[本題大一新生不作答]就讀大學期間，你常參與下列社團活動嗎? 3-1 藝術性社團活動(如音樂性社團、美術性社團) 3-2 資訊性社團活動(如遊戲設計社、電腦研習社) 3-3 職涯性社團活動 3-4 科學性社團活動(如自然生態研習社、機械研究社) 3-5 服務性社團活動(如童軍社、慈幼社) 3-6 體育性社團活動(如球隊、劍道隊) 3-7 自治性社團活動(如系學會、學生會) 3-8 校外的社團活動(如政治團體、救國團) 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e89]:
+          - table [ref=e90]:
+            - rowgroup [ref=e91]:
+              - row "[本題大一新生不作答]就讀大學期間，你常參與下列社團活動嗎?" [ref=e92]:
+                - cell "[本題大一新生不作答]就讀大學期間，你常參與下列社團活動嗎?" [ref=e93]:
+                  - paragraph [ref=e94]:
+                    - generic [ref=e96]: "[本題大一新生不作答]就讀大學期間，你常參與下列社團活動嗎?"
+              - row "3-1 藝術性社團活動(如音樂性社團、美術性社團) 3-2 資訊性社團活動(如遊戲設計社、電腦研習社) 3-3 職涯性社團活動 3-4 科學性社團活動(如自然生態研習社、機械研究社) 3-5 服務性社團活動(如童軍社、慈幼社) 3-6 體育性社團活動(如球隊、劍道隊) 3-7 自治性社團活動(如系學會、學生會) 3-8 校外的社團活動(如政治團體、救國團) 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e97]:
+                - cell "3-1 藝術性社團活動(如音樂性社團、美術性社團) 3-2 資訊性社團活動(如遊戲設計社、電腦研習社) 3-3 職涯性社團活動 3-4 科學性社團活動(如自然生態研習社、機械研究社) 3-5 服務性社團活動(如童軍社、慈幼社) 3-6 體育性社團活動(如球隊、劍道隊) 3-7 自治性社團活動(如系學會、學生會) 3-8 校外的社團活動(如政治團體、救國團)" [ref=e98]:
+                  - paragraph [ref=e99]:
+                    - generic [ref=e100]: 3-1 藝術性社團活動(如音樂性社團、美術性社團)
+                  - paragraph
+                  - paragraph [ref=e101]:
+                    - generic [ref=e102]: 3-2 資訊性社團活動(如遊戲設計社、電腦研習社)
+                  - paragraph
+                  - paragraph [ref=e103]:
+                    - generic [ref=e104]: 3-3 職涯性社團活動
+                  - paragraph
+                  - paragraph [ref=e105]:
+                    - generic [ref=e106]: 3-4 科學性社團活動(如自然生態研習社、機械研究社)
+                  - paragraph
+                  - paragraph [ref=e107]:
+                    - generic [ref=e108]: 3-5 服務性社團活動(如童軍社、慈幼社)
+                  - paragraph
+                  - paragraph [ref=e109]:
+                    - generic [ref=e110]: 3-6 體育性社團活動(如球隊、劍道隊)
+                  - paragraph
+                  - paragraph [ref=e111]:
+                    - generic [ref=e112]: 3-7 自治性社團活動(如系學會、學生會)
+                  - paragraph
+                  - paragraph [ref=e113]:
+                    - generic [ref=e114]: 3-8 校外的社團活動(如政治團體、救國團)
+                  - paragraph
+                - cell "從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e115]:
+                  - paragraph
+                  - paragraph [ref=e116]:
+                    - generic [ref=e118]:
+                      - radio [ref=e119] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e120] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e121] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e122] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e123]:
+                    - generic [ref=e125]:
+                      - radio [ref=e126] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e127] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e128] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e129] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e130]:
+                    - generic [ref=e132]:
+                      - radio [ref=e133] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e134] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e135] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e136] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e137]:
+                    - generic [ref=e139]:
+                      - radio [ref=e140] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e141] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e142] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e143] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e144]:
+                    - generic [ref=e146]:
+                      - radio [ref=e147] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e148] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e149] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e150] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e151]:
+                    - generic [ref=e153]:
+                      - radio [ref=e154] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e155] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e156] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e157] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e158]:
+                    - generic [ref=e160]:
+                      - radio [ref=e161] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e162] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e163] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e164] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e165]:
+                    - generic [ref=e167]:
+                      - radio [ref=e168] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e169] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e170] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e171] [cursor=pointer]
+                      - text: 總是
+      - row "4 使用以下設備的頻率 4-1 桌上型電腦 4-2 手提電腦或筆記型電腦 4-3 平板電腦 4-4 智慧型手機 4-5 網際網路 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e172]:
+        - cell "4" [ref=e173]:
+          - paragraph [ref=e174]:
+            - generic [ref=e175]: "4"
+        - cell "使用以下設備的頻率 4-1 桌上型電腦 4-2 手提電腦或筆記型電腦 4-3 平板電腦 4-4 智慧型手機 4-5 網際網路 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e176]:
+          - table [ref=e177]:
+            - rowgroup [ref=e178]:
+              - row "使用以下設備的頻率" [ref=e179]:
+                - cell "使用以下設備的頻率" [ref=e180]:
+                  - paragraph [ref=e181]:
+                    - generic [ref=e182]: 使用以下設備的頻率
+              - row "4-1 桌上型電腦 4-2 手提電腦或筆記型電腦 4-3 平板電腦 4-4 智慧型手機 4-5 網際網路 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e183]:
+                - cell "4-1 桌上型電腦 4-2 手提電腦或筆記型電腦 4-3 平板電腦 4-4 智慧型手機 4-5 網際網路" [ref=e184]:
+                  - paragraph [ref=e185]:
+                    - generic [ref=e186]: 4-1 桌上型電腦
+                  - paragraph
+                  - paragraph [ref=e187]:
+                    - generic [ref=e188]: 4-2 手提電腦或筆記型電腦
+                  - paragraph
+                  - paragraph [ref=e189]:
+                    - generic [ref=e190]: 4-3 平板電腦
+                  - paragraph
+                  - paragraph [ref=e191]:
+                    - generic [ref=e192]: 4-4 智慧型手機
+                  - paragraph
+                  - paragraph [ref=e193]:
+                    - generic [ref=e194]: 4-5 網際網路
+                  - paragraph
+                - cell "從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e195]:
+                  - paragraph
+                  - paragraph [ref=e196]:
+                    - generic [ref=e198]:
+                      - radio [ref=e199] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e200] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e201] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e202] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e203]:
+                    - generic [ref=e205]:
+                      - radio [ref=e206] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e207] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e208] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e209] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e210]:
+                    - generic [ref=e212]:
+                      - radio [ref=e213] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e214] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e215] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e216] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e217]:
+                    - generic [ref=e219]:
+                      - radio [ref=e220] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e221] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e222] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e223] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e224]:
+                    - generic [ref=e226]:
+                      - radio [ref=e227] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e228] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e229] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e230] [cursor=pointer]
+                      - text: 總是
+      - row "5 在課餘時間，你多常閱讀下列內容的書籍或報章雜誌？ 5-1 哲學類 5-2 宗教類 5-3 自然科學類 5-4 生活科技類 5-5 社會科學類 5-6 史地類 5-7 語言文學類 5-8 藝術類 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e231]:
+        - cell "5" [ref=e232]:
+          - paragraph [ref=e233]:
+            - generic [ref=e234]: "5"
+        - cell "在課餘時間，你多常閱讀下列內容的書籍或報章雜誌？ 5-1 哲學類 5-2 宗教類 5-3 自然科學類 5-4 生活科技類 5-5 社會科學類 5-6 史地類 5-7 語言文學類 5-8 藝術類 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e235]:
+          - table [ref=e236]:
+            - rowgroup [ref=e237]:
+              - row "在課餘時間，你多常閱讀下列內容的書籍或報章雜誌？" [ref=e238]:
+                - cell "在課餘時間，你多常閱讀下列內容的書籍或報章雜誌？" [ref=e239]:
+                  - paragraph [ref=e240]:
+                    - generic [ref=e241]: 在課餘時間，你多常閱讀下列內容的書籍或報章雜誌？
+              - row "5-1 哲學類 5-2 宗教類 5-3 自然科學類 5-4 生活科技類 5-5 社會科學類 5-6 史地類 5-7 語言文學類 5-8 藝術類 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e242]:
+                - cell "5-1 哲學類 5-2 宗教類 5-3 自然科學類 5-4 生活科技類 5-5 社會科學類 5-6 史地類 5-7 語言文學類 5-8 藝術類" [ref=e243]:
+                  - paragraph [ref=e244]:
+                    - generic [ref=e245]: 5-1 哲學類
+                  - paragraph
+                  - paragraph [ref=e246]:
+                    - generic [ref=e247]: 5-2 宗教類
+                  - paragraph
+                  - paragraph [ref=e248]:
+                    - generic [ref=e249]: 5-3 自然科學類
+                  - paragraph
+                  - paragraph [ref=e250]:
+                    - generic [ref=e251]: 5-4 生活科技類
+                  - paragraph
+                  - paragraph [ref=e252]:
+                    - generic [ref=e253]: 5-5 社會科學類
+                  - paragraph
+                  - paragraph [ref=e254]:
+                    - generic [ref=e255]: 5-6 史地類
+                  - paragraph
+                  - paragraph [ref=e256]:
+                    - generic [ref=e257]: 5-7 語言文學類
+                  - paragraph
+                  - paragraph [ref=e258]:
+                    - generic [ref=e259]: 5-8 藝術類
+                  - paragraph
+                - cell "從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e260]:
+                  - paragraph
+                  - paragraph [ref=e261]:
+                    - generic [ref=e263]:
+                      - radio [ref=e264] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e265] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e266] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e267] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e268]:
+                    - generic [ref=e270]:
+                      - radio [ref=e271] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e272] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e273] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e274] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e275]:
+                    - generic [ref=e277]:
+                      - radio [ref=e278] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e279] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e280] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e281] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e282]:
+                    - generic [ref=e284]:
+                      - radio [ref=e285] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e286] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e287] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e288] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e289]:
+                    - generic [ref=e291]:
+                      - radio [ref=e292] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e293] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e294] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e295] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e296]:
+                    - generic [ref=e298]:
+                      - radio [ref=e299] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e300] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e301] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e302] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e303]:
+                    - generic [ref=e305]:
+                      - radio [ref=e306] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e307] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e308] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e309] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e310]:
+                    - generic [ref=e312]:
+                      - radio [ref=e313] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e314] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e315] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e316] [cursor=pointer]
+                      - text: 總是
+      - row "6 你對閱讀有什麼看法？說出以下各項同意程度 6-1 我喜歡和別人談論書籍 6-2 我覺得閱讀很無聊 6-3 我享受閱讀 6-4 我覺得閱讀可以幫助我提升日常生活的基本素養 6-5 我經常自己選擇要閱讀的刊物 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意" [ref=e317]:
+        - cell "6" [ref=e318]:
+          - paragraph [ref=e319]:
+            - generic [ref=e320]: "6"
+        - cell "你對閱讀有什麼看法？說出以下各項同意程度 6-1 我喜歡和別人談論書籍 6-2 我覺得閱讀很無聊 6-3 我享受閱讀 6-4 我覺得閱讀可以幫助我提升日常生活的基本素養 6-5 我經常自己選擇要閱讀的刊物 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意" [ref=e321]:
+          - table [ref=e322]:
+            - rowgroup [ref=e323]:
+              - row "你對閱讀有什麼看法？說出以下各項同意程度" [ref=e324]:
+                - cell "你對閱讀有什麼看法？說出以下各項同意程度" [ref=e325]:
+                  - paragraph [ref=e326]:
+                    - generic [ref=e327]: 你對閱讀有什麼看法？說出以下各項同意程度
+              - row "6-1 我喜歡和別人談論書籍 6-2 我覺得閱讀很無聊 6-3 我享受閱讀 6-4 我覺得閱讀可以幫助我提升日常生活的基本素養 6-5 我經常自己選擇要閱讀的刊物 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意" [ref=e328]:
+                - cell "6-1 我喜歡和別人談論書籍 6-2 我覺得閱讀很無聊 6-3 我享受閱讀 6-4 我覺得閱讀可以幫助我提升日常生活的基本素養 6-5 我經常自己選擇要閱讀的刊物" [ref=e329]:
+                  - paragraph [ref=e330]:
+                    - generic [ref=e331]: 6-1 我喜歡和別人談論書籍
+                  - paragraph
+                  - paragraph [ref=e332]:
+                    - generic [ref=e333]: 6-2 我覺得閱讀很無聊
+                  - paragraph
+                  - paragraph [ref=e334]:
+                    - generic [ref=e335]: 6-3 我享受閱讀
+                  - paragraph
+                  - paragraph [ref=e336]:
+                    - generic [ref=e337]: 6-4 我覺得閱讀可以幫助我提升日常生活的基本素養
+                  - paragraph
+                  - paragraph [ref=e338]:
+                    - generic [ref=e339]: 6-5 我經常自己選擇要閱讀的刊物
+                  - paragraph
+                - cell "非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意 非常不同意 不同意 同意 非常同意" [ref=e340]:
+                  - paragraph
+                  - paragraph [ref=e341]:
+                    - generic [ref=e343]:
+                      - radio [ref=e344] [cursor=pointer]
+                      - text: 非常不同意
+                      - radio [ref=e345] [cursor=pointer]
+                      - text: 不同意
+                      - radio [ref=e346] [cursor=pointer]
+                      - text: 同意
+                      - radio [ref=e347] [cursor=pointer]
+                      - text: 非常同意
+                  - paragraph [ref=e348]:
+                    - generic [ref=e350]:
+                      - radio [ref=e351] [cursor=pointer]
+                      - text: 非常不同意
+                      - radio [ref=e352] [cursor=pointer]
+                      - text: 不同意
+                      - radio [ref=e353] [cursor=pointer]
+                      - text: 同意
+                      - radio [ref=e354] [cursor=pointer]
+                      - text: 非常同意
+                  - paragraph [ref=e355]:
+                    - generic [ref=e357]:
+                      - radio [ref=e358] [cursor=pointer]
+                      - text: 非常不同意
+                      - radio [ref=e359] [cursor=pointer]
+                      - text: 不同意
+                      - radio [ref=e360] [cursor=pointer]
+                      - text: 同意
+                      - radio [ref=e361] [cursor=pointer]
+                      - text: 非常同意
+                  - paragraph [ref=e362]:
+                    - generic [ref=e364]:
+                      - radio [ref=e365] [cursor=pointer]
+                      - text: 非常不同意
+                      - radio [ref=e366] [cursor=pointer]
+                      - text: 不同意
+                      - radio [ref=e367] [cursor=pointer]
+                      - text: 同意
+                      - radio [ref=e368] [cursor=pointer]
+                      - text: 非常同意
+                  - paragraph [ref=e369]:
+                    - generic [ref=e371]:
+                      - radio [ref=e372] [cursor=pointer]
+                      - text: 非常不同意
+                      - radio [ref=e373] [cursor=pointer]
+                      - text: 不同意
+                      - radio [ref=e374] [cursor=pointer]
+                      - text: 同意
+                      - radio [ref=e375] [cursor=pointer]
+                      - text: 非常同意
+      - row "7 7-1 [本題大一新生不作答]就讀大學期間，您正在進行(或已完成)那些事情？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習 7-2 [本題大一新生不作答]就讀大學期間你計畫未來還打算做的事情有那些？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習" [ref=e376]:
+        - cell "7" [ref=e377]:
+          - paragraph [ref=e378]:
+            - generic [ref=e379]: "7"
+        - cell "7-1 [本題大一新生不作答]就讀大學期間，您正在進行(或已完成)那些事情？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習 7-2 [本題大一新生不作答]就讀大學期間你計畫未來還打算做的事情有那些？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習" [ref=e380]:
+          - table [ref=e381]:
+            - rowgroup [ref=e382]:
+              - row "7-1 [本題大一新生不作答]就讀大學期間，您正在進行(或已完成)那些事情？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習 7-2 [本題大一新生不作答]就讀大學期間你計畫未來還打算做的事情有那些？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習" [ref=e383]:
+                - cell "7-1 [本題大一新生不作答]就讀大學期間，您正在進行(或已完成)那些事情？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習" [ref=e384]:
+                  - paragraph [ref=e385]:
+                    - generic [ref=e387]: 7-1 [本題大一新生不作答]就讀大學期間，您正在進行(或已完成)那些事情？
+                  - paragraph [ref=e388]:
+                    - generic [ref=e390]:
+                      - checkbox [ref=e391] [cursor=pointer]
+                      - text: 修輔系、雙主修、教育學程、特定主題學程
+                  - paragraph [ref=e392]:
+                    - generic [ref=e394]:
+                      - checkbox [ref=e395] [cursor=pointer]
+                      - text: 參加職業證照或國家考試
+                  - paragraph [ref=e396]:
+                    - generic [ref=e398]:
+                      - checkbox [ref=e399] [cursor=pointer]
+                      - text: 申請出國留學或交換學生
+                  - paragraph [ref=e400]:
+                    - generic [ref=e402]:
+                      - checkbox [ref=e403] [cursor=pointer]
+                      - text: 國內外深度旅遊
+                  - paragraph [ref=e404]:
+                    - generic [ref=e406]:
+                      - checkbox [ref=e407] [cursor=pointer]
+                      - text: 參加學術會議發表論文
+                  - paragraph [ref=e408]:
+                    - generic [ref=e410]:
+                      - checkbox [ref=e411] [cursor=pointer]
+                      - text: 主辦或帶領大型活動
+                  - paragraph [ref=e412]:
+                    - generic [ref=e414]:
+                      - checkbox [ref=e415] [cursor=pointer]
+                      - text: 業界實習
+                - cell "7-2 [本題大一新生不作答]就讀大學期間你計畫未來還打算做的事情有那些？ 修輔系、雙主修、教育學程、特定主題學程 參加職業證照或國家考試 申請出國留學或交換學生 國內外深度旅遊 參加學術會議發表論文 主辦或帶領大型活動 業界實習" [ref=e416]:
+                  - paragraph [ref=e417]:
+                    - generic [ref=e419]: 7-2 [本題大一新生不作答]就讀大學期間你計畫未來還打算做的事情有那些？
+                  - paragraph [ref=e420]:
+                    - generic [ref=e422]:
+                      - checkbox [ref=e423] [cursor=pointer]
+                      - text: 修輔系、雙主修、教育學程、特定主題學程
+                  - paragraph [ref=e424]:
+                    - generic [ref=e426]:
+                      - checkbox [ref=e427] [cursor=pointer]
+                      - text: 參加職業證照或國家考試
+                  - paragraph [ref=e428]:
+                    - generic [ref=e430]:
+                      - checkbox [ref=e431] [cursor=pointer]
+                      - text: 申請出國留學或交換學生
+                  - paragraph [ref=e432]:
+                    - generic [ref=e434]:
+                      - checkbox [ref=e435] [cursor=pointer]
+                      - text: 國內外深度旅遊
+                  - paragraph [ref=e436]:
+                    - generic [ref=e438]:
+                      - checkbox [ref=e439] [cursor=pointer]
+                      - text: 參加學術會議發表論文
+                  - paragraph [ref=e440]:
+                    - generic [ref=e442]:
+                      - checkbox [ref=e443] [cursor=pointer]
+                      - text: 主辦或帶領大型活動
+                  - paragraph [ref=e444]:
+                    - generic [ref=e446]:
+                      - checkbox [ref=e447] [cursor=pointer]
+                      - text: 業界實習
+      - row "8 你目前住宿情形 與家人同住 住親友家 學校宿舍 獨自租屋 與他人合租" [ref=e448]:
+        - cell "8" [ref=e449]:
+          - paragraph [ref=e450]:
+            - generic [ref=e451]: "8"
+        - cell "你目前住宿情形 與家人同住 住親友家 學校宿舍 獨自租屋 與他人合租" [ref=e452]:
+          - paragraph [ref=e453]:
+            - generic [ref=e454]: 你目前住宿情形
+          - paragraph [ref=e455]:
+            - generic [ref=e457]:
+              - radio [ref=e458] [cursor=pointer]
+              - text: 與家人同住
+              - radio [ref=e459] [cursor=pointer]
+              - text: 住親友家
+              - radio [ref=e460] [cursor=pointer]
+              - text: 學校宿舍
+              - radio [ref=e461] [cursor=pointer]
+              - text: 獨自租屋
+              - radio [ref=e462] [cursor=pointer]
+              - text: 與他人合租
+      - row "9 你常與同學、朋友或家人談論下列議題嗎? 9-1 國家、社會、政治等相關議題 9-2 個人思想、價值觀、宗教、心靈相關議題 9-3 藝術相關(如繪畫、音樂、舞蹈、戲劇等) 9-4 經濟、投資等相關議題 9-5 娛樂、生活相關議題(如體育、電影、電動、旅遊…等) 9-6 科技、科學新知等相關議題 9-7 環境保護、生態保育、能源、污染相關議題 9-8 想從事的工作、未來志向及規劃等相關議題 9-9 資訊科技相關議題 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e463]:
+        - cell "9" [ref=e464]:
+          - paragraph [ref=e465]:
+            - generic [ref=e466]: "9"
+        - cell "你常與同學、朋友或家人談論下列議題嗎? 9-1 國家、社會、政治等相關議題 9-2 個人思想、價值觀、宗教、心靈相關議題 9-3 藝術相關(如繪畫、音樂、舞蹈、戲劇等) 9-4 經濟、投資等相關議題 9-5 娛樂、生活相關議題(如體育、電影、電動、旅遊…等) 9-6 科技、科學新知等相關議題 9-7 環境保護、生態保育、能源、污染相關議題 9-8 想從事的工作、未來志向及規劃等相關議題 9-9 資訊科技相關議題 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e467]:
+          - table [ref=e468]:
+            - rowgroup [ref=e469]:
+              - row "你常與同學、朋友或家人談論下列議題嗎?" [ref=e470]:
+                - cell "你常與同學、朋友或家人談論下列議題嗎?" [ref=e471]:
+                  - paragraph [ref=e472]:
+                    - generic [ref=e473]: 你常與同學、朋友或家人談論下列議題嗎?
+              - row "9-1 國家、社會、政治等相關議題 9-2 個人思想、價值觀、宗教、心靈相關議題 9-3 藝術相關(如繪畫、音樂、舞蹈、戲劇等) 9-4 經濟、投資等相關議題 9-5 娛樂、生活相關議題(如體育、電影、電動、旅遊…等) 9-6 科技、科學新知等相關議題 9-7 環境保護、生態保育、能源、污染相關議題 9-8 想從事的工作、未來志向及規劃等相關議題 9-9 資訊科技相關議題 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e474]:
+                - cell "9-1 國家、社會、政治等相關議題 9-2 個人思想、價值觀、宗教、心靈相關議題 9-3 藝術相關(如繪畫、音樂、舞蹈、戲劇等) 9-4 經濟、投資等相關議題 9-5 娛樂、生活相關議題(如體育、電影、電動、旅遊…等) 9-6 科技、科學新知等相關議題 9-7 環境保護、生態保育、能源、污染相關議題 9-8 想從事的工作、未來志向及規劃等相關議題 9-9 資訊科技相關議題" [ref=e475]:
+                  - paragraph [ref=e476]:
+                    - generic [ref=e477]: 9-1 國家、社會、政治等相關議題
+                  - paragraph
+                  - paragraph [ref=e478]:
+                    - generic [ref=e479]: 9-2 個人思想、價值觀、宗教、心靈相關議題
+                  - paragraph
+                  - paragraph [ref=e480]:
+                    - generic [ref=e481]: 9-3 藝術相關(如繪畫、音樂、舞蹈、戲劇等)
+                  - paragraph
+                  - paragraph [ref=e482]:
+                    - generic [ref=e483]: 9-4 經濟、投資等相關議題
+                  - paragraph
+                  - paragraph [ref=e484]:
+                    - generic [ref=e485]: 9-5 娛樂、生活相關議題(如體育、電影、電動、旅遊…等)
+                  - paragraph
+                  - paragraph [ref=e486]:
+                    - generic [ref=e487]: 9-6 科技、科學新知等相關議題
+                  - paragraph
+                  - paragraph [ref=e488]:
+                    - generic [ref=e489]: 9-7 環境保護、生態保育、能源、污染相關議題
+                  - paragraph
+                  - paragraph [ref=e490]:
+                    - generic [ref=e491]: 9-8 想從事的工作、未來志向及規劃等相關議題
+                  - paragraph
+                  - paragraph [ref=e492]:
+                    - generic [ref=e493]: 9-9 資訊科技相關議題
+                  - paragraph
+                - cell "從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e494]:
+                  - paragraph
+                  - paragraph [ref=e495]:
+                    - generic [ref=e497]:
+                      - radio [ref=e498] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e499] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e500] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e501] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e502]:
+                    - generic [ref=e504]:
+                      - radio [ref=e505] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e506] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e507] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e508] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e509]:
+                    - generic [ref=e511]:
+                      - radio [ref=e512] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e513] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e514] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e515] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e516]:
+                    - generic [ref=e518]:
+                      - radio [ref=e519] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e520] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e521] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e522] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e523]:
+                    - generic [ref=e525]:
+                      - radio [ref=e526] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e527] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e528] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e529] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e530]:
+                    - generic [ref=e532]:
+                      - radio [ref=e533] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e534] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e535] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e536] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e537]:
+                    - generic [ref=e539]:
+                      - radio [ref=e540] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e541] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e542] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e543] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e544]:
+                    - generic [ref=e546]:
+                      - radio [ref=e547] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e548] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e549] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e550] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e551]:
+                    - generic [ref=e553]:
+                      - radio [ref=e554] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e555] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e556] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e557] [cursor=pointer]
+                      - text: 總是
+      - row "10 請你回想從國小以來，你家人和你的互動方式是否符合以下敘述? 家人會協助你尋找升學或就業資訊 家人會主動找你聊天，了解你的感受 家人會經常詢問你的學習情形，關心學習表現 家人會參與你的學校活動或擔任學校志工、委員" [ref=e558]:
+        - cell "10" [ref=e559]:
+          - paragraph [ref=e560]:
+            - generic [ref=e561]: "10"
+        - cell "請你回想從國小以來，你家人和你的互動方式是否符合以下敘述? 家人會協助你尋找升學或就業資訊 家人會主動找你聊天，了解你的感受 家人會經常詢問你的學習情形，關心學習表現 家人會參與你的學校活動或擔任學校志工、委員" [ref=e562]:
+          - paragraph [ref=e563]:
+            - generic [ref=e564]: 請你回想從國小以來，你家人和你的互動方式是否符合以下敘述?
+          - paragraph [ref=e565]:
+            - generic [ref=e567]:
+              - checkbox [ref=e568] [cursor=pointer]
+              - text: 家人會協助你尋找升學或就業資訊
+          - paragraph [ref=e569]:
+            - generic [ref=e571]:
+              - checkbox [ref=e572] [cursor=pointer]
+              - text: 家人會主動找你聊天，了解你的感受
+          - paragraph [ref=e573]:
+            - generic [ref=e575]:
+              - checkbox [ref=e576] [cursor=pointer]
+              - text: 家人會經常詢問你的學習情形，關心學習表現
+          - paragraph [ref=e577]:
+            - generic [ref=e579]:
+              - checkbox [ref=e580] [cursor=pointer]
+              - text: 家人會參與你的學校活動或擔任學校志工、委員
+          - paragraph
+      - row "11 [本題大一新生不作答]高中、大學階段後，是否經常從事下列活動？ 11-1 欣賞音樂或舞蹈表現，或參加音樂會、戲劇表演會 11-2 參觀美術展、藝文展覽或博物館 11-3 參觀資訊科技展或電腦展 11-4 擔任志工或社區服務 11-5 參加充實自己就業競爭力的額外課程 11-6 參觀自然科學相關知識展覽 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e581]:
+        - cell "11" [ref=e582]:
+          - paragraph [ref=e583]:
+            - generic [ref=e584]: "11"
+        - cell "[本題大一新生不作答]高中、大學階段後，是否經常從事下列活動？ 11-1 欣賞音樂或舞蹈表現，或參加音樂會、戲劇表演會 11-2 參觀美術展、藝文展覽或博物館 11-3 參觀資訊科技展或電腦展 11-4 擔任志工或社區服務 11-5 參加充實自己就業競爭力的額外課程 11-6 參觀自然科學相關知識展覽 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e585]:
+          - table [ref=e586]:
+            - rowgroup [ref=e587]:
+              - row "[本題大一新生不作答]高中、大學階段後，是否經常從事下列活動？" [ref=e588]:
+                - cell "[本題大一新生不作答]高中、大學階段後，是否經常從事下列活動？" [ref=e589]:
+                  - paragraph [ref=e590]:
+                    - generic [ref=e592]: "[本題大一新生不作答]高中、大學階段後，是否經常從事下列活動？"
+              - row "11-1 欣賞音樂或舞蹈表現，或參加音樂會、戲劇表演會 11-2 參觀美術展、藝文展覽或博物館 11-3 參觀資訊科技展或電腦展 11-4 擔任志工或社區服務 11-5 參加充實自己就業競爭力的額外課程 11-6 參觀自然科學相關知識展覽 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e593]:
+                - cell "11-1 欣賞音樂或舞蹈表現，或參加音樂會、戲劇表演會 11-2 參觀美術展、藝文展覽或博物館 11-3 參觀資訊科技展或電腦展 11-4 擔任志工或社區服務 11-5 參加充實自己就業競爭力的額外課程 11-6 參觀自然科學相關知識展覽" [ref=e594]:
+                  - paragraph [ref=e595]:
+                    - generic [ref=e596]: 11-1 欣賞音樂或舞蹈表現，或參加音樂會、戲劇表演會
+                  - paragraph
+                  - paragraph [ref=e597]:
+                    - generic [ref=e598]: 11-2 參觀美術展、藝文展覽或博物館
+                  - paragraph
+                  - paragraph [ref=e599]:
+                    - generic [ref=e600]: 11-3 參觀資訊科技展或電腦展
+                  - paragraph
+                  - paragraph [ref=e601]:
+                    - generic [ref=e602]: 11-4 擔任志工或社區服務
+                  - paragraph
+                  - paragraph [ref=e603]:
+                    - generic [ref=e604]: 11-5 參加充實自己就業競爭力的額外課程
+                  - paragraph
+                  - paragraph [ref=e605]:
+                    - generic [ref=e606]: 11-6 參觀自然科學相關知識展覽
+                  - paragraph
+                - cell "從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是 從未 偶爾 經常 總是" [ref=e607]:
+                  - paragraph
+                  - paragraph [ref=e608]:
+                    - generic [ref=e610]:
+                      - radio [ref=e611] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e612] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e613] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e614] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e615]:
+                    - generic [ref=e617]:
+                      - radio [ref=e618] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e619] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e620] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e621] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e622]:
+                    - generic [ref=e624]:
+                      - radio [ref=e625] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e626] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e627] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e628] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e629]:
+                    - generic [ref=e631]:
+                      - radio [ref=e632] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e633] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e634] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e635] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e636]:
+                    - generic [ref=e638]:
+                      - radio [ref=e639] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e640] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e641] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e642] [cursor=pointer]
+                      - text: 總是
+                  - paragraph [ref=e643]:
+                    - generic [ref=e645]:
+                      - radio [ref=e646] [cursor=pointer]
+                      - text: 從未
+                      - radio [ref=e647] [cursor=pointer]
+                      - text: 偶爾
+                      - radio [ref=e648] [cursor=pointer]
+                      - text: 經常
+                      - radio [ref=e649] [cursor=pointer]
+                      - text: 總是
+      - row "12 整體而言，你對學校通識課程安排與設計的評價如何? 12-1 課程多樣性 12-2 師資品質 12-3 選課難度 12-4 通識學分數要求 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意" [ref=e650]:
+        - cell "12" [ref=e651]:
+          - paragraph [ref=e652]:
+            - generic [ref=e653]: "12"
+        - cell "整體而言，你對學校通識課程安排與設計的評價如何? 12-1 課程多樣性 12-2 師資品質 12-3 選課難度 12-4 通識學分數要求 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意" [ref=e654]:
+          - table [ref=e655]:
+            - rowgroup [ref=e656]:
+              - row "整體而言，你對學校通識課程安排與設計的評價如何?" [ref=e657]:
+                - cell "整體而言，你對學校通識課程安排與設計的評價如何?" [ref=e658]:
+                  - paragraph [ref=e659]:
+                    - generic [ref=e660]: 整體而言，你對學校通識課程安排與設計的評價如何?
+              - row "12-1 課程多樣性 12-2 師資品質 12-3 選課難度 12-4 通識學分數要求 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意" [ref=e661]:
+                - cell "12-1 課程多樣性 12-2 師資品質 12-3 選課難度 12-4 通識學分數要求" [ref=e662]:
+                  - paragraph [ref=e663]:
+                    - generic [ref=e664]: 12-1 課程多樣性
+                  - paragraph
+                  - paragraph [ref=e665]:
+                    - generic [ref=e666]: 12-2 師資品質
+                  - paragraph
+                  - paragraph [ref=e667]:
+                    - generic [ref=e668]: 12-3 選課難度
+                  - paragraph
+                  - paragraph [ref=e669]:
+                    - generic [ref=e670]: 12-4 通識學分數要求
+                  - paragraph
+                - cell "非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意 非常不滿意 不滿意 滿意 非常滿意" [ref=e671]:
+                  - paragraph
+                  - paragraph [ref=e672]:
+                    - generic [ref=e674]:
+                      - radio [ref=e675] [cursor=pointer]
+                      - text: 非常不滿意
+                      - radio [ref=e676] [cursor=pointer]
+                      - text: 不滿意
+                      - radio [ref=e677] [cursor=pointer]
+                      - text: 滿意
+                      - radio [ref=e678] [cursor=pointer]
+                      - text: 非常滿意
+                  - paragraph [ref=e679]:
+                    - generic [ref=e681]:
+                      - radio [ref=e682] [cursor=pointer]
+                      - text: 非常不滿意
+                      - radio [ref=e683] [cursor=pointer]
+                      - text: 不滿意
+                      - radio [ref=e684] [cursor=pointer]
+                      - text: 滿意
+                      - radio [ref=e685] [cursor=pointer]
+                      - text: 非常滿意
+                  - paragraph [ref=e686]:
+                    - generic [ref=e688]:
+                      - radio [ref=e689] [cursor=pointer]
+                      - text: 非常不滿意
+                      - radio [ref=e690] [cursor=pointer]
+                      - text: 不滿意
+                      - radio [ref=e691] [cursor=pointer]
+                      - text: 滿意
+                      - radio [ref=e692] [cursor=pointer]
+                      - text: 非常滿意
+                  - paragraph [ref=e693]:
+                    - generic [ref=e695]:
+                      - radio [ref=e696] [cursor=pointer]
+                      - text: 非常不滿意
+                      - radio [ref=e697] [cursor=pointer]
+                      - text: 不滿意
+                      - radio [ref=e698] [cursor=pointer]
+                      - text: 滿意
+                      - radio [ref=e699] [cursor=pointer]
+                      - text: 非常滿意
+      - row "13 [本題大一新生不作答]對你而言，您認為大學通識課程，對你在下列事項的幫助有多少？ 13-1 擴大知識視野 13-2 增加就業競爭力 13-3 建立人際網絡 13-4 增進自我了解 13-5 增進對社會環境與時代脈動的了解 13-6 提高生活品質 13-7 提升問題解決能力 13-8 增進思考表達能力 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助" [ref=e700]:
+        - cell "13" [ref=e701]:
+          - paragraph [ref=e702]:
+            - generic [ref=e703]: "13"
+        - cell "[本題大一新生不作答]對你而言，您認為大學通識課程，對你在下列事項的幫助有多少？ 13-1 擴大知識視野 13-2 增加就業競爭力 13-3 建立人際網絡 13-4 增進自我了解 13-5 增進對社會環境與時代脈動的了解 13-6 提高生活品質 13-7 提升問題解決能力 13-8 增進思考表達能力 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助" [ref=e704]:
+          - table [ref=e705]:
+            - rowgroup [ref=e706]:
+              - row "[本題大一新生不作答]對你而言，您認為大學通識課程，對你在下列事項的幫助有多少？" [ref=e707]:
+                - cell "[本題大一新生不作答]對你而言，您認為大學通識課程，對你在下列事項的幫助有多少？" [ref=e708]:
+                  - paragraph [ref=e709]:
+                    - generic [ref=e711]: "[本題大一新生不作答]對你而言，您認為大學通識課程，對你在下列事項的幫助有多少？"
+              - row "13-1 擴大知識視野 13-2 增加就業競爭力 13-3 建立人際網絡 13-4 增進自我了解 13-5 增進對社會環境與時代脈動的了解 13-6 提高生活品質 13-7 提升問題解決能力 13-8 增進思考表達能力 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助" [ref=e712]:
+                - cell "13-1 擴大知識視野 13-2 增加就業競爭力 13-3 建立人際網絡 13-4 增進自我了解 13-5 增進對社會環境與時代脈動的了解 13-6 提高生活品質 13-7 提升問題解決能力 13-8 增進思考表達能力" [ref=e713]:
+                  - paragraph [ref=e714]:
+                    - generic [ref=e715]: 13-1 擴大知識視野
+                  - paragraph
+                  - paragraph [ref=e716]:
+                    - generic [ref=e717]: 13-2 增加就業競爭力
+                  - paragraph
+                  - paragraph [ref=e718]:
+                    - generic [ref=e719]: 13-3 建立人際網絡
+                  - paragraph
+                  - paragraph [ref=e720]:
+                    - generic [ref=e721]: 13-4 增進自我了解
+                  - paragraph
+                  - paragraph [ref=e722]:
+                    - generic [ref=e723]: 13-5 增進對社會環境與時代脈動的了解
+                  - paragraph
+                  - paragraph [ref=e724]:
+                    - generic [ref=e725]: 13-6 提高生活品質
+                  - paragraph
+                  - paragraph [ref=e726]:
+                    - generic [ref=e727]: 13-7 提升問題解決能力
+                  - paragraph
+                  - paragraph [ref=e728]:
+                    - generic [ref=e729]: 13-8 增進思考表達能力
+                  - paragraph
+                - cell "非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助 非常沒幫助 沒幫助 有幫助 非常有幫助" [ref=e730]:
+                  - paragraph
+                  - paragraph [ref=e731]:
+                    - generic [ref=e733]:
+                      - radio [ref=e734] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e735] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e736] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e737] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e738]:
+                    - generic [ref=e740]:
+                      - radio [ref=e741] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e742] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e743] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e744] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e745]:
+                    - generic [ref=e747]:
+                      - radio [ref=e748] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e749] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e750] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e751] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e752]:
+                    - generic [ref=e754]:
+                      - radio [ref=e755] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e756] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e757] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e758] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e759]:
+                    - generic [ref=e761]:
+                      - radio [ref=e762] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e763] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e764] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e765] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e766]:
+                    - generic [ref=e768]:
+                      - radio [ref=e769] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e770] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e771] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e772] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e773]:
+                    - generic [ref=e775]:
+                      - radio [ref=e776] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e777] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e778] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e779] [cursor=pointer]
+                      - text: 非常有幫助
+                  - paragraph [ref=e780]:
+                    - generic [ref=e782]:
+                      - radio [ref=e783] [cursor=pointer]
+                      - text: 非常沒幫助
+                      - radio [ref=e784] [cursor=pointer]
+                      - text: 沒幫助
+                      - radio [ref=e785] [cursor=pointer]
+                      - text: 有幫助
+                      - radio [ref=e786] [cursor=pointer]
+                      - text: 非常有幫助
+      - row "14 您對下列領域的興趣如何? 14-1 研讀數學/生物/理化方面的課程、書籍或雜誌 14-2 運用數學來解決實際問題 14-3 寫作、繪畫、表演、或演奏樂器 14-4 和不同類型的人溝通互動 14-5 領導和監督別人工作 14-6 說服他人依照我的方式行事 14-7 參與公共議題、社會活動 14-8 運用資訊解決生活中的難題 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣" [ref=e787]:
+        - cell "14" [ref=e788]:
+          - paragraph [ref=e789]:
+            - generic [ref=e790]: "14"
+        - cell "您對下列領域的興趣如何? 14-1 研讀數學/生物/理化方面的課程、書籍或雜誌 14-2 運用數學來解決實際問題 14-3 寫作、繪畫、表演、或演奏樂器 14-4 和不同類型的人溝通互動 14-5 領導和監督別人工作 14-6 說服他人依照我的方式行事 14-7 參與公共議題、社會活動 14-8 運用資訊解決生活中的難題 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣" [ref=e791]:
+          - table [ref=e792]:
+            - rowgroup [ref=e793]:
+              - row "您對下列領域的興趣如何?" [ref=e794]:
+                - cell "您對下列領域的興趣如何?" [ref=e795]:
+                  - paragraph [ref=e796]:
+                    - generic [ref=e797]: 您對下列領域的興趣如何?
+              - row "14-1 研讀數學/生物/理化方面的課程、書籍或雜誌 14-2 運用數學來解決實際問題 14-3 寫作、繪畫、表演、或演奏樂器 14-4 和不同類型的人溝通互動 14-5 領導和監督別人工作 14-6 說服他人依照我的方式行事 14-7 參與公共議題、社會活動 14-8 運用資訊解決生活中的難題 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣" [ref=e798]:
+                - cell "14-1 研讀數學/生物/理化方面的課程、書籍或雜誌 14-2 運用數學來解決實際問題 14-3 寫作、繪畫、表演、或演奏樂器 14-4 和不同類型的人溝通互動 14-5 領導和監督別人工作 14-6 說服他人依照我的方式行事 14-7 參與公共議題、社會活動 14-8 運用資訊解決生活中的難題" [ref=e799]:
+                  - paragraph [ref=e800]:
+                    - generic [ref=e801]: 14-1 研讀數學/生物/理化方面的課程、書籍或雜誌
+                  - paragraph
+                  - paragraph [ref=e802]:
+                    - generic [ref=e803]: 14-2 運用數學來解決實際問題
+                  - paragraph
+                  - paragraph [ref=e804]:
+                    - generic [ref=e805]: 14-3 寫作、繪畫、表演、或演奏樂器
+                  - paragraph
+                  - paragraph [ref=e806]:
+                    - generic [ref=e807]: 14-4 和不同類型的人溝通互動
+                  - paragraph
+                  - paragraph [ref=e808]:
+                    - generic [ref=e809]: 14-5 領導和監督別人工作
+                  - paragraph
+                  - paragraph [ref=e810]:
+                    - generic [ref=e811]: 14-6 說服他人依照我的方式行事
+                  - paragraph
+                  - paragraph [ref=e812]:
+                    - generic [ref=e813]: 14-7 參與公共議題、社會活動
+                  - paragraph
+                  - paragraph [ref=e814]:
+                    - generic [ref=e815]: 14-8 運用資訊解決生活中的難題
+                  - paragraph
+                - cell "非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣 非常沒興趣 沒興趣 有興趣 非常有興趣" [ref=e816]:
+                  - paragraph
+                  - paragraph [ref=e817]:
+                    - generic [ref=e819]:
+                      - radio [ref=e820] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e821] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e822] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e823] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e824]:
+                    - generic [ref=e826]:
+                      - radio [ref=e827] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e828] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e829] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e830] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e831]:
+                    - generic [ref=e833]:
+                      - radio [ref=e834] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e835] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e836] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e837] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e838]:
+                    - generic [ref=e840]:
+                      - radio [ref=e841] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e842] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e843] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e844] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e845]:
+                    - generic [ref=e847]:
+                      - radio [ref=e848] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e849] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e850] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e851] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e852]:
+                    - generic [ref=e854]:
+                      - radio [ref=e855] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e856] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e857] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e858] [cursor=pointer]
+                      - text: 非常有興趣
+                  - paragraph [ref=e859]:
+                    - generic [ref=e861]:
+                      - radio [ref=e862] [cursor=pointer]
+                      - text: 非常沒興趣
+                      - radio [ref=e863] [cursor=pointer]
+                      - text: 沒興趣
+                      - radio [ref=e864] [cursor=pointer]
+                      - text: 有興趣
+                      - radio [ref=e865] [cursor=pointer]
+                      - text: 非常有興趣

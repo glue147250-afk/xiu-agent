@@ -1,0 +1,119 @@
+- generic [ref=e1]:
+  - link "跳至內容" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - navigation "側邊欄":
+        - generic:
+          - generic:
+            - generic:
+              - button "開啟側邊欄":
+                - img
+        - generic:
+          - generic:
+            - link "新對話":
+              - /url: /
+              - generic:
+                - img
+              - generic: 新對話
+          - generic:
+            - generic:
+              - generic:
+                - img
+              - generic: 搜尋對話
+          - generic:
+            - link "圖像":
+              - /url: /images
+              - generic:
+                - img
+              - generic: 圖像
+        - generic:
+          - generic:
+            - button "開啟設定檔功能表":
+              - generic:
+                - generic:
+                  - img
+      - generic [ref=e10]:
+        - heading "聊天歷程紀錄" [level=2] [ref=e11]
+        - navigation "聊天歷程紀錄" [ref=e13]:
+          - generic [ref=e16]:
+            - link "首頁" [ref=e17] [cursor=pointer]:
+              - /url: /
+              - img [ref=e18]
+            - button "關閉側邊欄" [expanded] [ref=e21]:
+              - img [ref=e22]
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - link "新對話" [ref=e27] [cursor=pointer]:
+                - /url: /
+                - img [ref=e29]
+                - generic [ref=e32]: 新對話
+            - listitem [ref=e33]:
+              - generic [ref=e34] [cursor=pointer]:
+                - img [ref=e36]
+                - generic [ref=e39]: 搜尋對話
+          - link "圖像" [ref=e40] [cursor=pointer]:
+            - /url: /images
+            - img [ref=e42]
+            - generic [ref=e45]: 圖像
+          - generic [ref=e47]:
+            - link "查看方案和定價" [ref=e48] [cursor=pointer]:
+              - /url: https://openai.com/chatgpt/pricing/
+              - generic [ref=e49]:
+                - img [ref=e51]
+                - text: 查看方案和定價
+              - img [ref=e54]
+            - generic [ref=e56] [cursor=pointer]:
+              - img [ref=e58]
+              - text: 設定
+            - generic [ref=e60] [cursor=pointer]:
+              - generic [ref=e61]:
+                - img [ref=e63]
+                - generic [ref=e66]: 說明
+              - img [ref=e68]
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - paragraph [ref=e72]: 取得為你度身設計的回應
+              - paragraph [ref=e73]: 登入即可取得以儲存的聊天為基礎的回答，還可以創作圖像並上傳檔案。
+            - button "登入" [ref=e75] [cursor=pointer]:
+              - generic [ref=e76]: 登入
+    - generic [ref=e78]:
+      - banner:
+        - button "模型選取器" [ref=e80] [cursor=pointer]:
+          - generic [ref=e81]:
+            - generic [ref=e82]: ChatGPT
+            - img [ref=e83]
+        - generic [ref=e89]:
+          - button "登入" [ref=e90] [cursor=pointer]:
+            - generic [ref=e92]: 登入
+          - button "免費註冊" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 免費註冊
+      - main [ref=e95]:
+        - generic [ref=e96]:
+          - heading "我們該從哪裡開始？" [level=1] [ref=e104]:
+            - generic [ref=e105]: 我們該從哪裡開始？
+          - generic [ref=e106]:
+            - generic [ref=e111]:
+              - generic [ref=e115]:
+                - button "新增檔案等更多功能" [ref=e118] [cursor=pointer]:
+                  - img
+                - textbox "與 ChatGPT 聊天" [active] [ref=e121]:
+                  - /placeholder: 想問什麼都可以
+                - generic [ref=e123]:
+                  - button "開始聽寫" [ref=e124] [cursor=pointer]:
+                    - img
+                  - button "開啟語音" [ref=e128] [cursor=pointer]:
+                    - img [ref=e130]
+                    - generic [ref=e132]: 語音
+              - button [ref=e133]
+              - button [ref=e134]
+            - generic [ref=e143]:
+              - text: 傳送訊息至人工智慧聊天機器人 ChatGPT，即表示你同意我們的
+              - link "條款" [ref=e144] [cursor=pointer]:
+                - /url: https://openai.com/terms
+              - text: ，並已閱讀我們的
+              - link "《隱私權政策》" [ref=e145] [cursor=pointer]:
+                - /url: https://openai.com/privacy
+              - text: 。 請參見 Cookie 喜好設定。
+  - alert [ref=e146]
+  - status [ref=e147]

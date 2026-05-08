@@ -1,0 +1,4 @@
+[    1517ms] [INFO] websocket_client: 1778172000276 connecting... @ https://static.canva.com/web/4e79c99ae5dfae9b.sentry_browser.js:0
+[    2494ms] [INFO] websocket_client: connected @ https://static.canva.com/web/4e79c99ae5dfae9b.sentry_browser.js:0
+[    2494ms] [INFO] websocket_client: status CONNECTED @ https://static.canva.com/web/4e79c99ae5dfae9b.sentry_browser.js:0
+[    2777ms] [INFO] websocket_client: request id 9f81a9fa88454a96 @ https://static.canva.com/web/4e79c99ae5dfae9b.sentry_browser.js:0

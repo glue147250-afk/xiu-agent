@@ -1,0 +1,327 @@
+- generic [ref=e1]:
+  - generic [ref=e498]:
+    - generic [ref=e500]:
+      - navigation "側邊欄":
+        - generic:
+          - generic:
+            - generic:
+              - button "開啟側邊欄":
+                - img
+        - generic:
+          - generic:
+            - link "新對話":
+              - /url: /
+              - generic:
+                - img
+              - generic: 新對話
+          - generic:
+            - button "搜尋對話":
+              - generic:
+                - img
+              - generic: 搜尋對話
+          - generic:
+            - button "最近對話":
+              - generic:
+                - img
+              - generic: 最近對話
+        - generic:
+          - generic:
+            - button "開啟設定檔功能表":
+              - generic:
+                - generic:
+                  - img "設定檔圖像"
+      - generic [ref=e501]:
+        - heading "聊天歷程紀錄" [level=2] [ref=e502]
+        - generic [ref=e503]:
+          - navigation "聊天歷程紀錄" [ref=e504]:
+            - generic [ref=e507]:
+              - link "首頁" [ref=e508] [cursor=pointer]:
+                - /url: /
+                - img [ref=e509]
+              - button "關閉側邊欄" [expanded] [ref=e512]:
+                - img [ref=e513]
+            - list [ref=e516]:
+              - listitem [ref=e517]:
+                - link "新對話 Shift 鍵 指令 O" [ref=e518] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=e519]:
+                    - img [ref=e521]
+                    - generic [ref=e524]: 新對話
+                  - generic [ref=e526]:
+                    - generic "Shift 鍵" [ref=e527]:
+                      - generic [ref=e528]: ⇧
+                    - generic "指令" [ref=e529]:
+                      - generic [ref=e530]: ⌘
+                    - generic [ref=e532]: O
+              - listitem [ref=e533]:
+                - button "搜尋對話 指令 K" [ref=e534] [cursor=pointer]:
+                  - generic [ref=e535]:
+                    - img [ref=e537]
+                    - generic [ref=e540]: 搜尋對話
+                  - generic [ref=e542]:
+                    - generic "指令" [ref=e543]:
+                      - generic [ref=e544]: ⌘
+                    - generic [ref=e546]: K
+            - link "Codex" [ref=e547] [cursor=pointer]:
+              - /url: /codex/cloud
+              - generic [ref=e548]:
+                - img [ref=e550]
+                - generic [ref=e553]: Codex
+              - img [ref=e555]
+            - generic [ref=e558] [cursor=pointer]:
+              - img [ref=e560]
+              - generic [ref=e563]: 更多
+            - generic [ref=e564]:
+              - button "專案" [expanded] [ref=e566] [cursor=pointer]:
+                - heading "專案" [level=2] [ref=e567]
+              - list [ref=e568]:
+                - listitem [ref=e569]:
+                  - button "新增專案" [ref=e570] [cursor=pointer]:
+                    - img [ref=e572]
+                    - generic [ref=e575]: 新增專案
+                - listitem [ref=e576]:
+                  - link "預設顏色，淺色模式中為黑色，深色模式中為白色資料夾 語言學習 開啟 語言學習 的專案選項" [ref=e577] [cursor=pointer]:
+                    - /url: /g/g-p-69fc826e64c88191ab19af5ca29ce0b0-yu-yan-xue-xi/project
+                    - generic [ref=e578]:
+                      - img "預設顏色，淺色模式中為黑色，深色模式中為白色資料夾" [ref=e581]
+                      - generic [ref=e584]: 語言學習
+                    - button "開啟 語言學習 的專案選項" [ref=e586]:
+                      - img [ref=e588]
+            - generic [ref=e590]:
+              - button "最近" [expanded] [ref=e592] [cursor=pointer]:
+                - heading "最近" [level=2] [ref=e593]
+              - list [ref=e595]:
+                - listitem [ref=e596]:
+                  - link "Of用法解析" [ref=e597] [cursor=pointer]:
+                    - /url: /c/69fb6aa7-bcac-8320-92b4-74c5a2da9701
+                    - generic [ref=e599]: Of用法解析
+                    - button "開啟 Of用法解析 的對話選項" [ref=e602]:
+                      - img [ref=e604]
+                - listitem [ref=e606]:
+                  - link "AI 助理脈絡匯入" [ref=e607] [cursor=pointer]:
+                    - /url: /c/69faae27-eca4-8321-85b9-74bb7307a5a4
+                    - generic [ref=e609]: AI 助理脈絡匯入
+                    - button "開啟 AI 助理脈絡匯入 的對話選項" [ref=e612]:
+                      - img [ref=e614]
+                - listitem [ref=e616]:
+                  - link "申請交換生表格詢問" [ref=e617] [cursor=pointer]:
+                    - /url: /c/69f9ba6f-9a40-8324-b1dd-452a4c739ef2
+                    - generic [ref=e619]: 申請交換生表格詢問
+                    - button "開啟 申請交換生表格詢問 的對話選項" [ref=e622]:
+                      - img [ref=e624]
+                - listitem [ref=e626]:
+                  - link "勞資協議談判策略" [ref=e627] [cursor=pointer]:
+                    - /url: /c/69f8193c-3b28-83e8-82cc-02cb09bb2f61
+                    - generic [ref=e629]: 勞資協議談判策略
+                    - button "開啟 勞資協議談判策略 的對話選項" [ref=e632]:
+                      - img [ref=e634]
+                - listitem [ref=e636]:
+                  - link "西班牙文虛擬式與命令式" [ref=e637] [cursor=pointer]:
+                    - /url: /c/69f087dc-926c-83e8-8113-af0ef6c50708
+                    - generic [ref=e639]: 西班牙文虛擬式與命令式
+                    - button "開啟 西班牙文虛擬式與命令式 的對話選項" [ref=e642]:
+                      - img [ref=e644]
+                - listitem [ref=e646]:
+                  - link "感謝與成長心得" [ref=e647] [cursor=pointer]:
+                    - /url: /c/69f58b17-ec78-83e8-8fcf-b31a664af0ca
+                    - generic [ref=e649]: 感謝與成長心得
+                    - button "開啟 感謝與成長心得 的對話選項" [ref=e652]:
+                      - img [ref=e654]
+                - listitem [ref=e656]:
+                  - link "華岡青年得獎感言" [ref=e657] [cursor=pointer]:
+                    - /url: /c/69f56a71-3740-83e8-a90b-d9c3c31fca37
+                    - generic [ref=e659]: 華岡青年得獎感言
+                    - button "開啟 華岡青年得獎感言 的對話選項" [ref=e662]:
+                      - img [ref=e664]
+                - listitem [ref=e666]:
+                  - link "中文翻西文翻譯" [ref=e667] [cursor=pointer]:
+                    - /url: /c/69ea4bfb-cab8-83e8-b74b-d5f5aa5367ae
+                    - generic [ref=e669]: 中文翻西文翻譯
+                    - button "開啟 中文翻西文翻譯 的對話選項" [ref=e672]:
+                      - img [ref=e674]
+                - listitem [ref=e676]:
+                  - link "Condicionales irreales en español" [ref=e677] [cursor=pointer]:
+                    - /url: /c/69f2beb6-1e98-83e8-b741-36966d1aee31
+                    - generic [ref=e679]: Condicionales irreales en español
+                    - button "開啟 Condicionales irreales en español 的對話選項" [ref=e682]:
+                      - img [ref=e684]
+                - listitem [ref=e686]:
+                  - link "EC SME案例分析" [ref=e687] [cursor=pointer]:
+                    - /url: /c/69f20c44-ca2c-83e8-a78f-ce1a97a23464
+                    - generic [ref=e689]: EC SME案例分析
+                    - button "開啟 EC SME案例分析 的對話選項" [ref=e692]:
+                      - img [ref=e694]
+                - listitem [ref=e696]:
+                  - link "西班牙文過去式變位" [ref=e697] [cursor=pointer]:
+                    - /url: /c/69f1dc99-8794-83e8-8e8b-d829ab3bf10f
+                    - generic [ref=e699]: 西班牙文過去式變位
+                    - button "開啟 西班牙文過去式變位 的對話選項" [ref=e702]:
+                      - img [ref=e704]
+                - listitem [ref=e706]:
+                  - link "國際志工公關經驗" [ref=e707] [cursor=pointer]:
+                    - /url: /c/69eddb90-fa8c-83e8-b583-100d57de297b
+                    - generic [ref=e709]: 國際志工公關經驗
+                    - button "開啟 國際志工公關經驗 的對話選項" [ref=e712]:
+                      - img [ref=e714]
+                - listitem [ref=e716]:
+                  - link "國際志工經歷反思" [ref=e717] [cursor=pointer]:
+                    - /url: /c/69edd865-b594-83e8-98f9-7f7701edc1f2
+                    - generic [ref=e719]: 國際志工經歷反思
+                    - button "開啟 國際志工經歷反思 的對話選項" [ref=e722]:
+                      - img [ref=e724]
+                - listitem [ref=e726]:
+                  - link "產品經理求職策略" [ref=e727] [cursor=pointer]:
+                    - /url: /c/69eadbfd-2b9c-83e8-9cb9-1e2265738136
+                    - generic [ref=e729]: 產品經理求職策略
+                    - button "開啟 產品經理求職策略 的對話選項" [ref=e732]:
+                      - img [ref=e734]
+                - listitem [ref=e736]:
+                  - link "STP AIDA分析與行銷策略" [ref=e737] [cursor=pointer]:
+                    - /url: /c/69e7a022-e58c-83e8-8166-e6f1c80a9362
+                    - generic [ref=e739]: STP AIDA分析與行銷策略
+                    - button "開啟 STP AIDA分析與行銷策略 的對話選項" [ref=e742]:
+                      - img [ref=e744]
+                - listitem [ref=e746]:
+                  - link "質樸堅毅意思解析" [ref=e747] [cursor=pointer]:
+                    - /url: /c/69e83f18-4b20-83e8-8f47-ef1ade959d7a
+                    - generic [ref=e749]: 質樸堅毅意思解析
+                    - button "開啟 質樸堅毅意思解析 的對話選項" [ref=e752]:
+                      - img [ref=e754]
+                - listitem [ref=e756]:
+                  - link "格式優化與內容建議" [ref=e757] [cursor=pointer]:
+                    - /url: /c/69e64f17-3490-83e8-8a49-88c363e05bac
+                    - generic [ref=e759]: 格式優化與內容建議
+                    - button "開啟 格式優化與內容建議 的對話選項" [ref=e762]:
+                      - img [ref=e764]
+                - listitem [ref=e766]:
+                  - link "FB廣告素材與AI指令" [ref=e767] [cursor=pointer]:
+                    - /url: /c/69c80a8c-7c24-83a4-917b-52b289bb17c6
+                    - generic [ref=e769]: FB廣告素材與AI指令
+                    - button "開啟 FB廣告素材與AI指令 的對話選項" [ref=e772]:
+                      - img [ref=e774]
+                - listitem [ref=e776]:
+                  - link "三芝櫻花季行程整理" [ref=e777] [cursor=pointer]:
+                    - /url: /c/69e25215-6208-83e8-b794-f325305cfdbf
+                    - generic [ref=e779]: 三芝櫻花季行程整理
+                    - button "開啟 三芝櫻花季行程整理 的對話選項" [ref=e782]:
+                      - img [ref=e784]
+                - listitem [ref=e786]:
+                  - link "職業方向討論" [ref=e787] [cursor=pointer]:
+                    - /url: /c/69e0f22d-e704-83e8-b6ab-195676efd4e3
+                    - generic [ref=e789]: 職業方向討論
+                    - button "開啟 職業方向討論 的對話選項" [ref=e792]:
+                      - img [ref=e794]
+                - listitem [ref=e796]:
+                  - link "穿衣建議" [ref=e797] [cursor=pointer]:
+                    - /url: /c/67e39dd2-ad70-8010-a1b3-ebc67d7038ae
+                    - generic [ref=e799]: 穿衣建議
+                    - button "開啟 穿衣建議 的對話選項" [ref=e802]:
+                      - img [ref=e804]
+                - listitem [ref=e806]:
+                  - link "貓咪打架干擾解決方案" [ref=e807] [cursor=pointer]:
+                    - /url: /c/69d6789b-97f8-8320-a302-7aaf8750de60
+                    - generic [ref=e809]: 貓咪打架干擾解決方案
+                    - button "開啟 貓咪打架干擾解決方案 的對話選項" [ref=e812]:
+                      - img [ref=e814]
+                - listitem [ref=e816]:
+                  - link "西班牙交換學生簽證" [ref=e817] [cursor=pointer]:
+                    - /url: /c/69cfcb5a-5180-8322-bbde-f8d64fbdd40c
+                    - generic [ref=e819]: 西班牙交換學生簽證
+                    - button "開啟 西班牙交換學生簽證 的對話選項" [ref=e822]:
+                      - img [ref=e824]
+                - listitem [ref=e826]:
+                  - link "DJI OSMO POCKET 3 記憶卡選擇" [ref=e827] [cursor=pointer]:
+                    - /url: /c/69cf6d6f-51bc-83a9-be24-8787c3730f8f
+                    - generic [ref=e829]: DJI OSMO POCKET 3 記憶卡選擇
+                    - button "開啟 DJI OSMO POCKET 3 記憶卡選擇 的對話選項" [ref=e832]:
+                      - img [ref=e834]
+                - listitem [ref=e836]:
+                  - link "UdG行事曆解析" [ref=e837] [cursor=pointer]:
+                    - /url: /c/69cde157-ad7c-8322-8580-872d65982ecb
+                    - generic [ref=e839]: UdG行事曆解析
+                    - button "開啟 UdG行事曆解析 的對話選項" [ref=e842]:
+                      - img [ref=e844]
+                - listitem [ref=e846]:
+                  - link "實體與數位資源整合" [ref=e847] [cursor=pointer]:
+                    - /url: /c/69ca9b9b-8ff8-8322-9b36-17b77c75a805
+                    - generic [ref=e849]: 實體與數位資源整合
+                    - button "開啟 實體與數位資源整合 的對話選項" [ref=e852]:
+                      - img [ref=e854]
+                - listitem [ref=e856]:
+                  - link "文案優化建議" [ref=e857] [cursor=pointer]:
+                    - /url: /c/69c9e76a-206c-8324-bb24-9c8938b34a11
+                    - generic [ref=e859]: 文案優化建議
+                    - button "開啟 文案優化建議 的對話選項" [ref=e862]:
+                      - img [ref=e864]
+                - listitem [ref=e866]:
+                  - link "效益分析標點修正" [ref=e867] [cursor=pointer]:
+                    - /url: /c/69c8cd89-2cf8-8324-b01c-c86fac46b726
+                    - generic [ref=e869]: 效益分析標點修正
+                    - button "開啟 效益分析標點修正 的對話選項" [ref=e872]:
+                      - img [ref=e874]
+          - generic [ref=e877]:
+            - button "修 永，開啟設定檔功能表" [ref=e878] [cursor=pointer]:
+              - img "設定檔圖像" [ref=e881]
+              - generic [ref=e882]:
+                - generic [ref=e884]: 修 永
+                - generic [ref=e887]: 免費版
+            - button "領取優惠" [ref=e889] [cursor=pointer]:
+              - generic [ref=e890]:
+                - img [ref=e892]
+                - generic [ref=e894]: 領取優惠
+    - generic [ref=e896]:
+      - banner:
+        - button "模型選取器" [ref=e898] [cursor=pointer]:
+          - generic [ref=e899]:
+            - generic [ref=e900]: ChatGPT
+            - img [ref=e901]
+        - generic [ref=e904]:
+          - button "免費優惠" [ref=e907] [cursor=pointer]:
+            - img [ref=e908]
+            - text: 免費優惠
+          - generic [ref=e910]:
+            - generic "公告" [ref=e911]:
+              - button "分享" [ref=e912] [cursor=pointer]:
+                - generic [ref=e913]:
+                  - img [ref=e914]
+                  - generic [ref=e916]: 分享
+            - button "顯示專案詳細資料" [ref=e917] [cursor=pointer]:
+              - img [ref=e918]
+      - main [ref=e920]:
+        - generic [ref=e928]:
+          - generic [ref=e929]:
+            - generic [ref=e931]:
+              - button "開啟專案圖示與顏色選單。已選圖示：資料夾。已選圖示顏色：預設顏色。淺色模式為黑色，深色模式為白色。" [ref=e932] [cursor=pointer]:
+                - generic:
+                  - img "自訂顏色資料夾"
+              - heading "編輯 語言學習 的標題" [level=1] [ref=e933]:
+                - button "編輯 語言學習 的標題" [ref=e934] [cursor=pointer]: 語言學習
+            - generic [ref=e938]:
+              - button "新增檔案等更多功能" [ref=e941] [cursor=pointer]:
+                - img
+              - textbox "在 語言學習 的新聊天" [active] [ref=e944]:
+                - paragraph [ref=e945]: 在 語言學習 的新聊天
+              - generic [ref=e947]:
+                - button "開始聽寫" [ref=e948] [cursor=pointer]:
+                  - img
+                - button "開啟語音" [ref=e952] [cursor=pointer]:
+                  - img [ref=e953]
+            - button [ref=e955]
+            - button [ref=e956]
+            - tablist "專案區段" [ref=e959]:
+              - tab "聊天" [selected] [ref=e960] [cursor=pointer]
+              - tab "資料來源" [ref=e961] [cursor=pointer]
+          - tabpanel [ref=e962]:
+            - list [ref=e966]:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic: Loading conversation title...
+                    - generic: Loading conversation snippet...
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic: Loading conversation title...
+                    - generic: Loading conversation snippet...
+  - alert [ref=e124]
+  - status [ref=e125]
